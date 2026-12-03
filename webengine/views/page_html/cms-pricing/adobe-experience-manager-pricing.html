@@ -1,8 +1,8 @@
-<!-- CMS pricing vendor page: Adobe Experience Manager. Short-and-sweet shell per kaya's
-     2026-09-11 brief - Wordify copy fills in the H2 slots below. Estimator
-     component is Phase 2 of this cluster (spec in brief section 4).
-     Parent templateset: cms-pricing (needs Zesty admin creation).
-     URL: /cms-pricing/adobe-experience-manager-pricing/ -->
+<!-- CMS pricing vendor page: Adobe Experience Manager. Body copy per kaya
+     2026-12-02 final delivery (Discord msg 1577765858619564153, PART 2
+     hub page 2 of 4). Parent templateset: cms-pricing.
+     URL: /cms-pricing/adobe-experience-manager-pricing/
+     Meta title/description live on the content item in Zesty, not here. -->
 <div class="cms-pricing-vendor-page">
 
   <!-- Breadcrumb -->
@@ -17,11 +17,25 @@
   </nav>
 
   <!-- Hero -->
-  <section class="pt-6 pb-12 lg:pb-16 bg-white">
+  <section class="pt-6 pb-10 lg:pb-14 bg-white">
     <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
-      <h1 class="font-display text-4xl md:text-5xl lg:text-6xl font-bold text-ink mb-5 leading-[1.05]">Adobe Experience Manager pricing in 2026</h1>
-      <p class="text-lg md:text-xl text-gray-700 leading-relaxed max-w-3xl mb-6">How much does Adobe Experience Manager actually cost? We're gathering the numbers from public sources, buyer guides, and real deployments to give you a defensible three-year total. Full breakdown coming soon.</p>
-      <p class="text-sm text-gray-500 mb-0"><time datetime="2026-09-11">Last updated: September 2026</time></p>
+      <h1 class="font-display text-4xl md:text-5xl lg:text-6xl font-bold text-ink mb-5 leading-[1.05]"><strong>Adobe Experience Manager Pricing</strong> in 2026: What It Actually Costs</h1>
+      <p class="text-lg md:text-xl text-gray-700 leading-relaxed max-w-3xl mb-6">On license alone, AEM can start lower than you'd expect. Clear Digital, a certified Adobe Solution Partner, puts AEM licensing at around $40,000 a year to start as of December 2026, which is below where Content.One's license begins. The catch sits on the next line of the same estimate, an implementation bill of $500,000 to $1 million.</p>
+      <p class="text-sm text-gray-500 mb-0"><time datetime="2026-12-02">Last updated: December 2026</time></p>
+    </div>
+  </section>
+
+  <!-- Key takeaways -->
+  <section class="pb-10 lg:pb-14 bg-white">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="rounded-2xl border border-royal/20 bg-royal/5 p-6 md:p-8">
+        <p class="text-xs font-semibold uppercase tracking-[0.14em] text-royal mb-4 mt-0">Key takeaways</p>
+        <ul class="list-disc pl-5 m-0 space-y-3 text-gray-800 leading-relaxed">
+          <li>Adobe doesn't publish AEM prices. As of December 2026, <a href="https://www.cleardigital.com/faq/how-much-does-adobe-experience-manager-aem-cost" class="text-royal hover:text-royalDark underline">Clear Digital</a>, an Adobe Solution Partner, estimates the license at around $40,000 a year to start, rising with modules and company size.</li>
+          <li>The build is the big number. The same partner puts the <strong>Adobe Experience Manager cost</strong> of implementation at $500,000 to $1 million, done by Adobe-certified developers.</li>
+          <li>Content.One's license starts at $45,000 a year, a little above that AEM entry estimate, and <a href="https://www.content.one/on-demand-developers.html" class="text-royal hover:text-royalDark underline">our own engineers</a> take on the migration and build with no partner invoice.</li>
+        </ul>
+      </div>
     </div>
   </section>
 
@@ -36,81 +50,199 @@
     </div>
   </section>
 
-  <!-- H2 slot: how [Vendor] prices (Wordify) -->
+  <!-- FAQPage structured data for the hub FAQ below -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "@id": "https://www.content.one/cms-pricing/adobe-experience-manager-pricing/#faq",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "When's the best time to negotiate an AEM contract?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Adobe's fiscal quarters end in February, May, August and November. Vendr notes that sales teams under quarter-end quota pressure are more open to concessions, so time your renewal talks for those windows."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Does AEM charge overages?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. Adobe bills content delivery and bandwidth above your contracted volume as overages, and Vendr advises negotiating those rates before you sign rather than at the first spike."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What does AEM cost after launch?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Beyond the license and your developers, Vendr's Adobe guide lists premium support tiers such as Adobe Elite Support, training and storage beyond included limits as extra line items."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Is AEM priced per user?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "User licenses are one line in an AEM quote, but they sit next to page views, API calls, storage and add-ons. A small editorial team doesn't guarantee a small bill."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What does it cost to move off AEM?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "It depends on how many sites, templates and integrations you run. Our free report at migration.content.one reads your public site in under a minute with no login needed, and Content.One's engineers on demand can scope the move from there."
+        }
+      }
+    ]
+  }
+  </script>
+
+  <!-- How much does Adobe Experience Manager cost per year? -->
   <section class="py-14 lg:py-20 bg-paper border-t border-gray-100">
     <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
-      <h2 class="font-display text-2xl md:text-3xl font-bold text-ink mb-4">How Adobe Experience Manager prices</h2>
-      <p class="text-sm text-gray-500 italic">Model explainer coming soon.</p>
+      <h2 class="font-display text-2xl md:text-3xl font-bold text-ink mb-4"><strong>How much does Adobe Experience Manager cost</strong> per year?</h2>
+      <div class="prose max-w-none text-gray-800 leading-relaxed space-y-5">
+        <p class="m-0">AEM pricing is quote-only. Adobe doesn't publish a rate card, so every prospect goes through sales, and <a href="https://www.cleardigital.com/faq/how-much-does-adobe-experience-manager-aem-cost" class="text-royal hover:text-royalDark underline">Clear Digital's AEM cost guide</a> says the quote is built from your page views and API calls, the modules you need, cloud storage, user licenses, add-ons and contract length.</p>
+        <p class="m-0">There's no AEM-only buyer dataset to lean on, either. Buyers on <a href="https://www.vendr.com/marketplace/adobe" class="text-royal hover:text-royalDark underline">Vendr</a> report a $64,590 median across 749 Adobe purchases as of December 2026, but that figure covers Creative Cloud, Analytics and every other Adobe product, so it says little about AEM. The most useful public anchor is the partner's estimate of around $40,000 a year to start, and since it comes from a firm that sells AEM builds, read it as an entry point, not a typical contract.</p>
+        <p class="m-0">Expect the license to climb with company size and with each module you add on top of the core web CMS. Expect a separate bill for the people who build it too, unless the vendor supplies them, as Content.One does with its <a href="https://www.content.one/on-demand-developers.html" class="text-royal hover:text-royalDark underline">on-demand developers</a>.</p>
+      </div>
     </div>
   </section>
 
-  <!-- H2 slot: cost breakdown table (Wordify) -->
+  <!-- What drives an Adobe Experience Manager quote -->
   <section class="py-14 lg:py-20 bg-white border-t border-gray-100">
     <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
-      <h2 class="font-display text-2xl md:text-3xl font-bold text-ink mb-4">Cost breakdown</h2>
-      <p class="text-sm text-gray-500 italic">Detailed cost breakdown with sources coming soon.</p>
-      <p class="text-xs text-gray-500 mt-3 italic">Accurate as of September 2026.</p>
+      <h2 class="font-display text-2xl md:text-3xl font-bold text-ink mb-4">What drives an Adobe Experience Manager quote</h2>
+      <p class="text-gray-800 leading-relaxed mb-4">Adobe prices AEM on usage and scope, so these are the levers to model before the first sales call.</p>
+      <ul class="list-disc pl-5 space-y-2 text-gray-800 leading-relaxed mb-5">
+        <li>Page views and API calls, which set your usage tier.</li>
+        <li>The modules you license beyond the core web CMS, such as digital asset management.</li>
+        <li>Cloud storage and the number of user licenses.</li>
+        <li>Contract length, plus any add-ons such as premium support.</li>
+      </ul>
+      <p class="text-gray-800 leading-relaxed m-0">Developer time doesn't appear in an Adobe quote at all. It arrives later from a partner, and that's the line Content.One hands to its own <a href="https://www.content.one/on-demand-developers.html" class="text-royal hover:text-royalDark underline">engineers on demand</a>.</p>
     </div>
   </section>
 
-  <!-- H2 slot: worked example (Wordify) -->
+  <!-- Implementation and hidden costs -->
   <section class="py-14 lg:py-20 bg-paper border-t border-gray-100">
     <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
-      <h2 class="font-display text-2xl md:text-3xl font-bold text-ink mb-4">A worked example</h2>
-      <p class="text-sm text-gray-500 italic">Specific scenario with three-year numbers coming soon.</p>
+      <h2 class="font-display text-2xl md:text-3xl font-bold text-ink mb-4">Adobe Experience Manager implementation and hidden costs</h2>
+      <div class="prose max-w-none text-gray-800 leading-relaxed space-y-5">
+        <p class="m-0">Clear Digital puts a typical AEM implementation at $500,000 to $1 million, with Adobe-certified developers configuring and customizing the platform. Set that against its $40,000 entry estimate for the license and the build comes to somewhere between 12 and 25 times the first year's license.</p>
+        <p class="m-0">AEM is a Java platform, so the team that keeps it running after launch is either Java developers on your payroll or an Adobe partner on retainer. Every template change, integration and upgrade goes through one of the two, every year. For Content.One customers, <a href="https://www.content.one/on-demand-developers.html" class="text-royal hover:text-royalDark underline">Content.One's engineers</a> fill that seat.</p>
+        <p class="m-0">If you already run Adobe Analytics, Target and Real-Time CDP, staying on AEM keeps those products wired together, and that's hard to rebuild somewhere else. For that team, renegotiating near the end of one of Adobe's fiscal quarters often makes more sense than moving. What a renegotiation won't change is the cost of the next build or the Java team behind it.</p>
+      </div>
     </div>
   </section>
 
-  <!-- H2 slot: what pushes the price up (Wordify) -->
+  <!-- How Content.One pricing compares -->
   <section class="py-14 lg:py-20 bg-white border-t border-gray-100">
-    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
-      <h2 class="font-display text-2xl md:text-3xl font-bold text-ink mb-4">What pushes Adobe Experience Manager's price up</h2>
-      <p class="text-sm text-gray-500 italic">The multipliers that turn the quote into the real invoice - coming soon.</p>
-    </div>
-  </section>
-
-  <!-- H2 slot: Content.One for the same setup + proof block -->
-  <section class="py-14 lg:py-20 bg-paper border-t border-gray-100">
     <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
-      <h2 class="font-display text-2xl md:text-3xl font-bold text-ink mb-4">Content.One for the same setup</h2>
-      <p class="text-gray-600 leading-relaxed mb-6">Content.One replaces per-property licensing, agency-mediated migrations, and credit-based AI billing with one instance-based subscription. Positioning copy for a Adobe Experience Manager-shaped buyer coming soon.</p>
+      <h2 class="font-display text-2xl md:text-3xl font-bold text-ink mb-4">How Content.One pricing compares</h2>
+      <div class="prose max-w-none text-gray-800 leading-relaxed space-y-5 mb-8">
+        <p class="m-0">Before implementation, enterprise CMS and DXP licenses typically fall in a $50,000 to $100,000 range on Vendr's 2026 buyer medians, with <a href="https://www.vendr.com/marketplace/contentful" class="text-royal hover:text-royalDark underline">Contentful</a> at $54,173 and <a href="https://www.vendr.com/marketplace/sitecore" class="text-royal hover:text-royalDark underline">Sitecore</a> at $60,944 as of December 2026. The partner's AEM estimate of roughly $40,000 to start sits just under that band. Content.One's license starts at $45,000 a year, so on license alone the two land close together, with AEM's entry figure a little lower.</p>
+        <p class="m-0">The gap that matters is the $500,000 to $1 million build. Customers leaving AEM don't hire an Adobe partner or an agency to get across, because <a href="https://www.content.one/on-demand-developers.html" class="text-royal hover:text-royalDark underline">Content.One's developer service</a> puts our own engineers on the migration and the build. No third party in the project means no third-party invoice, so the partner line drops out of the comparison. Our engineers work on six- to twelve-month engagements, and pricing that work in one quote with the license lets you line up both totals.</p>
+      </div>
+
+      <div class="overflow-x-auto rounded-2xl border border-gray-200 mb-4">
+        <table class="w-full text-left text-sm md:text-base">
+          <thead class="bg-paper">
+            <tr>
+              <th class="px-4 py-3 font-display font-semibold text-ink border-b border-gray-200"></th>
+              <th class="px-4 py-3 font-display font-semibold text-ink border-b border-gray-200">Adobe Experience Manager</th>
+              <th class="px-4 py-3 font-display font-semibold text-ink border-b border-gray-200">Content.One</th>
+            </tr>
+          </thead>
+          <tbody class="text-gray-700">
+            <tr class="border-b border-gray-100">
+              <th scope="row" class="px-4 py-4 font-semibold text-ink align-top">License</th>
+              <td class="px-4 py-4 align-top">Quote only. An Adobe partner estimates around $40,000 a year to start</td>
+              <td class="px-4 py-4 align-top">From $45,000 a year</td>
+            </tr>
+            <tr class="border-b border-gray-100">
+              <th scope="row" class="px-4 py-4 font-semibold text-ink align-top">Implementation</th>
+              <td class="px-4 py-4 align-top">$500,000 to $1 million with Adobe-certified developers, per the same partner</td>
+              <td class="px-4 py-4 align-top">Migration and build done by Content.One engineers and quoted alongside the license, with no agency or partner invoice</td>
+            </tr>
+            <tr>
+              <th scope="row" class="px-4 py-4 font-semibold text-ink align-top">Developer help</th>
+              <td class="px-4 py-4 align-top">Your own Java team or an Adobe Solution Partner</td>
+              <td class="px-4 py-4 align-top">Our engineers, through On-Demand Developers</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="text-xs text-gray-500 italic mb-6">Accurate as of December 2026. AEM figures are <a href="https://www.cleardigital.com/faq/how-much-does-adobe-experience-manager-aem-cost" class="text-royal hover:text-royalDark underline">Clear Digital's</a> estimates as an Adobe partner.</p>
+
+      <div class="prose max-w-none text-gray-800 leading-relaxed space-y-5 mb-8">
+        <p class="m-0">If your AEM shortlist came with a partner build estimate, put that number next to a Content.One quote first.</p>
+        <p class="m-0">AEM's license can be the smaller line, and the build is where the budget goes. Get a free migration report for your domain at <a href="https://migration.content.one" class="text-royal hover:text-royalDark underline">migration.content.one</a>, read the <a href="https://www.content.one/adobe-experience-manager-vs-content-one.html" class="text-royal hover:text-royalDark underline">Adobe Experience Manager vs Content.One</a> breakdown, see why teams look for an <a href="https://www.content.one/blog/aem-alternative-why-teams-are-walking-away-from-adobe-experience-manager/" class="text-royal hover:text-royalDark underline">AEM alternative</a>, or compare <a href="https://www.content.one/cms-pricing/" class="text-royal hover:text-royalDark underline">pricing for other CMS platforms</a>.</p>
+      </div>
+
       <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
-        <a href="/customers/salvation-army-federated-websites/" class="rounded-2xl border border-gray-200 bg-white p-6 flex items-center justify-center min-h-[120px] hover:border-royal hover:shadow-sm transition">
+        <a href="/customers/salvation-army-federated-websites/" class="rounded-2xl border border-gray-200 bg-paper p-6 flex items-center justify-center min-h-[120px] hover:border-royal hover:shadow-sm transition">
           <img src="https://hj5v68xn.media.zestyio.com/the_salvation_army_reversed.svg" alt="The Salvation Army" class="h-10 w-auto object-contain" style="filter:brightness(0);opacity:.6" loading="lazy" />
         </a>
-        <a href="/customers/sony/" class="rounded-2xl border border-gray-200 bg-white p-6 flex items-center justify-center min-h-[120px] hover:border-royal hover:shadow-sm transition">
+        <a href="/customers/sony/" class="rounded-2xl border border-gray-200 bg-paper p-6 flex items-center justify-center min-h-[120px] hover:border-royal hover:shadow-sm transition">
           <img src="https://hj5v68xn.media.zestyio.com/sony_reversed.svg" alt="Sony" class="h-6 w-auto object-contain" style="filter:brightness(0);opacity:.6" loading="lazy" />
         </a>
-        <a href="/customers/singlife/" class="rounded-2xl border border-gray-200 bg-white p-6 flex items-center justify-center min-h-[120px] hover:border-royal hover:shadow-sm transition">
+        <a href="/customers/singlife/" class="rounded-2xl border border-gray-200 bg-paper p-6 flex items-center justify-center min-h-[120px] hover:border-royal hover:shadow-sm transition">
           <img src="https://hj5v68xn.media.zestyio.com/singlife_reversed.svg" alt="Singlife" class="h-6 w-auto object-contain" style="filter:brightness(0);opacity:.6" loading="lazy" />
         </a>
       </div>
     </div>
   </section>
 
-  <!-- FAQ slot -->
-  <section class="py-14 lg:py-20 bg-white border-t border-gray-100">
-    <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
-      <h2 class="font-display text-2xl md:text-3xl font-bold text-ink mb-4">Frequently asked questions</h2>
-      <p class="text-sm text-gray-500 italic">Coming soon.</p>
-    </div>
-  </section>
-
-  <!-- Methodology + Sources slots -->
+  <!-- FAQ -->
   <section class="py-14 lg:py-20 bg-paper border-t border-gray-100">
-    <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 md:grid-cols-2 gap-8">
-      <div>
-        <h3 class="font-display text-lg font-semibold text-ink mb-2">How we estimated this</h3>
-        <p class="text-sm text-gray-600 mb-2">Ranges are built from public pricing, buyer guides, analyst reports, and deployment interviews. Methodology write-up coming soon.</p>
-      </div>
-      <div>
-        <h3 class="font-display text-lg font-semibold text-ink mb-2">Sources</h3>
-        <p class="text-sm text-gray-500 italic">Numbered source list coming soon.</p>
+    <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+      <h2 class="font-display text-2xl md:text-3xl font-bold text-ink mb-6"><strong>Adobe Experience Manager pricing</strong> FAQs</h2>
+      <div class="grid gap-0 divide-y divide-gray-200 border-y border-gray-200">
+        <details open class="versus-faq group">
+          <summary class="flex items-start justify-between gap-6 cursor-pointer py-5 list-none">
+            <span class="font-semibold text-lg text-ink">When's the best time to negotiate an AEM contract?</span>
+            <span class="w-8 h-8 rounded-full border border-gray-300 flex items-center justify-center shrink-0 transition group-open:rotate-45 text-gray-500"><svg viewBox="0 0 24 24" class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></span>
+          </summary>
+          <p class="text-gray-700 pb-5 m-0">Adobe's fiscal quarters end in February, May, August and November. Vendr notes that sales teams under quarter-end quota pressure are more open to concessions, so time your renewal talks for those windows.</p>
+        </details>
+        <details class="versus-faq group">
+          <summary class="flex items-start justify-between gap-6 cursor-pointer py-5 list-none">
+            <span class="font-semibold text-lg text-ink">Does AEM charge overages?</span>
+            <span class="w-8 h-8 rounded-full border border-gray-300 flex items-center justify-center shrink-0 transition group-open:rotate-45 text-gray-500"><svg viewBox="0 0 24 24" class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></span>
+          </summary>
+          <p class="text-gray-700 pb-5 m-0">Yes. Adobe bills content delivery and bandwidth above your contracted volume as overages, and Vendr advises negotiating those rates before you sign rather than at the first spike.</p>
+        </details>
+        <details class="versus-faq group">
+          <summary class="flex items-start justify-between gap-6 cursor-pointer py-5 list-none">
+            <span class="font-semibold text-lg text-ink">What does AEM cost after launch?</span>
+            <span class="w-8 h-8 rounded-full border border-gray-300 flex items-center justify-center shrink-0 transition group-open:rotate-45 text-gray-500"><svg viewBox="0 0 24 24" class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></span>
+          </summary>
+          <p class="text-gray-700 pb-5 m-0">Beyond the license and your developers, Vendr's Adobe guide lists premium support tiers such as Adobe Elite Support, training and storage beyond included limits as extra line items.</p>
+        </details>
+        <details class="versus-faq group">
+          <summary class="flex items-start justify-between gap-6 cursor-pointer py-5 list-none">
+            <span class="font-semibold text-lg text-ink">Is AEM priced per user?</span>
+            <span class="w-8 h-8 rounded-full border border-gray-300 flex items-center justify-center shrink-0 transition group-open:rotate-45 text-gray-500"><svg viewBox="0 0 24 24" class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></span>
+          </summary>
+          <p class="text-gray-700 pb-5 m-0">User licenses are one line in an AEM quote, but they sit next to page views, API calls, storage and add-ons. A small editorial team doesn't guarantee a small bill.</p>
+        </details>
+        <details class="versus-faq group">
+          <summary class="flex items-start justify-between gap-6 cursor-pointer py-5 list-none">
+            <span class="font-semibold text-lg text-ink">What does it cost to move off AEM?</span>
+            <span class="w-8 h-8 rounded-full border border-gray-300 flex items-center justify-center shrink-0 transition group-open:rotate-45 text-gray-500"><svg viewBox="0 0 24 24" class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></span>
+          </summary>
+          <p class="text-gray-700 pb-5 m-0">It depends on how many sites, templates and integrations you run. Our free report at <a href="https://migration.content.one" class="text-royal hover:text-royalDark underline">migration.content.one</a> reads your public site in under a minute with no login needed, and <a href="https://www.content.one/on-demand-developers.html" class="text-royal hover:text-royalDark underline">Content.One's engineers on demand</a> can scope the move from there.</p>
+        </details>
       </div>
     </div>
   </section>
 
-  <!-- Related links (brief 3k) -->
+  <!-- Related links -->
   <section class="py-14 lg:py-20 bg-white border-t border-gray-100">
     <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
       <h2 class="font-display text-2xl md:text-3xl font-bold text-ink mb-8">Related</h2>
@@ -119,18 +251,22 @@
           <p class="text-xs font-semibold uppercase tracking-[0.14em] text-royal mb-3">Compare</p>
           <ul class="list-none m-0 p-0 space-y-2">
             <li><a href="/adobe-experience-manager-vs-content-one.html" class="text-sm text-ink hover:text-royal">Adobe Experience Manager vs Content.One</a></li>
+            <li><a href="/blog/aem-alternative-why-teams-are-walking-away-from-adobe-experience-manager/" class="text-sm text-ink hover:text-royal">AEM alternatives</a></li>
           </ul>
         </div>
         <div>
           <p class="text-xs font-semibold uppercase tracking-[0.14em] text-royal mb-3">Other pricing guides</p>
           <ul class="list-none m-0 p-0 space-y-2">
-            <li class="text-sm text-gray-500 italic">Populated as sibling pages ship.</li>
+            <li><a href="/cms-pricing/sitecore-pricing/" class="text-sm text-ink hover:text-royal">Sitecore pricing</a></li>
+            <li><a href="/cms-pricing/contentful-pricing/" class="text-sm text-ink hover:text-royal">Contentful pricing</a></li>
+            <li><a href="/cms-pricing/optimizely-cms-pricing/" class="text-sm text-ink hover:text-royal">Optimizely CMS pricing</a></li>
           </ul>
         </div>
         <div>
           <p class="text-xs font-semibold uppercase tracking-[0.14em] text-royal mb-3">Start here</p>
           <ul class="list-none m-0 p-0 space-y-2">
             <li><a href="/cms-pricing/" class="text-sm text-ink hover:text-royal">Enterprise CMS pricing comparison</a></li>
+            <li><a href="https://migration.content.one" class="text-sm text-ink hover:text-royal">Free migration report</a></li>
           </ul>
         </div>
       </div>
