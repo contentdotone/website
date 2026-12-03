@@ -1,0 +1,336 @@
+<!-- Kaya staging build brief (3 Dec 2026): /for-federated-nonprofits/ landing.
+     Standalone top-level view, ships its own DOCTYPE/head/nav/footer and
+     bypasses the loader.
+     NOTE: Kaya's brief refers to this page as /for-federated-nonprofits/
+     (clean URL). Clean URLs require a Zesty content item, which hasn't been
+     created yet. On staging this serves at /for-federated-nonprofits.html.
+     Preview: https://hj5v68xn-kaya-landing-pages-dec2026.webengine.zesty.io/for-federated-nonprofits.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nonprofit Website Platform for Chapters | Multi-Site CMS for Nonprofits | Content.One</title>
+  <meta name="description" content="A nonprofit website platform for chapters. Run your national site and every affiliate site on one multi-site CMS for nonprofits, with local control for local teams." />
+  <meta property="og:title" content="One website platform for every chapter | Content.One" />
+  <meta property="og:description" content="Run your national site and every affiliate site in one place, while local teams keep control of local content." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="https://hj5v68xn.media.zestyio.com/content-one-brand-2025.png" />
+  <link rel="canonical" href="https://www.content.one/for-federated-nonprofits.html" />
+  <link rel="icon" href="https://hj5v68xn.media.zestyio.com/content-one-brand-2025-square.png" type="image/png" sizes="196x196" />
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            royal: '#4255BD', royalDark: '#2F3F94', royalLite: '#8C9BE6',
+            royalBrand: '#31429B',
+            ink: '#0B0F1C', paper: '#FAFAFC',
+            band: '#ECEEF9',
+            heroDark: '#0C1027',
+            closeDark: '#060813',
+          },
+          fontFamily: {
+            display: ['"DM Sans"', 'system-ui', 'sans-serif'],
+            sans:    ['"DM Sans"', 'system-ui', 'sans-serif'],
+          },
+        },
+      },
+    };
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap" />
+
+  <style>
+    body { font-family: 'DM Sans', system-ui, sans-serif; margin: 0; background: #fff; color: #0B0F1C; }
+
+    /* Soft ping on the green dot inside the eyebrow pill */
+    @keyframes softPing {
+      0%   { transform: scale(1);   opacity: 0.6; }
+      70%  { transform: scale(2.1); opacity: 0;   }
+      100% { transform: scale(2.1); opacity: 0;   }
+    }
+    .dot-ping { position: relative; }
+    .dot-ping::after {
+      content: ""; position: absolute; inset: 0; border-radius: 9999px;
+      background: #22c55e; animation: softPing 2.4s cubic-bezier(0, 0, 0.2, 1) infinite;
+    }
+
+    /* Hexagon-outline texture on the hero (SVG data URI) */
+    .hex-bg {
+      background-color: #0C1027;
+      background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='56' height='64' viewBox='0 0 56 64'><g fill='none' stroke='%23ffffff' stroke-opacity='0.055' stroke-width='1'><path d='M28 2 L52 16 L52 48 L28 62 L4 48 L4 16 Z'/></g></svg>");
+      background-repeat: repeat;
+    }
+
+    .display-price { font-feature-settings: "ss01","tnum"; }
+  </style>
+
+  {{include /-/isolated-page-marketing-snippet.html}}
+</head>
+<body class="font-sans antialiased">
+
+<!-- ═══════════ NAV (identical across the three dec-2026 landings) ═══════════ -->
+<header class="bg-white border-b border-gray-100 sticky top-0 z-40">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex items-center justify-between py-3 gap-6">
+    <a href="/" class="flex items-center shrink-0">
+      <img src="https://hj5v68xn.media.zestyio.com/content-one-brand-2025.png" width="140" alt="Content.One" />
+    </a>
+    <nav class="hidden lg:flex items-center gap-7 text-sm font-medium text-ink">
+      <a href="/products/" class="hover:text-royal transition">Products</a>
+      <a href="/services/" class="hover:text-royal transition">Services</a>
+      <a href="/who-its-for/" class="hover:text-royal transition">Who it's for</a>
+      <a href="/customers/" class="hover:text-royal transition">Proof</a>
+      <a href="/resources/" class="hover:text-royal transition">Resources</a>
+    </nav>
+    <div class="flex items-center gap-3 shrink-0">
+      <a href="/plans.html" class="hidden sm:inline-flex items-center rounded-full border border-ink/15 text-ink hover:border-royal hover:text-royal font-semibold px-4 py-2 text-sm transition">
+        Plans
+      </a>
+      <a href="/contact-us/" class="inline-flex items-center rounded-full bg-royalBrand hover:bg-royalDark text-white font-semibold px-5 py-2 text-sm transition">
+        Book a Discovery call
+      </a>
+    </div>
+  </div>
+</header>
+
+<main>
+
+  <!-- ═══════════ 1 - HERO ═══════════ -->
+  <section class="hex-bg text-white">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-20 lg:py-28">
+      <!-- Eyebrow pill with animated green dot -->
+      <span class="inline-flex items-center gap-2 rounded-full bg-white text-ink px-3.5 py-1.5 text-xs font-semibold tracking-wide">
+        <span class="relative inline-flex items-center justify-center">
+          <span class="dot-ping block w-2 h-2 rounded-full bg-green-500"></span>
+        </span>
+        For federated nonprofits
+      </span>
+
+      <h1 class="font-display font-bold text-4xl md:text-5xl lg:text-6xl leading-[1.05] tracking-tight mt-6 max-w-4xl" style="letter-spacing:-1px;">
+        One website platform for every chapter.
+      </h1>
+
+      <p class="text-lg md:text-xl text-white/85 leading-relaxed mt-6 max-w-3xl">
+        Run your national site and every affiliate site in one place, while local teams keep control of local content. It's a nonprofit website platform for chapters, built as a multi-site CMS for nonprofits with federated structures.
+      </p>
+
+      <div class="flex flex-col sm:flex-row items-start sm:items-center gap-3 mt-10">
+        <a href="/contact-us/" class="inline-flex items-center gap-2 rounded-full bg-white text-royalBrand hover:bg-gray-100 font-semibold px-7 py-3.5 text-base transition shadow-sm">
+          <svg viewBox="0 0 24 24" class="w-4 h-4 text-amber-400" fill="currentColor" aria-hidden="true"><path d="M13 2 L4 14 h7 l-1 8 l9-12 h-7 z"/></svg>
+          Book a Discovery call
+        </a>
+        <a href="https://www.causecircle.org" target="_blank" rel="noopener" class="inline-flex items-center gap-2 rounded-full border border-white/30 text-white hover:bg-white/10 font-semibold px-6 py-3.5 text-base transition">
+          Start free with CauseCircle
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════ 2 - THE PROBLEM (white) ═══════════ -->
+  <section class="bg-white">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-20 lg:py-24">
+      <span class="text-xs font-semibold uppercase tracking-[0.18em] text-royal">The problem</span>
+      <h2 class="font-display font-bold text-3xl md:text-4xl lg:text-5xl text-ink leading-tight mt-3 max-w-3xl" style="letter-spacing:-0.6px;">
+        A different stack in every chapter is costing you donors.
+      </h2>
+      <p class="text-lg text-gray-700 leading-relaxed mt-6 max-w-3xl">
+        Each chapter has its own site, its own tools and its own logins. Your brand drifts and nobody can see what a donor costs you by location.
+      </p>
+    </div>
+  </section>
+
+  <!-- ═══════════ 3 - WHAT YOU GET (#ECEEF9) ═══════════ -->
+  <section class="bg-band">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-20 lg:py-24">
+      <span class="text-xs font-semibold uppercase tracking-[0.18em] text-royal">What you get</span>
+      <h2 class="font-display font-bold text-3xl md:text-4xl lg:text-5xl text-ink leading-tight mt-3 max-w-3xl" style="letter-spacing:-0.6px;">
+        A national site plus every affiliate site, under one roof.
+      </h2>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5 mt-12">
+        <article class="rounded-2xl bg-white p-7 border border-black/5">
+          <div class="w-11 h-11 rounded-xl bg-royalBrand/10 text-royalBrand flex items-center justify-center mb-5">
+            <svg viewBox="0 0 24 24" class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 11l9-8 9 8"/><path d="M5 10v10h14V10"/></svg>
+          </div>
+          <h3 class="font-display font-semibold text-xl text-ink">National website plus every affiliate site</h3>
+          <p class="text-gray-700 leading-relaxed mt-2">One platform runs the national site and every chapter site, with shared systems and shared data.</p>
+        </article>
+
+        <article class="rounded-2xl bg-white p-7 border border-black/5">
+          <div class="w-11 h-11 rounded-xl bg-royalBrand/10 text-royalBrand flex items-center justify-center mb-5">
+            <svg viewBox="0 0 24 24" class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 22s-7-5.5-7-12a7 7 0 1 1 14 0c0 6.5-7 12-7 12z"/><circle cx="12" cy="10" r="2.5"/></svg>
+          </div>
+          <h3 class="font-display font-semibold text-xl text-ink">Location directory</h3>
+          <p class="text-gray-700 leading-relaxed mt-2">A real locator that doubles as a mission tool, not a spreadsheet pasted on a page.</p>
+        </article>
+
+        <article class="rounded-2xl bg-white p-7 border border-black/5">
+          <div class="w-11 h-11 rounded-xl bg-royalBrand/10 text-royalBrand flex items-center justify-center mb-5">
+            <svg viewBox="0 0 24 24" class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h10"/></svg>
+          </div>
+          <h3 class="font-display font-semibold text-xl text-ink">Story program</h3>
+          <p class="text-gray-700 leading-relaxed mt-2">A repeatable way to collect and publish stories from every chapter, built in.</p>
+        </article>
+
+        <article class="rounded-2xl bg-white p-7 border border-black/5">
+          <div class="w-11 h-11 rounded-xl bg-royalBrand/10 text-royalBrand flex items-center justify-center mb-5">
+            <svg viewBox="0 0 24 24" class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M2 20c0-3.3 3.1-6 7-6s7 2.7 7 6"/><circle cx="17" cy="7" r="2.5"/><path d="M22 18c0-2.3-2-4-5-4"/></svg>
+          </div>
+          <h3 class="font-display font-semibold text-xl text-ink">Roles and approvals for every editor</h3>
+          <p class="text-gray-700 leading-relaxed mt-2">National keeps governance. Local teams get the freedom to move. Nobody fights over a staging URL.</p>
+        </article>
+
+        <article class="rounded-2xl bg-white p-7 border border-black/5">
+          <div class="w-11 h-11 rounded-xl bg-royalBrand/10 text-royalBrand flex items-center justify-center mb-5">
+            <svg viewBox="0 0 24 24" class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 12h4l3-8 4 16 3-8h4"/></svg>
+          </div>
+          <h3 class="font-display font-semibold text-xl text-ink">Migration and build by our engineers</h3>
+          <p class="text-gray-700 leading-relaxed mt-2">We move you off the patchwork. You don't have to hire a separate implementation shop.</p>
+        </article>
+
+        <article class="rounded-2xl bg-white p-7 border border-black/5">
+          <div class="w-11 h-11 rounded-xl bg-royalBrand/10 text-royalBrand flex items-center justify-center mb-5">
+            <svg viewBox="0 0 24 24" class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 19V5"/><path d="M4 19h16"/><path d="M8 15v-5"/><path d="M12 15V8"/><path d="M16 15v-9"/></svg>
+          </div>
+          <h3 class="font-display font-semibold text-xl text-ink">One place to see cost per donor</h3>
+          <p class="text-gray-700 leading-relaxed mt-2">See what a donor costs you by location, so leadership can actually steer.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════ 4 - THE PRICE (white) ═══════════ -->
+  <section class="bg-white">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-20 lg:py-24 text-center">
+      <span class="text-xs font-semibold uppercase tracking-[0.18em] text-royal">The price</span>
+      <h2 class="font-display font-bold text-3xl md:text-4xl text-ink mt-3" style="letter-spacing:-0.6px;">
+        National Website
+      </h2>
+      <p class="font-display font-bold text-royal display-price text-5xl md:text-7xl mt-6 leading-none" style="letter-spacing:-1.5px;">
+        from $42,000
+      </p>
+      <p class="text-lg text-gray-700 mt-4">a year, build and migration included.</p>
+
+      <div class="flex flex-col sm:flex-row items-center justify-center gap-3 mt-10">
+        <a href="/contact-us/" class="inline-flex items-center gap-2 rounded-full bg-royalBrand hover:bg-royalDark text-white font-semibold px-7 py-3.5 text-base transition">
+          Book a Discovery call
+        </a>
+        <a href="/plans.html" class="inline-flex items-center gap-2 rounded-full border border-ink/20 text-ink hover:border-royal hover:text-royal font-semibold px-6 py-3.5 text-base transition">
+          See all plans
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════ 5 - SALVATION ARMY PROOF (#ECEEF9) ═══════════ -->
+  <section class="bg-band">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-20 lg:py-24">
+      <span class="text-xs font-semibold uppercase tracking-[0.18em] text-royal">Proof</span>
+      <h2 class="font-display font-bold text-3xl md:text-4xl lg:text-5xl text-ink leading-tight mt-3 max-w-3xl" style="letter-spacing:-0.6px;">
+        The Salvation Army did it.
+      </h2>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-5 mt-12">
+        <div class="rounded-2xl bg-white p-8 border border-black/5">
+          <p class="font-display font-bold text-royal text-5xl leading-none" style="letter-spacing:-1px;">3,000+</p>
+          <p class="text-gray-700 mt-3 leading-relaxed">locations on one platform.</p>
+        </div>
+        <div class="rounded-2xl bg-white p-8 border border-black/5">
+          <p class="font-display font-bold text-royal text-5xl leading-none" style="letter-spacing:-1px;">5 to 1</p>
+          <p class="text-gray-700 mt-3 leading-relaxed">CMSs, after the move.</p>
+        </div>
+        <div class="rounded-2xl bg-white p-8 border border-black/5">
+          <p class="font-display font-bold text-royal text-5xl leading-none" style="letter-spacing:-1px;">50%</p>
+          <p class="text-gray-700 mt-3 leading-relaxed">more traffic from April to July.</p>
+        </div>
+      </div>
+
+      <p class="mt-10">
+        <a href="https://www.content.one/customers/salvation-army-ondemand-developers/" class="inline-flex items-center gap-2 text-royal font-semibold hover:underline">
+          Read the Salvation Army story
+          <svg viewBox="0 0 24 24" class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+        </a>
+      </p>
+    </div>
+  </section>
+
+  <!-- ═══════════ 6 - WHO IT ISN'T FOR (white) ═══════════ -->
+  <section class="bg-white">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-20 lg:py-24">
+      <span class="text-xs font-semibold uppercase tracking-[0.18em] text-royal">Who it isn't for</span>
+      <h2 class="font-display font-bold text-3xl md:text-4xl text-ink leading-tight mt-3 max-w-3xl" style="letter-spacing:-0.6px;">
+        One-site organizations with no chapters.
+      </h2>
+      <p class="text-lg text-gray-700 leading-relaxed mt-6 max-w-3xl">
+        If you run one organization with one site and no network of affiliates, this plan is more platform than you need. Start with CauseCircle, our free tool for storytelling nonprofits, and come back when you grow a federated footprint.
+      </p>
+      <p class="mt-6">
+        <a href="https://www.causecircle.org" target="_blank" rel="noopener" class="inline-flex items-center gap-2 text-royal font-semibold hover:underline">
+          Start free with CauseCircle
+          <svg viewBox="0 0 24 24" class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+        </a>
+      </p>
+    </div>
+  </section>
+
+  <!-- ═══════════ 7 - NEXT PRODUCT UP (white → card) ═══════════ -->
+  <section class="bg-white pb-20 lg:pb-28">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+      <article class="rounded-3xl bg-ink text-white p-10 lg:p-14 flex flex-col lg:flex-row lg:items-center gap-8 lg:gap-12">
+        <div class="flex-1">
+          <span class="text-xs font-semibold uppercase tracking-[0.18em] text-royalLite">Level up</span>
+          <h3 class="font-display font-bold text-2xl md:text-3xl mt-3 leading-tight" style="letter-spacing:-0.5px;">Enterprise Suite</h3>
+          <p class="text-white/80 leading-relaxed mt-3 max-w-xl">When one platform for every chapter isn't enough, the Enterprise Suite adds the deeper product set for complex national programs.</p>
+        </div>
+        <a href="/plans.html#enterprise-suite" class="inline-flex items-center gap-2 rounded-full bg-white text-royalBrand hover:bg-gray-100 font-semibold px-6 py-3.5 text-base transition shrink-0">
+          See Enterprise Suite
+          <svg viewBox="0 0 24 24" class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+        </a>
+      </article>
+    </div>
+  </section>
+
+  <!-- ═══════════ 8 - CLOSING BAND (#060813) ═══════════ -->
+  <section class="bg-[#060813] text-white">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-20 lg:py-24 text-center">
+      <h2 class="font-display font-bold text-3xl md:text-4xl lg:text-5xl leading-tight" style="letter-spacing:-0.8px;">
+        Run every chapter on one platform.
+      </h2>
+      <p class="text-lg text-white/80 mt-5 max-w-2xl mx-auto">Book a call with the team who moved The Salvation Army from five CMSs to one.</p>
+
+      <div class="flex flex-col sm:flex-row items-center justify-center gap-3 mt-10">
+        <a href="/contact-us/" class="inline-flex items-center gap-2 rounded-full bg-white text-royalBrand hover:bg-gray-100 font-semibold px-7 py-3.5 text-base transition shadow-sm">
+          <svg viewBox="0 0 24 24" class="w-4 h-4 text-amber-400" fill="currentColor" aria-hidden="true"><path d="M13 2 L4 14 h7 l-1 8 l9-12 h-7 z"/></svg>
+          Book a Discovery call
+        </a>
+        <a href="https://www.causecircle.org" target="_blank" rel="noopener" class="inline-flex items-center gap-2 rounded-full border border-white/30 text-white hover:bg-white/10 font-semibold px-6 py-3.5 text-base transition">
+          Start free with CauseCircle
+        </a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="bg-ink text-white py-10 border-t border-white/10">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row md:items-center md:justify-between gap-4">
+    <div class="flex items-center gap-3">
+      <img src="https://hj5v68xn.media.zestyio.com/content-one-brand-2025-square.png" width="24" alt="Content.One" />
+      <span class="text-sm text-white/70">&copy; 2026 Content.One, built for federated organizations.</span>
+    </div>
+    <div class="flex items-center gap-5 text-sm text-white/70">
+      <a href="/plans.html" class="hover:text-white">Plans</a>
+      <a href="/customers/salvation-army-ondemand-developers/" class="hover:text-white">Salvation Army story</a>
+      <a href="/contact-us/" class="hover:text-white">Contact</a>
+      <a href="/privacy-policy/" class="hover:text-white">Privacy</a>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
