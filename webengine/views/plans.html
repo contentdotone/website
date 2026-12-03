@@ -1,0 +1,373 @@
+<!-- /plans/ page. kaya's 3 Dec 2026 staging build brief.
+     STANDALONE top-level view (bypasses the loader). Ships its own
+     <!DOCTYPE>, <head>, Tailwind CDN, DM Sans, nav, footer.
+
+     URL NOTE: kaya's brief refers to this as "/plans/" (clean URL).
+     On staging this file serves at "/plans.html". The final "/plans/"
+     clean-URL redirect needs a Zesty admin content-item step (separate
+     ticket for ardeay / kaya). See PR body for the Discord message ref.
+
+     Brand tokens: royal #4255BD, ink #0B0F1C, alt band #ECEEF9.
+     DM Sans everywhere. No em dashes. No mid-sentence colons/semicolons. -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Plans for every size of nonprofit, Content.One</title>
+  <meta name="description" content="Start free with CauseCircle. Add Pro, Brand Kit, StoryHub, or a national website when your network is ready. Transparent plans, same platform." />
+  <meta property="og:title" content="Plans for every size of nonprofit, Content.One" />
+  <meta property="og:description" content="Start free. Add a product when your network is ready for it." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="https://hj5v68xn.media.zestyio.com/content-one-brand-2025.png" />
+  <link rel="canonical" href="https://www.content.one/plans/" />
+  <link rel="icon" href="https://hj5v68xn.media.zestyio.com/content-one-brand-2025-square.png" type="image/png" sizes="196x196" />
+
+  <!-- Tailwind CDN + brand tokens -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            royal: '#4255BD', royalDark: '#2F3F94', royalLite: '#8C9BE6',
+            ink: '#0B0F1C', paper: '#FAFAFC',
+            altband: '#ECEEF9',
+            success: '#10B981', warning: '#FFC24C',
+          },
+          fontFamily: {
+            display: ['"DM Sans"', 'system-ui', 'sans-serif'],
+            sans:    ['"DM Sans"', 'system-ui', 'sans-serif'],
+          },
+        },
+      },
+    };
+  </script>
+
+  <!-- DM Sans everywhere (kaya spec) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,wght@0,100..900;1,500&display=swap" />
+
+  <style>
+    body { font-family: 'DM Sans', system-ui, sans-serif; margin: 0; background: #fff; color: #0B0F1C; }
+    h1, h2, h3 { font-family: 'DM Sans', system-ui, sans-serif; letter-spacing: -0.02em; }
+
+    /* Pill buttons */
+    .kp-btn { display: inline-flex; align-items: center; justify-content: center; gap: 0.5rem;
+      border-radius: 9999px; padding: 0.8rem 1.6rem; font-weight: 600; font-size: 1rem;
+      transition: background .2s ease, color .2s ease, border-color .2s ease;
+      text-decoration: none; line-height: 1.1; }
+    .kp-btn--primary { background: #31429B; color: #fff; }
+    .kp-btn--primary:hover { background: #253274; }
+    .kp-btn--ghost { background: transparent; color: #31429B; border: 1.5px solid #31429B; }
+    .kp-btn--ghost:hover { background: #ECEEF9; }
+    .kp-btn--sm { padding: 0.55rem 1.1rem; font-size: 0.9rem; }
+    .kp-bolt { width: 0.9rem; height: 0.9rem; color: #FFC24C; }
+
+    /* Cards (equal height) */
+    .kp-card { display: flex; flex-direction: column; justify-content: space-between;
+      background: #fff; border: 1px solid rgba(11,15,28,0.08); border-radius: 1rem;
+      padding: 1.5rem; height: 100%; transition: box-shadow .2s ease, transform .2s ease, border-color .2s ease; }
+    .kp-card:hover { box-shadow: 0 16px 30px -22px rgba(66,85,189,0.35); border-color: rgba(66,85,189,0.25); transform: translateY(-2px); }
+    .kp-card__price { color: #4255BD; font-weight: 700; }
+    .kp-card__hint { color: #6A7290; font-size: 0.85rem; margin-top: 0.3rem; }
+
+    /* FAQ */
+    details.kp-faq > summary::-webkit-details-marker { display: none; }
+    details.kp-faq > summary::marker { content: ""; }
+    details.kp-faq[open] .kp-faq__icon { transform: rotate(45deg); }
+    .kp-faq__icon { transition: transform .2s ease; }
+
+    /* Form */
+    .kp-field { width: 100%; border: 1px solid rgba(11,15,28,0.15); border-radius: 0.6rem;
+      padding: 0.75rem 0.9rem; font-family: inherit; font-size: 1rem; background: #fff; }
+    .kp-field:focus { outline: 2px solid #4255BD; outline-offset: 1px; border-color: #4255BD; }
+
+    /* Dot indicator for eyebrow */
+    .kp-dot { position: relative; display: inline-flex; height: 0.5rem; width: 0.5rem; }
+    .kp-dot::before { content: ""; position: absolute; inset: 0; border-radius: 9999px;
+      background: #10B981; opacity: 0.55; animation: kp-ping 1.6s cubic-bezier(0,0,0.2,1) infinite; }
+    .kp-dot::after { content: ""; position: relative; display: inline-flex; width: 100%; height: 100%;
+      border-radius: 9999px; background: #10B981; }
+    @keyframes kp-ping { 75%,100% { transform: scale(2); opacity: 0; } }
+  </style>
+
+  {{include /-/isolated-page-marketing-snippet.html}}
+</head>
+<body class="font-sans">
+
+<!-- ════════════ NAV (per kaya spec) ════════════
+     Royal logo left; Products / Services / Who it's for / Proof / Resources
+     in dark ink; right side: Plans + Book a Discovery call. -->
+<header class="bg-white border-b border-gray-100 sticky top-0 z-40">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex items-center justify-between py-3">
+    <a href="/" class="flex items-center">
+      <img src="https://hj5v68xn.media.zestyio.com/content-one-brand-2025.png" width="140" alt="Content.One" />
+    </a>
+    <nav class="hidden md:flex items-center gap-6 text-sm font-medium" style="color:#0B0F1C;">
+      <a href="/products/" class="hover:text-royal transition">Products</a>
+      <a href="/services/" class="hover:text-royal transition">Services</a>
+      <a href="/who-its-for/" class="hover:text-royal transition">Who it's for</a>
+      <a href="/proof/" class="hover:text-royal transition">Proof</a>
+      <a href="/resources/" class="hover:text-royal transition">Resources</a>
+    </nav>
+    <div class="flex items-center gap-3">
+      <a href="/plans.html" class="hidden sm:inline-flex text-sm font-semibold text-ink hover:text-royal transition">Plans</a>
+      <a href="/contact-us/" class="kp-btn kp-btn--primary kp-btn--sm">
+        <svg class="kp-bolt" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M5.52.359A.5.5 0 0 1 6 0h4a.5.5 0 0 1 .474.658L8.694 6H12.5a.5.5 0 0 1 .395.807l-7 9a.5.5 0 0 1-.873-.454L6.823 9.5H3.5a.5.5 0 0 1-.48-.641l2.5-8.5z"/></svg>
+        Book a Discovery call
+      </a>
+    </div>
+  </div>
+</header>
+
+<main>
+
+  <!-- ════════════ HERO ════════════ -->
+  <section class="py-16 md:py-24 bg-white">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+      <span class="inline-flex items-center gap-2 rounded-full px-3 py-1.5 mb-6" style="background:#ECEEF9; color:#253274;">
+        <span class="kp-dot" aria-hidden="true"></span>
+        <span class="text-xs font-semibold tracking-[0.18em] uppercase">Plans</span>
+      </span>
+      <h1 class="font-bold text-ink mb-5" style="font-size: clamp(2.2rem, 5vw, 3.75rem); line-height:1.1;">
+        Plans for every size of nonprofit.
+      </h1>
+      <p class="mx-auto max-w-2xl text-lg md:text-xl" style="color:#4A5069;">
+        Start free. Add a product when your network is ready for it.
+      </p>
+    </div>
+  </section>
+
+  <!-- ════════════ 8-CARD GRID (4 x 2) ════════════ -->
+  <section class="pb-16 md:pb-20 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+      <!-- Top row. Priced -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5 mb-5">
+
+        <article class="kp-card">
+          <div>
+            <h3 class="font-semibold text-lg mb-2">CauseCircle</h3>
+            <p class="text-sm leading-relaxed mb-5" style="color:#4A5069;">Collect stories by QR code.</p>
+          </div>
+          <div class="flex flex-col gap-4 mt-3">
+            <span class="kp-card__price text-lg">Free</span>
+            <a href="https://www.causecircle.org" class="kp-btn kp-btn--primary kp-btn--sm w-full">Start free</a>
+          </div>
+        </article>
+
+        <article class="kp-card">
+          <div>
+            <h3 class="font-semibold text-lg mb-2">CauseCircle Pro</h3>
+            <p class="text-sm leading-relaxed mb-5" style="color:#4A5069;">Story goals, reminders and approvals across locations.</p>
+          </div>
+          <div class="flex flex-col gap-4 mt-3">
+            <div>
+              <span class="kp-card__price text-lg">From $100 a month</span>
+              <p class="kp-card__hint">$200 a month for 11 to 25 locations</p>
+            </div>
+            <a href="/causecircle-pro/" class="kp-btn kp-btn--ghost kp-btn--sm w-full">Explore Pro</a>
+          </div>
+        </article>
+
+        <article class="kp-card">
+          <div>
+            <h3 class="font-semibold text-lg mb-2">Brand Kit</h3>
+            <p class="text-sm leading-relaxed mb-5" style="color:#4A5069;">A brand portal for people and AI tools.</p>
+          </div>
+          <div class="flex flex-col gap-4 mt-3">
+            <span class="kp-card__price text-lg">$500 a month</span>
+            <a href="/brand-kit/" class="kp-btn kp-btn--ghost kp-btn--sm w-full">Explore Brand Kit</a>
+          </div>
+        </article>
+
+        <article class="kp-card">
+          <div>
+            <h3 class="font-semibold text-lg mb-2">StoryHub</h3>
+            <p class="text-sm leading-relaxed mb-5" style="color:#4A5069;">Stories on your own domain, with consent tracked.</p>
+          </div>
+          <div class="flex flex-col gap-4 mt-3">
+            <span class="kp-card__price text-lg">$25 a location a month</span>
+            <a href="/storyhub/" class="kp-btn kp-btn--ghost kp-btn--sm w-full">Explore StoryHub</a>
+          </div>
+        </article>
+
+      </div>
+
+      <!-- Bottom row. No price shown. "Speak with us" opens inline form -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+
+        <article class="kp-card">
+          <div>
+            <h3 class="font-semibold text-lg mb-2">Discovery</h3>
+            <p class="text-sm leading-relaxed mb-5" style="color:#4A5069;">An audit of your fundraising and sites, with a costed roadmap.</p>
+          </div>
+          <div class="mt-3">
+            <a href="#speak-with-us" class="kp-btn kp-btn--ghost kp-btn--sm w-full">Speak with us</a>
+          </div>
+        </article>
+
+        <article class="kp-card">
+          <div>
+            <h3 class="font-semibold text-lg mb-2">National Website</h3>
+            <p class="text-sm leading-relaxed mb-5" style="color:#4A5069;">The national site and every affiliate site.</p>
+          </div>
+          <div class="mt-3">
+            <a href="#speak-with-us" class="kp-btn kp-btn--ghost kp-btn--sm w-full">Speak with us</a>
+          </div>
+        </article>
+
+        <article class="kp-card">
+          <div>
+            <h3 class="font-semibold text-lg mb-2">Location Directory</h3>
+            <p class="text-sm leading-relaxed mb-5" style="color:#4A5069;">Every location and service, kept current.</p>
+          </div>
+          <div class="mt-3">
+            <a href="#speak-with-us" class="kp-btn kp-btn--ghost kp-btn--sm w-full">Speak with us</a>
+          </div>
+        </article>
+
+        <article class="kp-card">
+          <div>
+            <h3 class="font-semibold text-lg mb-2">Enterprise Suite</h3>
+            <p class="text-sm leading-relaxed mb-5" style="color:#4A5069;">Everything, bundled for a federation HQ.</p>
+          </div>
+          <div class="mt-3">
+            <a href="#speak-with-us" class="kp-btn kp-btn--ghost kp-btn--sm w-full">Speak with us</a>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════════ FAQ ════════════ -->
+  <section class="py-16 md:py-20" style="background:#ECEEF9;">
+    <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+      <h2 class="font-bold text-2xl md:text-3xl mb-8 text-center">A few common questions.</h2>
+
+      <div class="flex flex-col gap-3">
+
+        <details class="kp-faq bg-white rounded-xl p-5 border border-gray-200">
+          <summary class="flex items-center justify-between cursor-pointer font-semibold text-ink list-none">
+            <span>Which plan is right for us?</span>
+            <span class="kp-faq__icon text-royal text-2xl leading-none">+</span>
+          </summary>
+          <p class="mt-3 text-base leading-relaxed" style="color:#4A5069;">If you're a few locations collecting stories, start free with CauseCircle and add Pro when you want goals and approvals. If you run a national office with affiliates, the National Website plan or Enterprise Suite is the right fit. Not sure, start with Discovery and we'll map it for you.</p>
+        </details>
+
+        <details class="kp-faq bg-white rounded-xl p-5 border border-gray-200">
+          <summary class="flex items-center justify-between cursor-pointer font-semibold text-ink list-none">
+            <span>When should we add another product?</span>
+            <span class="kp-faq__icon text-royal text-2xl leading-none">+</span>
+          </summary>
+          <p class="mt-3 text-base leading-relaxed" style="color:#4A5069;">Add a product when the problem it solves becomes real. Pro when you want approvals across sites. Brand Kit when teams and AI tools keep asking for assets. StoryHub when stories need a home on your own domain. You don't pay for what you haven't turned on.</p>
+        </details>
+
+        <details class="kp-faq bg-white rounded-xl p-5 border border-gray-200">
+          <summary class="flex items-center justify-between cursor-pointer font-semibold text-ink list-none">
+            <span>What does "Speak with us" mean on the bottom row?</span>
+            <span class="kp-faq__icon text-royal text-2xl leading-none">+</span>
+          </summary>
+          <p class="mt-3 text-base leading-relaxed" style="color:#4A5069;">These are scoped engagements, so price depends on your footprint and what you already have in place. Tell us the shape of your network and we'll come back with a plan and a number. Nothing fluffy, no sales pressure.</p>
+        </details>
+
+        <details class="kp-faq bg-white rounded-xl p-5 border border-gray-200">
+          <summary class="flex items-center justify-between cursor-pointer font-semibold text-ink list-none">
+            <span>How does Discovery fit?</span>
+            <span class="kp-faq__icon text-royal text-2xl leading-none">+</span>
+          </summary>
+          <p class="mt-3 text-base leading-relaxed" style="color:#4A5069;">Discovery is a short paid project. We audit your fundraising and your sites, then hand back a costed roadmap you can take to your board. If you want to keep going with us after that, we credit the work into whatever plan you choose.</p>
+        </details>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════════ SALVATION ARMY PROOF STRIP ════════════ -->
+  <section class="py-14 md:py-16 bg-white">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-wrap items-center justify-center gap-x-8 gap-y-4 text-base md:text-lg" style="color:#4A5069;">
+        <span><strong class="text-ink font-bold">3,000+</strong> locations on one platform</span>
+        <span aria-hidden="true" style="color:#8C9BE6;">·</span>
+        <span><strong class="text-ink font-bold">5 to 1</strong> CMSs, after the move</span>
+        <span aria-hidden="true" style="color:#8C9BE6;">·</span>
+        <span><strong class="text-ink font-bold">50%</strong> more traffic from April to July</span>
+      </div>
+      <p class="text-center text-sm mt-3" style="color:#6A7290;">The Salvation Army, on Content.One.</p>
+    </div>
+  </section>
+
+  <!-- ════════════ SPEAK WITH US FORM ════════════
+       TODO(kaya): wire to the correct form endpoint; see
+       https://discord.com/channels/... message 1578033258858283148
+       Using ContentOneDemoForm as the shared site-wide Zoho endpoint.
+       that's what afp-san-diego-2026.html, afp-lead-2026.html and
+       culture-cares.html already point at. Form intentionally does NOT
+       send to /get-started/. -->
+  <section id="speak-with-us" class="py-16 md:py-20" style="background:#ECEEF9;">
+    <div class="max-w-2xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-8">
+        <h2 class="font-bold text-2xl md:text-3xl mb-3">Speak with us.</h2>
+        <p class="text-base md:text-lg" style="color:#4A5069;">Three fields, one email back from a real human.</p>
+      </div>
+
+      <form
+        action="https://forms.zohopublic.com/zestyio/form/ContentOneDemoForm/formperma/v5yu682DcRoFs5WJHMyNPgq30kitbSqJXuQGEZkwoVw/htmlRecords/submit"
+        name="plans-speak-with-us"
+        id="plans-speak-with-us"
+        method="POST"
+        accept-charset="UTF-8"
+        enctype="multipart/form-data"
+        class="bg-white rounded-2xl p-6 md:p-8 border border-gray-200 shadow-sm flex flex-col gap-4"
+      >
+        <input type="hidden" name="zf_referrer_name" value="plans-page" />
+        <input type="hidden" name="zf_redirect_url" value="https://www.content.one/thank-you/?type=speak-with-us&source=plans" />
+        <input type="hidden" name="zc_gad" value="" />
+
+        <label class="block">
+          <span class="block text-sm font-semibold mb-2 text-ink">First name</span>
+          <input type="text" name="Name_First" required maxlength="255" class="kp-field" placeholder="Alex" />
+        </label>
+
+        <label class="block">
+          <span class="block text-sm font-semibold mb-2 text-ink">Company</span>
+          <input type="text" name="SingleLine" required maxlength="255" class="kp-field" placeholder="Your organization" />
+        </label>
+
+        <label class="block">
+          <span class="block text-sm font-semibold mb-2 text-ink">Email</span>
+          <input type="email" name="Email" required maxlength="255" class="kp-field" placeholder="you@organization.org" />
+        </label>
+
+        <button type="submit" class="kp-btn kp-btn--primary mt-2 w-full sm:w-auto sm:self-start">
+          <svg class="kp-bolt" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M5.52.359A.5.5 0 0 1 6 0h4a.5.5 0 0 1 .474.658L8.694 6H12.5a.5.5 0 0 1 .395.807l-7 9a.5.5 0 0 1-.873-.454L6.823 9.5H3.5a.5.5 0 0 1-.48-.641l2.5-8.5z"/></svg>
+          Send
+        </button>
+
+        <p class="text-xs mt-1" style="color:#6A7290;">We'll reply from a real inbox. No marketing drip.</p>
+      </form>
+    </div>
+  </section>
+
+</main>
+
+<!-- ════════════ FOOTER ════════════ -->
+<footer class="bg-ink text-white py-10 border-t border-white/10">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row md:items-center md:justify-between gap-4">
+    <div class="flex items-center gap-3">
+      <img src="https://hj5v68xn.media.zestyio.com/content-one-brand-2025-square.png" width="24" alt="Content.One" />
+      <span class="text-sm text-white/70">&copy; 2026 Content.One, built for federated organizations.</span>
+    </div>
+    <div class="flex items-center gap-5 text-sm text-white/70">
+      <a href="/plans.html" class="hover:text-white">Plans</a>
+      <a href="/contact-us/" class="hover:text-white">Book a Discovery call</a>
+      <a href="/privacy-policy/" class="hover:text-white">Privacy</a>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
