@@ -1,8 +1,7 @@
-<!-- CMS pricing vendor page: Sitecore. Short-and-sweet shell per kaya's
-     2026-09-11 brief - Wordify copy fills in the H2 slots below. Estimator
-     component is Phase 2 of this cluster (spec in brief section 4).
-     Parent templateset: cms-pricing (needs Zesty admin creation).
-     URL: /cms-pricing/sitecore-pricing/ -->
+<!-- CMS pricing vendor page: Sitecore. Body copy per kaya 2026-12-02 final
+     delivery (Discord msg 1577765858619564153, PART 2 hub page 1 of 4).
+     Parent templateset: cms-pricing. URL: /cms-pricing/sitecore-pricing/
+     Meta title/description live on the content item in Zesty, not here. -->
 <div class="cms-pricing-vendor-page">
 
   <!-- Breadcrumb -->
@@ -17,11 +16,25 @@
   </nav>
 
   <!-- Hero -->
-  <section class="pt-6 pb-12 lg:pb-16 bg-white">
+  <section class="pt-6 pb-10 lg:pb-14 bg-white">
     <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
-      <h1 class="font-display text-4xl md:text-5xl lg:text-6xl font-bold text-ink mb-5 leading-[1.05]">Sitecore pricing in 2026</h1>
-      <p class="text-lg md:text-xl text-gray-700 leading-relaxed max-w-3xl mb-6">How much does Sitecore actually cost? We're gathering the numbers from public sources, buyer guides, and real deployments to give you a defensible three-year total. Full breakdown coming soon.</p>
-      <p class="text-sm text-gray-500 mb-0"><time datetime="2026-09-11">Last updated: September 2026</time></p>
+      <h1 class="font-display text-4xl md:text-5xl lg:text-6xl font-bold text-ink mb-5 leading-[1.05]"><strong>Sitecore Pricing</strong> in 2026: What It Actually Costs</h1>
+      <p class="text-lg md:text-xl text-gray-700 leading-relaxed max-w-3xl mb-6">The number on a Sitecore quote is rarely the number that hits your budget. Sitecore sells its platform in modules, the license moves with traffic and seats, and the certified partner who builds the site can bill more than the license before launch.</p>
+      <p class="text-sm text-gray-500 mb-0"><time datetime="2026-12-02">Last updated: December 2026</time></p>
+    </div>
+  </section>
+
+  <!-- Key takeaways -->
+  <section class="pb-10 lg:pb-14 bg-white">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="rounded-2xl border border-royal/20 bg-royal/5 p-6 md:p-8">
+        <p class="text-xs font-semibold uppercase tracking-[0.14em] text-royal mb-4 mt-0">Key takeaways</p>
+        <ul class="list-disc pl-5 m-0 space-y-3 text-gray-800 leading-relaxed">
+          <li>Sitecore doesn't publish prices for its CMS and DXP products. Buyers report a median <strong>Sitecore cost</strong> of $60,944 a year on <a href="https://www.vendr.com/marketplace/sitecore" class="text-royal hover:text-royalDark underline">Vendr</a>, with contracts from $8,687 to $396,007, as of December 2026.</li>
+          <li>The build can outrun the license. Vendr puts a basic implementation at $75,000 to $200,000 and a multi-site project at $200,000 to $500,000.</li>
+          <li>Content.One's license starts at $45,000 a year, and our <a href="https://www.content.one/on-demand-developers.html" class="text-royal hover:text-royalDark underline">on-demand developers</a> run the migration and build, so you don't sign a separate partner contract.</li>
+        </ul>
+      </div>
     </div>
   </section>
 
@@ -87,81 +100,202 @@
 
   {{include /components/cms-pricing-estimator.html}}
 
-  <!-- H2 slot: how [Vendor] prices (Wordify) -->
+  <!-- FAQPage structured data for the hub FAQ below -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "@id": "https://www.content.one/cms-pricing/sitecore-pricing/#faq",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "What does a Sitecore license cost on its own?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "There's no list price for the license on its own, since it's quoted with your modules and deployment. On-premises licenses also carry annual maintenance of 20% to 22% of license value, per Vendr, and long-term customers sometimes push that down to 15% to 18% at renewal."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How much does Sitecore Personalize cost?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Sitecore quotes Personalize separately from the CMS, priced on monthly tracked users, and you can license it with or without CDP. As of December 2026, Vendr estimates it starts around $25,000 to $50,000 a year at lower volumes."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Does Sitecore charge for upgrades?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Cloud subscriptions include maintenance and support. Vendr says major version upgrades can still need significant development work every two to three years, with customizations reworked each time, and that's the kind of work Content.One hands to its own engineers."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What does Sitecore hosting cost?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "XM Cloud includes hosting in the subscription. On-premises setups add $25,000 to $100,000 or more a year for servers, databases, CDN and monitoring, according to Vendr."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How much can you negotiate off a Sitecore quote?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Vendr's data shows buyers who combine multi-year terms, a credible competing bid and quarter-end timing often get 25% to 40% off the first proposal."
+        }
+      }
+    ]
+  }
+  </script>
+
+  <!-- How much does Sitecore cost per year? -->
   <section class="py-14 lg:py-20 bg-paper border-t border-gray-100">
     <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
-      <h2 class="font-display text-2xl md:text-3xl font-bold text-ink mb-4">How Sitecore prices</h2>
-      <p class="text-sm text-gray-500 italic">Model explainer coming soon.</p>
+      <h2 class="font-display text-2xl md:text-3xl font-bold text-ink mb-4"><strong>How much does Sitecore cost</strong> per year?</h2>
+      <div class="prose max-w-none text-gray-800 leading-relaxed space-y-5">
+        <p class="m-0">Sitecore pricing is quote-only for its CMS and DXP products. There's no public rate card for XM Cloud, XP, Content Hub or Personalize, and every contract is put together from the products, users, traffic and deployment model you pick.</p>
+        <p class="m-0">As of December 2026, buyers in <a href="https://www.vendr.com/marketplace/sitecore" class="text-royal hover:text-royalDark underline">Vendr's Sitecore data</a> report a median contract of $60,944 a year, with deals as small as $8,687 and as large as $396,007. That spread is the honest answer, because a single-site content license and a multi-module DXP contract sit in the same dataset. Vendr estimates that cloud deployments start around $50,000 to $100,000 a year for smaller setups.</p>
+        <p class="m-0">So settle which products you need before you call sales, and settle who builds the site too. A Sitecore quote leaves that to a partner, while Content.One puts its own developers on the job through its <a href="https://www.content.one/on-demand-developers.html" class="text-royal hover:text-royalDark underline">engineer on demand</a> service.</p>
+      </div>
     </div>
   </section>
 
-  <!-- H2 slot: cost breakdown table (Wordify) -->
+  <!-- What drives a Sitecore quote -->
   <section class="py-14 lg:py-20 bg-white border-t border-gray-100">
     <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
-      <h2 class="font-display text-2xl md:text-3xl font-bold text-ink mb-4">Cost breakdown</h2>
-      <p class="text-sm text-gray-500 italic">Detailed cost breakdown with sources coming soon.</p>
-      <p class="text-xs text-gray-500 mt-3 italic">Accurate as of September 2026.</p>
+      <h2 class="font-display text-2xl md:text-3xl font-bold text-ink mb-4">What drives a Sitecore quote</h2>
+      <p class="text-gray-800 leading-relaxed mb-4">Five things move the number, going by Vendr's guide.</p>
+      <ul class="list-disc pl-5 space-y-2 text-gray-800 leading-relaxed mb-5">
+        <li>Which products you license. XM Cloud or XP covers content, and Personalize, CDP, Content Hub, Search and Commerce are each priced on top.</li>
+        <li>Traffic, which sets the platform tier on cloud deployments.</li>
+        <li>Seats for content authors, marketers and developers.</li>
+        <li>Deployment model. SaaS, Sitecore-managed PaaS and on-premises each carry a different mix of license, hosting and maintenance fees.</li>
+        <li>Contract length, since a multi-year term usually buys a lower annual rate in exchange for locking in your module mix.</li>
+      </ul>
+      <p class="text-gray-800 leading-relaxed m-0">None of those five covers the people who build and run the site. That's a partner rate card, or on Content.One, <a href="https://www.content.one/on-demand-developers.html" class="text-royal hover:text-royalDark underline">developers on demand</a> from the vendor itself.</p>
     </div>
   </section>
 
-  <!-- H2 slot: worked example (Wordify) -->
+  <!-- Implementation and hidden costs -->
   <section class="py-14 lg:py-20 bg-paper border-t border-gray-100">
     <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
-      <h2 class="font-display text-2xl md:text-3xl font-bold text-ink mb-4">A worked example</h2>
-      <p class="text-sm text-gray-500 italic">Specific scenario with three-year numbers coming soon.</p>
+      <h2 class="font-display text-2xl md:text-3xl font-bold text-ink mb-4">Sitecore implementation and hidden costs</h2>
+      <div class="prose max-w-none text-gray-800 leading-relaxed space-y-5">
+        <p class="m-0">Sitecore builds usually run through certified partners, and that bill lands before your first page goes live. As of December 2026, <a href="https://www.vendr.com/marketplace/sitecore" class="text-royal hover:text-royalDark underline">Vendr</a> puts a basic implementation, meaning one simple site with standard integrations, at $75,000 to $200,000, and a mid-complexity project with multiple sites and several integrations at $200,000 to $500,000. Vendr also notes that implementation can exceed the annual license.</p>
+        <p class="m-0">The spending keeps going after launch. Vendr lists paid marketplace modules at $5,000 to $25,000 each, training at $10,000 to $50,000 or more, and ongoing maintenance and upgrades at 15% to 25% of the original implementation cost every year. On a $250,000 build, that last item works out to $37,500 to $62,500 a year before anyone ships a new feature.</p>
+        <p class="m-0">Then there's the team. Sitecore runs on .NET, or on a Next.js front end tied to Sitecore's own SDKs for XM Cloud, so you either hire developers who know that stack or keep a partner on retainer for every change your marketers can't make themselves. <a href="https://www.content.one/on-demand-developers.html" class="text-royal hover:text-royalDark underline">Content.One's developer service</a> is the third option, engineers from the vendor who already know the platform.</p>
+      </div>
     </div>
   </section>
 
-  <!-- H2 slot: what pushes the price up (Wordify) -->
+  <!-- How Content.One pricing compares -->
   <section class="py-14 lg:py-20 bg-white border-t border-gray-100">
-    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
-      <h2 class="font-display text-2xl md:text-3xl font-bold text-ink mb-4">What pushes Sitecore's price up</h2>
-      <p class="text-sm text-gray-500 italic">The multipliers that turn the quote into the real invoice - coming soon.</p>
-    </div>
-  </section>
-
-  <!-- H2 slot: Content.One for the same setup + proof block -->
-  <section class="py-14 lg:py-20 bg-paper border-t border-gray-100">
     <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
-      <h2 class="font-display text-2xl md:text-3xl font-bold text-ink mb-4">Content.One for the same setup</h2>
-      <p class="text-gray-600 leading-relaxed mb-6">Content.One replaces per-property licensing, agency-mediated migrations, and credit-based AI billing with one instance-based subscription. Positioning copy for a Sitecore-shaped buyer coming soon.</p>
+      <h2 class="font-display text-2xl md:text-3xl font-bold text-ink mb-4">How Content.One pricing compares</h2>
+      <div class="prose max-w-none text-gray-800 leading-relaxed space-y-5 mb-8">
+        <p class="m-0">Going by Vendr's buyer medians, the big enterprise CMS and DXP licenses land between roughly $50,000 and $100,000 a year before anyone builds anything. Sitecore's $60,944 sits inside that band, a little above <a href="https://www.vendr.com/marketplace/contentful" class="text-royal hover:text-royalDark underline">Contentful's $54,173</a> and below the $81,447 buyers report across all <a href="https://www.vendr.com/marketplace/optimizely" class="text-royal hover:text-royalDark underline">Optimizely products</a>, as of December 2026. Content.One's annual license starts at $45,000. A starting price and a median aren't the same measure, though, so the fair test is two quotes for the same scope.</p>
+        <p class="m-0">Most of the gap shows up in the build. When you move off Sitecore, Content.One's <a href="https://www.content.one/on-demand-developers.html" class="text-royal hover:text-royalDark underline">engineers on demand</a> run the migration and the build themselves, so there's no certified partner billing by the hour and no agency contract next to the license. The $75,000 to $500,000 partner build in Vendr's tiers goes to our engineers instead, on six- to twelve-month contracts. Ask for that engagement in the same quote as the license and compare the totals.</p>
+        <p class="m-0">The Salvation Army went from five CMS platforms to one this way, with content updates four times faster and no added headcount, according to <a href="https://www.content.one/customers/salvation-army-ondemand-developers/" class="text-royal hover:text-royalDark underline">its case study</a>.</p>
+      </div>
+
+      <div class="overflow-x-auto rounded-2xl border border-gray-200 mb-4">
+        <table class="w-full text-left text-sm md:text-base">
+          <thead class="bg-paper">
+            <tr>
+              <th class="px-4 py-3 font-display font-semibold text-ink border-b border-gray-200"></th>
+              <th class="px-4 py-3 font-display font-semibold text-ink border-b border-gray-200">Sitecore</th>
+              <th class="px-4 py-3 font-display font-semibold text-ink border-b border-gray-200">Content.One</th>
+            </tr>
+          </thead>
+          <tbody class="text-gray-700">
+            <tr class="border-b border-gray-100">
+              <th scope="row" class="px-4 py-4 font-semibold text-ink align-top">License</th>
+              <td class="px-4 py-4 align-top">Quote only. Buyers report a $60,944 median, from $8,687 to $396,007</td>
+              <td class="px-4 py-4 align-top">From $45,000 a year</td>
+            </tr>
+            <tr class="border-b border-gray-100">
+              <th scope="row" class="px-4 py-4 font-semibold text-ink align-top">Implementation</th>
+              <td class="px-4 py-4 align-top">Partner-led. $75,000 to $200,000 basic, $200,000 to $500,000 multi-site</td>
+              <td class="px-4 py-4 align-top">Our engineers run the migration and build, scoped in your quote. No agency or partner fees</td>
+            </tr>
+            <tr>
+              <th scope="row" class="px-4 py-4 font-semibold text-ink align-top">Developer help</th>
+              <td class="px-4 py-4 align-top">Your own Sitecore developers or a certified partner</td>
+              <td class="px-4 py-4 align-top">Content.One engineers, booked when you need them</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="text-xs text-gray-500 italic mb-6">Accurate as of December 2026. Sitecore figures from <a href="https://www.vendr.com/marketplace/sitecore" class="text-royal hover:text-royalDark underline">Vendr</a>.</p>
+
+      <div class="prose max-w-none text-gray-800 leading-relaxed space-y-5 mb-8">
+        <p class="m-0">If your Sitecore quote comes with a partner statement of work, compare that line first.</p>
+        <p class="m-0">Renegotiating can still be the right call if you're already on Sitecore. If your team leans on Personalize and CDP every day, that depth is hard to match, and a well-timed renewal takes a lot off the license. It won't touch the partner bill, the upgrade work or the developers you keep on hand.</p>
+        <p class="m-0">Sitecore's license comes down with negotiation, and the partner build doesn't go away. Run your domain through our <a href="https://migration.content.one" class="text-royal hover:text-royalDark underline">free migration report</a> for a complexity score and a savings estimate, read the <a href="https://www.content.one/sitecore-vs-content-one.html" class="text-royal hover:text-royalDark underline">Sitecore vs Content.One</a> comparison, see why teams pick a <a href="https://www.content.one/blog/sitecore-alternative/" class="text-royal hover:text-royalDark underline">Sitecore alternative</a>, or check <a href="https://www.content.one/cms-pricing/" class="text-royal hover:text-royalDark underline">how other CMS platforms price</a>.</p>
+      </div>
+
       <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
-        <a href="/customers/salvation-army-federated-websites/" class="rounded-2xl border border-gray-200 bg-white p-6 flex items-center justify-center min-h-[120px] hover:border-royal hover:shadow-sm transition">
+        <a href="/customers/salvation-army-federated-websites/" class="rounded-2xl border border-gray-200 bg-paper p-6 flex items-center justify-center min-h-[120px] hover:border-royal hover:shadow-sm transition">
           <img src="https://hj5v68xn.media.zestyio.com/the_salvation_army_reversed.svg" alt="The Salvation Army" class="h-10 w-auto object-contain" style="filter:brightness(0);opacity:.6" loading="lazy" />
         </a>
-        <a href="/customers/sony/" class="rounded-2xl border border-gray-200 bg-white p-6 flex items-center justify-center min-h-[120px] hover:border-royal hover:shadow-sm transition">
+        <a href="/customers/sony/" class="rounded-2xl border border-gray-200 bg-paper p-6 flex items-center justify-center min-h-[120px] hover:border-royal hover:shadow-sm transition">
           <img src="https://hj5v68xn.media.zestyio.com/sony_reversed.svg" alt="Sony" class="h-6 w-auto object-contain" style="filter:brightness(0);opacity:.6" loading="lazy" />
         </a>
-        <a href="/customers/singlife/" class="rounded-2xl border border-gray-200 bg-white p-6 flex items-center justify-center min-h-[120px] hover:border-royal hover:shadow-sm transition">
+        <a href="/customers/singlife/" class="rounded-2xl border border-gray-200 bg-paper p-6 flex items-center justify-center min-h-[120px] hover:border-royal hover:shadow-sm transition">
           <img src="https://hj5v68xn.media.zestyio.com/singlife_reversed.svg" alt="Singlife" class="h-6 w-auto object-contain" style="filter:brightness(0);opacity:.6" loading="lazy" />
         </a>
       </div>
     </div>
   </section>
 
-  <!-- FAQ slot -->
-  <section class="py-14 lg:py-20 bg-white border-t border-gray-100">
-    <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
-      <h2 class="font-display text-2xl md:text-3xl font-bold text-ink mb-4">Frequently asked questions</h2>
-      <p class="text-sm text-gray-500 italic">Coming soon.</p>
-    </div>
-  </section>
-
-  <!-- Methodology + Sources slots -->
+  <!-- FAQ -->
   <section class="py-14 lg:py-20 bg-paper border-t border-gray-100">
-    <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 md:grid-cols-2 gap-8">
-      <div>
-        <h3 class="font-display text-lg font-semibold text-ink mb-2">How we estimated this</h3>
-        <p class="text-sm text-gray-600 mb-2">Ranges are built from public pricing, buyer guides, analyst reports, and deployment interviews. Methodology write-up coming soon.</p>
-      </div>
-      <div>
-        <h3 class="font-display text-lg font-semibold text-ink mb-2">Sources</h3>
-        <p class="text-sm text-gray-500 italic">Numbered source list coming soon.</p>
+    <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+      <h2 class="font-display text-2xl md:text-3xl font-bold text-ink mb-6"><strong>Sitecore pricing</strong> FAQs</h2>
+      <div class="grid gap-0 divide-y divide-gray-200 border-y border-gray-200">
+        <details open class="versus-faq group">
+          <summary class="flex items-start justify-between gap-6 cursor-pointer py-5 list-none">
+            <span class="font-semibold text-lg text-ink">What does a Sitecore license cost on its own?</span>
+            <span class="w-8 h-8 rounded-full border border-gray-300 flex items-center justify-center shrink-0 transition group-open:rotate-45 text-gray-500"><svg viewBox="0 0 24 24" class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></span>
+          </summary>
+          <p class="text-gray-700 pb-5 m-0">There's no list price for the license on its own, since it's quoted with your modules and deployment. On-premises licenses also carry annual maintenance of 20% to 22% of license value, per Vendr, and long-term customers sometimes push that down to 15% to 18% at renewal.</p>
+        </details>
+        <details class="versus-faq group">
+          <summary class="flex items-start justify-between gap-6 cursor-pointer py-5 list-none">
+            <span class="font-semibold text-lg text-ink">How much does Sitecore Personalize cost?</span>
+            <span class="w-8 h-8 rounded-full border border-gray-300 flex items-center justify-center shrink-0 transition group-open:rotate-45 text-gray-500"><svg viewBox="0 0 24 24" class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></span>
+          </summary>
+          <p class="text-gray-700 pb-5 m-0">Sitecore quotes Personalize separately from the CMS, priced on monthly tracked users, and you can license it with or without CDP. As of December 2026, Vendr estimates it starts around $25,000 to $50,000 a year at lower volumes.</p>
+        </details>
+        <details class="versus-faq group">
+          <summary class="flex items-start justify-between gap-6 cursor-pointer py-5 list-none">
+            <span class="font-semibold text-lg text-ink">Does Sitecore charge for upgrades?</span>
+            <span class="w-8 h-8 rounded-full border border-gray-300 flex items-center justify-center shrink-0 transition group-open:rotate-45 text-gray-500"><svg viewBox="0 0 24 24" class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></span>
+          </summary>
+          <p class="text-gray-700 pb-5 m-0">Cloud subscriptions include maintenance and support. Vendr says major version upgrades can still need significant development work every two to three years, with customizations reworked each time, and that's the kind of work Content.One hands to <a href="https://www.content.one/on-demand-developers.html" class="text-royal hover:text-royalDark underline">its own engineers</a>.</p>
+        </details>
+        <details class="versus-faq group">
+          <summary class="flex items-start justify-between gap-6 cursor-pointer py-5 list-none">
+            <span class="font-semibold text-lg text-ink">What does Sitecore hosting cost?</span>
+            <span class="w-8 h-8 rounded-full border border-gray-300 flex items-center justify-center shrink-0 transition group-open:rotate-45 text-gray-500"><svg viewBox="0 0 24 24" class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></span>
+          </summary>
+          <p class="text-gray-700 pb-5 m-0">XM Cloud includes hosting in the subscription. On-premises setups add $25,000 to $100,000 or more a year for servers, databases, CDN and monitoring, according to Vendr.</p>
+        </details>
+        <details class="versus-faq group">
+          <summary class="flex items-start justify-between gap-6 cursor-pointer py-5 list-none">
+            <span class="font-semibold text-lg text-ink">How much can you negotiate off a Sitecore quote?</span>
+            <span class="w-8 h-8 rounded-full border border-gray-300 flex items-center justify-center shrink-0 transition group-open:rotate-45 text-gray-500"><svg viewBox="0 0 24 24" class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></span>
+          </summary>
+          <p class="text-gray-700 pb-5 m-0">Vendr's data shows buyers who combine multi-year terms, a credible competing bid and quarter-end timing often get 25% to 40% off the first proposal.</p>
+        </details>
       </div>
     </div>
   </section>
 
-  <!-- Related links (brief 3k) -->
+  <!-- Related links -->
   <section class="py-14 lg:py-20 bg-white border-t border-gray-100">
     <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
       <h2 class="font-display text-2xl md:text-3xl font-bold text-ink mb-8">Related</h2>
@@ -170,18 +304,22 @@
           <p class="text-xs font-semibold uppercase tracking-[0.14em] text-royal mb-3">Compare</p>
           <ul class="list-none m-0 p-0 space-y-2">
             <li><a href="/sitecore-vs-content-one.html" class="text-sm text-ink hover:text-royal">Sitecore vs Content.One</a></li>
+            <li><a href="/blog/sitecore-alternative/" class="text-sm text-ink hover:text-royal">Sitecore alternatives</a></li>
           </ul>
         </div>
         <div>
           <p class="text-xs font-semibold uppercase tracking-[0.14em] text-royal mb-3">Other pricing guides</p>
           <ul class="list-none m-0 p-0 space-y-2">
-            <li class="text-sm text-gray-500 italic">Populated as sibling pages ship.</li>
+            <li><a href="/cms-pricing/adobe-experience-manager-pricing/" class="text-sm text-ink hover:text-royal">Adobe Experience Manager pricing</a></li>
+            <li><a href="/cms-pricing/contentful-pricing/" class="text-sm text-ink hover:text-royal">Contentful pricing</a></li>
+            <li><a href="/cms-pricing/optimizely-cms-pricing/" class="text-sm text-ink hover:text-royal">Optimizely CMS pricing</a></li>
           </ul>
         </div>
         <div>
           <p class="text-xs font-semibold uppercase tracking-[0.14em] text-royal mb-3">Start here</p>
           <ul class="list-none m-0 p-0 space-y-2">
             <li><a href="/cms-pricing/" class="text-sm text-ink hover:text-royal">Enterprise CMS pricing comparison</a></li>
+            <li><a href="https://migration.content.one" class="text-sm text-ink hover:text-royal">Free migration report</a></li>
           </ul>
         </div>
       </div>
