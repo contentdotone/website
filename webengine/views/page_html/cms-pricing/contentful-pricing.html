@@ -1,8 +1,7 @@
-<!-- CMS pricing vendor page: Contentful. Short-and-sweet shell per kaya's
-     2026-09-11 brief - Wordify copy fills in the H2 slots below. Estimator
-     component is Phase 2 of this cluster (spec in brief section 4).
-     Parent templateset: cms-pricing (needs Zesty admin creation).
-     URL: /cms-pricing/contentful-pricing/ -->
+<!-- CMS pricing vendor page: Contentful. Body copy per kaya 2026-12-02 final
+     delivery (Discord msg 1577765858619564153, PART 2 hub page 3 of 4).
+     Parent templateset: cms-pricing. URL: /cms-pricing/contentful-pricing/
+     Meta title/description live on the content item in Zesty, not here. -->
 <div class="cms-pricing-vendor-page">
 
   <!-- Breadcrumb -->
@@ -17,11 +16,25 @@
   </nav>
 
   <!-- Hero -->
-  <section class="pt-6 pb-12 lg:pb-16 bg-white">
+  <section class="pt-6 pb-10 lg:pb-14 bg-white">
     <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
-      <h1 class="font-display text-4xl md:text-5xl lg:text-6xl font-bold text-ink mb-5 leading-[1.05]">Contentful pricing in 2026</h1>
-      <p class="text-lg md:text-xl text-gray-700 leading-relaxed max-w-3xl mb-6">How much does Contentful actually cost? We're gathering the numbers from public sources, buyer guides, and real deployments to give you a defensible three-year total. Full breakdown coming soon.</p>
-      <p class="text-sm text-gray-500 mb-0"><time datetime="2026-09-11">Last updated: September 2026</time></p>
+      <h1 class="font-display text-4xl md:text-5xl lg:text-6xl font-bold text-ink mb-5 leading-[1.05]"><strong>Contentful Pricing</strong> in 2026: What It Actually Costs</h1>
+      <p class="text-lg md:text-xl text-gray-700 leading-relaxed max-w-3xl mb-6">If you're a small team with one site and a developer, Contentful will cost you less than Content.One. Lite runs $3,600 a year, and Content.One's license starts at $45,000. The comparison changes once you're on an Enterprise contract, running a network of sites and paying someone to build the front end.</p>
+      <p class="text-sm text-gray-500 mb-0"><time datetime="2026-12-02">Last updated: December 2026</time></p>
+    </div>
+  </section>
+
+  <!-- Key takeaways -->
+  <section class="pb-10 lg:pb-14 bg-white">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="rounded-2xl border border-royal/20 bg-royal/5 p-6 md:p-8">
+        <p class="text-xs font-semibold uppercase tracking-[0.14em] text-royal mb-4 mt-0">Key takeaways</p>
+        <ul class="list-disc pl-5 m-0 space-y-3 text-gray-800 leading-relaxed">
+          <li>Contentful publishes its entry plans, Free and Lite at $300 a month, and quotes Enterprise (<a href="https://www.contentful.com/pricing/" class="text-royal hover:text-royalDark underline">Contentful pricing</a>, as of December 2026). Buyers report a median <strong>Contentful cost</strong> of $54,173 a year on <a href="https://www.vendr.com/marketplace/contentful" class="text-royal hover:text-royalDark underline">Vendr</a>.</li>
+          <li>The front end is the cost the pricing page doesn't show. Contentful is headless, so building and hosting the website is on you, and Studio and Personalization are priced separately.</li>
+          <li>For a small team, Contentful Lite costs far less than Content.One, whose license starts at $45,000 a year. Content.One fits when you run many governed sites and want the vendor's <a href="https://www.content.one/on-demand-developers.html" class="text-royal hover:text-royalDark underline">engineers on demand</a> doing the build.</li>
+        </ul>
+      </div>
     </div>
   </section>
 
@@ -36,81 +49,220 @@
     </div>
   </section>
 
-  <!-- H2 slot: how [Vendor] prices (Wordify) -->
+  <!-- FAQPage structured data for the hub FAQ below -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "@id": "https://www.content.one/cms-pricing/contentful-pricing/#faq",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "What does Contentful enterprise pricing look like?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "It's quote-only, and the largest Contentful contract in Vendr's buyer data runs $128,183 a year. The quote is built around spaces, environments, locales and add-ons, so a multi-brand setup prices nothing like a single site."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Can you negotiate a Contentful contract?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. Vendr's buyers saved 11% on average across 167 purchases, and it reports that two- to three-year terms typically bring 15% to 30% off compared with annual deals."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Does Contentful host my website?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "It hosts your content and serves it through its API, but not the website itself. Contentful also has no self-hosted option, per Vendr, so your content always lives on Contentful's infrastructure."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Is Contentful's free plan enough for a production site?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Vendr's view is that the Free plan suits testing and is typically too small for production use. Teams often move to a paid plan once traffic or content volume grows."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Who builds the front end on Contentful?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Your own developers or an agency you hire, since Contentful's plans stop at the API. Get that estimate in writing before you compare platforms, because on Content.One the same work goes to our on-demand engineering team and can sit in one quote with the license."
+        }
+      }
+    ]
+  }
+  </script>
+
+  <!-- How much does Contentful cost per year? -->
   <section class="py-14 lg:py-20 bg-paper border-t border-gray-100">
     <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
-      <h2 class="font-display text-2xl md:text-3xl font-bold text-ink mb-4">How Contentful prices</h2>
-      <p class="text-sm text-gray-500 italic">Model explainer coming soon.</p>
+      <h2 class="font-display text-2xl md:text-3xl font-bold text-ink mb-4"><strong>How much does Contentful cost</strong> per year?</h2>
+      <p class="text-gray-800 leading-relaxed mb-5">Contentful is one of the few enterprise CMS vendors that publishes prices, at least at the bottom of the range.</p>
+
+      <div class="overflow-x-auto rounded-2xl border border-gray-200 mb-3">
+        <table class="w-full text-left text-sm md:text-base">
+          <thead class="bg-white">
+            <tr>
+              <th class="px-4 py-3 font-display font-semibold text-ink border-b border-gray-200">Plan or add-on</th>
+              <th class="px-4 py-3 font-display font-semibold text-ink border-b border-gray-200">Published price</th>
+            </tr>
+          </thead>
+          <tbody class="text-gray-700 bg-white">
+            <tr class="border-b border-gray-100"><td class="px-4 py-3 align-top">Free</td><td class="px-4 py-3 align-top">$0</td></tr>
+            <tr class="border-b border-gray-100"><td class="px-4 py-3 align-top">Lite</td><td class="px-4 py-3 align-top">$300 a month</td></tr>
+            <tr class="border-b border-gray-100"><td class="px-4 py-3 align-top">Extra Lite space</td><td class="px-4 py-3 align-top">$850 a month each</td></tr>
+            <tr class="border-b border-gray-100"><td class="px-4 py-3 align-top">Enterprise</td><td class="px-4 py-3 align-top">Custom quote</td></tr>
+            <tr><td class="px-4 py-3 align-top">Studio, Personalization, AI Actions</td><td class="px-4 py-3 align-top">Priced separately</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="text-xs text-gray-500 italic mb-6">From the <a href="https://www.contentful.com/pricing/" class="text-royal hover:text-royalDark underline">Contentful pricing page</a>, accurate as of December 2026.</p>
+
+      <div class="prose max-w-none text-gray-800 leading-relaxed space-y-5">
+        <p class="m-0">If one Lite space covers your site, you may never need a sales call.</p>
+        <p class="m-0">Larger buyers usually end up on Enterprise, which is quote-only. Across 167 purchases tracked by <a href="https://www.vendr.com/marketplace/contentful" class="text-royal hover:text-royalDark underline">Vendr</a>, buyers report a median Contentful contract of $54,173 a year as of December 2026, ranging from $24,050 to $128,183. That figure covers the content platform alone, with no website attached, and the website is the part <a href="https://www.content.one/on-demand-developers.html" class="text-royal hover:text-royalDark underline">Content.One's on-demand developers</a> build for teams that switch.</p>
+      </div>
     </div>
   </section>
 
-  <!-- H2 slot: cost breakdown table (Wordify) -->
+  <!-- What drives a Contentful quote -->
   <section class="py-14 lg:py-20 bg-white border-t border-gray-100">
     <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
-      <h2 class="font-display text-2xl md:text-3xl font-bold text-ink mb-4">Cost breakdown</h2>
-      <p class="text-sm text-gray-500 italic">Detailed cost breakdown with sources coming soon.</p>
-      <p class="text-xs text-gray-500 mt-3 italic">Accurate as of September 2026.</p>
+      <h2 class="font-display text-2xl md:text-3xl font-bold text-ink mb-4">What drives a Contentful quote</h2>
+      <p class="text-gray-800 leading-relaxed mb-4">Most Contentful bills grow along a handful of lines.</p>
+      <ul class="list-disc pl-5 space-y-2 text-gray-800 leading-relaxed mb-5">
+        <li>API calls, which climb with traffic and with how often your content changes.</li>
+        <li>Spaces, since each extra Lite space adds $850 a month and a multi-brand setup can need several.</li>
+        <li>Users, locales and environments, each capped by plan.</li>
+        <li>Add-on products, such as Studio for visual page building and Personalization.</li>
+        <li>Overages past your included limits, which Vendr says can add 10% to 30% to monthly costs when usage spikes.</li>
+      </ul>
+      <p class="text-gray-800 leading-relaxed m-0">The list stops at the edge of the platform. Whoever builds your front end bills on top, and on Content.One that's our <a href="https://www.content.one/on-demand-developers.html" class="text-royal hover:text-royalDark underline">developers on demand</a> instead of an agency.</p>
     </div>
   </section>
 
-  <!-- H2 slot: worked example (Wordify) -->
+  <!-- Implementation and hidden costs -->
   <section class="py-14 lg:py-20 bg-paper border-t border-gray-100">
     <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
-      <h2 class="font-display text-2xl md:text-3xl font-bold text-ink mb-4">A worked example</h2>
-      <p class="text-sm text-gray-500 italic">Specific scenario with three-year numbers coming soon.</p>
+      <h2 class="font-display text-2xl md:text-3xl font-bold text-ink mb-4">Contentful implementation and hidden costs</h2>
+      <div class="prose max-w-none text-gray-800 leading-relaxed space-y-5">
+        <p class="m-0">Contentful is headless, meaning it stores your content and serves it through an API but doesn't build or host the website people see. Your team or an agency builds that front end, hosts it and keeps it running, unless the CMS vendor does it for you, which is what <a href="https://www.content.one/on-demand-developers.html" class="text-royal hover:text-royalDark underline">Content.One's developer service</a> is for. None of that appears on Contentful's pricing page.</p>
+        <p class="m-0">There's no reliable public figure for a Contentful front-end build, because the cost depends on your framework, your integrations and how many sites you run, so be wary of anyone quoting one flat number. What Vendr does put a number on, as of December 2026, is the usage side. Overages, extra environments and premium support can add 20% to 50% to the base subscription, which on a $54,173 median contract comes to roughly $10,800 to $27,100 a year before the front end. Implementation, migration and integration work are quoted separately too, and Vendr says onboarding and training alone can add thousands to tens of thousands of dollars.</p>
+        <p class="m-0">If you have one brand, in-house developers who like the stack and no plans to add sites, Contentful plus your own front end is a sensible setup, and switching wouldn't pay for itself. It gets harder to justify when every new region means another space, another front-end deployment and another round of agency hours.</p>
+      </div>
     </div>
   </section>
 
-  <!-- H2 slot: what pushes the price up (Wordify) -->
+  <!-- How Content.One pricing compares -->
   <section class="py-14 lg:py-20 bg-white border-t border-gray-100">
-    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
-      <h2 class="font-display text-2xl md:text-3xl font-bold text-ink mb-4">What pushes Contentful's price up</h2>
-      <p class="text-sm text-gray-500 italic">The multipliers that turn the quote into the real invoice - coming soon.</p>
-    </div>
-  </section>
-
-  <!-- H2 slot: Content.One for the same setup + proof block -->
-  <section class="py-14 lg:py-20 bg-paper border-t border-gray-100">
     <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
-      <h2 class="font-display text-2xl md:text-3xl font-bold text-ink mb-4">Content.One for the same setup</h2>
-      <p class="text-gray-600 leading-relaxed mb-6">Content.One replaces per-property licensing, agency-mediated migrations, and credit-based AI billing with one instance-based subscription. Positioning copy for a Contentful-shaped buyer coming soon.</p>
+      <h2 class="font-display text-2xl md:text-3xl font-bold text-ink mb-4">How Content.One pricing compares</h2>
+      <div class="prose max-w-none text-gray-800 leading-relaxed space-y-5 mb-8">
+        <p class="m-0">Vendr's buyer medians put enterprise CMS licenses for a typical buyer between about $50,000 and $100,000 a year, build excluded. Contentful's $54,173 sits near the bottom of that band, below <a href="https://www.vendr.com/marketplace/sitecore" class="text-royal hover:text-royalDark underline">Sitecore</a> at $60,944 and <a href="https://www.vendr.com/marketplace/optimizely" class="text-royal hover:text-royalDark underline">Optimizely's</a> all-product median of $81,447, as of December 2026. Content.One's license can be as low as $45,000 a year, under Contentful's Enterprise median and far above Lite. If Lite covers you, stay on Lite.</p>
+        <p class="m-0">What changes the comparison is who builds and hosts the website. Content.One includes hosting, and when you leave Contentful, our <a href="https://www.content.one/on-demand-developers.html" class="text-royal hover:text-royalDark underline">engineer on demand</a> team migrates your content and builds the front end, so you don't hire an agency for the rebuild or keep paying one to run it. The engineering service runs on six- to twelve-month contracts, so ask for it on the same quote as your license and hold that total against your agency's estimate.</p>
+      </div>
+
+      <div class="overflow-x-auto rounded-2xl border border-gray-200 mb-4">
+        <table class="w-full text-left text-sm md:text-base">
+          <thead class="bg-paper">
+            <tr>
+              <th class="px-4 py-3 font-display font-semibold text-ink border-b border-gray-200"></th>
+              <th class="px-4 py-3 font-display font-semibold text-ink border-b border-gray-200">Contentful</th>
+              <th class="px-4 py-3 font-display font-semibold text-ink border-b border-gray-200">Content.One</th>
+            </tr>
+          </thead>
+          <tbody class="text-gray-700">
+            <tr class="border-b border-gray-100">
+              <th scope="row" class="px-4 py-4 font-semibold text-ink align-top">License</th>
+              <td class="px-4 py-4 align-top">Free, Lite at $300 a month, Enterprise quote only, with buyers reporting a $54,173 median</td>
+              <td class="px-4 py-4 align-top">From $45,000 a year</td>
+            </tr>
+            <tr class="border-b border-gray-100">
+              <th scope="row" class="px-4 py-4 font-semibold text-ink align-top">Implementation</th>
+              <td class="px-4 py-4 align-top">You build and host the front end, in-house or through an agency</td>
+              <td class="px-4 py-4 align-top">Content.One engineers migrate the content and build the front end, scoped in your quote. Hosting included, no agency fees</td>
+            </tr>
+            <tr>
+              <th scope="row" class="px-4 py-4 font-semibold text-ink align-top">Developer help</th>
+              <td class="px-4 py-4 align-top">Your team or an agency</td>
+              <td class="px-4 py-4 align-top">Engineers from Content.One, on demand</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="text-xs text-gray-500 italic mb-6">Contentful prices from <a href="https://www.contentful.com/pricing/" class="text-royal hover:text-royalDark underline">its pricing page</a> and buyer figures from <a href="https://www.vendr.com/marketplace/contentful" class="text-royal hover:text-royalDark underline">Vendr</a>, accurate as of December 2026.</p>
+
+      <div class="prose max-w-none text-gray-800 leading-relaxed space-y-5 mb-8">
+        <p class="m-0">For one site and one developer, Contentful costs less, and for a network of sites with no front-end team, the agency estimate is the number to price against.</p>
+        <p class="m-0">Contentful is cheap to start, and the costs that grow are the ones its pricing page doesn't list. Run a free migration report at <a href="https://migration.content.one" class="text-royal hover:text-royalDark underline">migration.content.one</a>, read the <a href="https://www.content.one/contentful-vs-content-one.html" class="text-royal hover:text-royalDark underline">Contentful vs Content.One</a> comparison, see the <a href="https://www.content.one/blog/contentful-alternatives/" class="text-royal hover:text-royalDark underline">Contentful alternatives</a> teams shortlist, or check <a href="https://www.content.one/cms-pricing/" class="text-royal hover:text-royalDark underline">more CMS pricing</a>.</p>
+      </div>
+
       <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
-        <a href="/customers/salvation-army-federated-websites/" class="rounded-2xl border border-gray-200 bg-white p-6 flex items-center justify-center min-h-[120px] hover:border-royal hover:shadow-sm transition">
+        <a href="/customers/salvation-army-federated-websites/" class="rounded-2xl border border-gray-200 bg-paper p-6 flex items-center justify-center min-h-[120px] hover:border-royal hover:shadow-sm transition">
           <img src="https://hj5v68xn.media.zestyio.com/the_salvation_army_reversed.svg" alt="The Salvation Army" class="h-10 w-auto object-contain" style="filter:brightness(0);opacity:.6" loading="lazy" />
         </a>
-        <a href="/customers/sony/" class="rounded-2xl border border-gray-200 bg-white p-6 flex items-center justify-center min-h-[120px] hover:border-royal hover:shadow-sm transition">
+        <a href="/customers/sony/" class="rounded-2xl border border-gray-200 bg-paper p-6 flex items-center justify-center min-h-[120px] hover:border-royal hover:shadow-sm transition">
           <img src="https://hj5v68xn.media.zestyio.com/sony_reversed.svg" alt="Sony" class="h-6 w-auto object-contain" style="filter:brightness(0);opacity:.6" loading="lazy" />
         </a>
-        <a href="/customers/singlife/" class="rounded-2xl border border-gray-200 bg-white p-6 flex items-center justify-center min-h-[120px] hover:border-royal hover:shadow-sm transition">
+        <a href="/customers/singlife/" class="rounded-2xl border border-gray-200 bg-paper p-6 flex items-center justify-center min-h-[120px] hover:border-royal hover:shadow-sm transition">
           <img src="https://hj5v68xn.media.zestyio.com/singlife_reversed.svg" alt="Singlife" class="h-6 w-auto object-contain" style="filter:brightness(0);opacity:.6" loading="lazy" />
         </a>
       </div>
     </div>
   </section>
 
-  <!-- FAQ slot -->
-  <section class="py-14 lg:py-20 bg-white border-t border-gray-100">
-    <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
-      <h2 class="font-display text-2xl md:text-3xl font-bold text-ink mb-4">Frequently asked questions</h2>
-      <p class="text-sm text-gray-500 italic">Coming soon.</p>
-    </div>
-  </section>
-
-  <!-- Methodology + Sources slots -->
+  <!-- FAQ -->
   <section class="py-14 lg:py-20 bg-paper border-t border-gray-100">
-    <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 md:grid-cols-2 gap-8">
-      <div>
-        <h3 class="font-display text-lg font-semibold text-ink mb-2">How we estimated this</h3>
-        <p class="text-sm text-gray-600 mb-2">Ranges are built from public pricing, buyer guides, analyst reports, and deployment interviews. Methodology write-up coming soon.</p>
-      </div>
-      <div>
-        <h3 class="font-display text-lg font-semibold text-ink mb-2">Sources</h3>
-        <p class="text-sm text-gray-500 italic">Numbered source list coming soon.</p>
+    <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+      <h2 class="font-display text-2xl md:text-3xl font-bold text-ink mb-6"><strong>Contentful pricing</strong> FAQs</h2>
+      <div class="grid gap-0 divide-y divide-gray-200 border-y border-gray-200">
+        <details open class="versus-faq group">
+          <summary class="flex items-start justify-between gap-6 cursor-pointer py-5 list-none">
+            <span class="font-semibold text-lg text-ink">What does Contentful enterprise pricing look like?</span>
+            <span class="w-8 h-8 rounded-full border border-gray-300 flex items-center justify-center shrink-0 transition group-open:rotate-45 text-gray-500"><svg viewBox="0 0 24 24" class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></span>
+          </summary>
+          <p class="text-gray-700 pb-5 m-0">It's quote-only, and the largest Contentful contract in Vendr's buyer data runs $128,183 a year. The quote is built around spaces, environments, locales and add-ons, so a multi-brand setup prices nothing like a single site.</p>
+        </details>
+        <details class="versus-faq group">
+          <summary class="flex items-start justify-between gap-6 cursor-pointer py-5 list-none">
+            <span class="font-semibold text-lg text-ink">Can you negotiate a Contentful contract?</span>
+            <span class="w-8 h-8 rounded-full border border-gray-300 flex items-center justify-center shrink-0 transition group-open:rotate-45 text-gray-500"><svg viewBox="0 0 24 24" class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></span>
+          </summary>
+          <p class="text-gray-700 pb-5 m-0">Yes. Vendr's buyers saved 11% on average across 167 purchases, and it reports that two- to three-year terms typically bring 15% to 30% off compared with annual deals.</p>
+        </details>
+        <details class="versus-faq group">
+          <summary class="flex items-start justify-between gap-6 cursor-pointer py-5 list-none">
+            <span class="font-semibold text-lg text-ink">Does Contentful host my website?</span>
+            <span class="w-8 h-8 rounded-full border border-gray-300 flex items-center justify-center shrink-0 transition group-open:rotate-45 text-gray-500"><svg viewBox="0 0 24 24" class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></span>
+          </summary>
+          <p class="text-gray-700 pb-5 m-0">It hosts your content and serves it through its API, but not the website itself. Contentful also has no self-hosted option, per Vendr, so your content always lives on Contentful's infrastructure.</p>
+        </details>
+        <details class="versus-faq group">
+          <summary class="flex items-start justify-between gap-6 cursor-pointer py-5 list-none">
+            <span class="font-semibold text-lg text-ink">Is Contentful's free plan enough for a production site?</span>
+            <span class="w-8 h-8 rounded-full border border-gray-300 flex items-center justify-center shrink-0 transition group-open:rotate-45 text-gray-500"><svg viewBox="0 0 24 24" class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></span>
+          </summary>
+          <p class="text-gray-700 pb-5 m-0">Vendr's view is that the Free plan suits testing and is typically too small for production use. Teams often move to a paid plan once traffic or content volume grows.</p>
+        </details>
+        <details class="versus-faq group">
+          <summary class="flex items-start justify-between gap-6 cursor-pointer py-5 list-none">
+            <span class="font-semibold text-lg text-ink">Who builds the front end on Contentful?</span>
+            <span class="w-8 h-8 rounded-full border border-gray-300 flex items-center justify-center shrink-0 transition group-open:rotate-45 text-gray-500"><svg viewBox="0 0 24 24" class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></span>
+          </summary>
+          <p class="text-gray-700 pb-5 m-0">Your own developers or an agency you hire, since Contentful's plans stop at the API. Get that estimate in writing before you compare platforms, because on Content.One the same work goes to <a href="https://www.content.one/on-demand-developers.html" class="text-royal hover:text-royalDark underline">our on-demand engineering team</a> and can sit in one quote with the license.</p>
+        </details>
       </div>
     </div>
   </section>
 
-  <!-- Related links (brief 3k) -->
+  <!-- Related links -->
   <section class="py-14 lg:py-20 bg-white border-t border-gray-100">
     <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
       <h2 class="font-display text-2xl md:text-3xl font-bold text-ink mb-8">Related</h2>
@@ -119,18 +271,22 @@
           <p class="text-xs font-semibold uppercase tracking-[0.14em] text-royal mb-3">Compare</p>
           <ul class="list-none m-0 p-0 space-y-2">
             <li><a href="/contentful-vs-content-one.html" class="text-sm text-ink hover:text-royal">Contentful vs Content.One</a></li>
+            <li><a href="/blog/contentful-alternatives/" class="text-sm text-ink hover:text-royal">Contentful alternatives</a></li>
           </ul>
         </div>
         <div>
           <p class="text-xs font-semibold uppercase tracking-[0.14em] text-royal mb-3">Other pricing guides</p>
           <ul class="list-none m-0 p-0 space-y-2">
-            <li class="text-sm text-gray-500 italic">Populated as sibling pages ship.</li>
+            <li><a href="/cms-pricing/sitecore-pricing/" class="text-sm text-ink hover:text-royal">Sitecore pricing</a></li>
+            <li><a href="/cms-pricing/adobe-experience-manager-pricing/" class="text-sm text-ink hover:text-royal">Adobe Experience Manager pricing</a></li>
+            <li><a href="/cms-pricing/optimizely-cms-pricing/" class="text-sm text-ink hover:text-royal">Optimizely CMS pricing</a></li>
           </ul>
         </div>
         <div>
           <p class="text-xs font-semibold uppercase tracking-[0.14em] text-royal mb-3">Start here</p>
           <ul class="list-none m-0 p-0 space-y-2">
             <li><a href="/cms-pricing/" class="text-sm text-ink hover:text-royal">Enterprise CMS pricing comparison</a></li>
+            <li><a href="https://migration.content.one" class="text-sm text-ink hover:text-royal">Free migration report</a></li>
           </ul>
         </div>
       </div>

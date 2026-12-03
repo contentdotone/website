@@ -1,8 +1,7 @@
-<!-- CMS pricing vendor page: Optimizely CMS. Short-and-sweet shell per kaya's
-     2026-09-11 brief - Wordify copy fills in the H2 slots below. Estimator
-     component is Phase 2 of this cluster (spec in brief section 4).
-     Parent templateset: cms-pricing (needs Zesty admin creation).
-     URL: /cms-pricing/optimizely-cms-pricing/ -->
+<!-- CMS pricing vendor page: Optimizely CMS. Body copy per kaya 2026-12-02 final
+     delivery (Discord msg 1577765858619564153, PART 2 hub page 4 of 4).
+     Parent templateset: cms-pricing. URL: /cms-pricing/optimizely-cms-pricing/
+     Meta title/description live on the content item in Zesty, not here. -->
 <div class="cms-pricing-vendor-page">
 
   <!-- Breadcrumb -->
@@ -17,11 +16,25 @@
   </nav>
 
   <!-- Hero -->
-  <section class="pt-6 pb-12 lg:pb-16 bg-white">
+  <section class="pt-6 pb-10 lg:pb-14 bg-white">
     <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
-      <h1 class="font-display text-4xl md:text-5xl lg:text-6xl font-bold text-ink mb-5 leading-[1.05]">Optimizely CMS pricing in 2026</h1>
-      <p class="text-lg md:text-xl text-gray-700 leading-relaxed max-w-3xl mb-6">How much does Optimizely CMS actually cost? We're gathering the numbers from public sources, buyer guides, and real deployments to give you a defensible three-year total. Full breakdown coming soon.</p>
-      <p class="text-sm text-gray-500 mb-0"><time datetime="2026-09-11">Last updated: September 2026</time></p>
+      <h1 class="font-display text-4xl md:text-5xl lg:text-6xl font-bold text-ink mb-5 leading-[1.05]"><strong>Optimizely CMS Pricing</strong> in 2026: What It Actually Costs</h1>
+      <p class="text-lg md:text-xl text-gray-700 leading-relaxed max-w-3xl mb-6">Ask what Optimizely costs and you'll get two right answers, one for the CMS and one for everything Optimizely sells. The CMS on its own starts around $40,000 to $60,000 a year in Vendr's estimate, while the median buyer across all Optimizely products reports paying $81,447, because plenty of them also license experimentation or commerce.</p>
+      <p class="text-sm text-gray-500 mb-0"><time datetime="2026-12-02">Last updated: December 2026</time></p>
+    </div>
+  </section>
+
+  <!-- Key takeaways -->
+  <section class="pb-10 lg:pb-14 bg-white">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="rounded-2xl border border-royal/20 bg-royal/5 p-6 md:p-8">
+        <p class="text-xs font-semibold uppercase tracking-[0.14em] text-royal mb-4 mt-0">Key takeaways</p>
+        <ul class="list-disc pl-5 m-0 space-y-3 text-gray-800 leading-relaxed">
+          <li>Optimizely keeps its prices private. As of December 2026, <a href="https://www.vendr.com/marketplace/optimizely" class="text-royal hover:text-royalDark underline">Vendr</a> estimates the CMS alone at $40,000 to $60,000 a year for smaller deployments and $150,000 to $300,000+ for enterprise.</li>
+          <li>Experimentation and personalization aren't in that number. They're separate Optimizely products, and the $81,447 median <strong>Optimizely cost</strong> that buyers report on Vendr covers all of them.</li>
+          <li>Content.One's license starts at $45,000 a year, inside Optimizely's small-deployment range, so the difference shows up in the build, where our <a href="https://www.content.one/on-demand-developers.html" class="text-royal hover:text-royalDark underline">on-demand engineering team</a> does the migration with no partner fees.</li>
+        </ul>
+      </div>
     </div>
   </section>
 
@@ -36,81 +49,234 @@
     </div>
   </section>
 
-  <!-- H2 slot: how [Vendor] prices (Wordify) -->
+  <!-- FAQPage structured data for the hub FAQ below -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "@id": "https://www.content.one/cms-pricing/optimizely-cms-pricing/#faq",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "How much does Optimizely cost at renewal?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Vendr reports renewal contracts often include 3% to 7% annual price escalators. They're negotiable, so ask for a cap before you sign the first contract."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What does Optimizely PaaS hosting add?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "On a PaaS deployment you pay for the cloud hosting yourself, on AWS or Azure, which Vendr puts at $10,000 to $50,000+ a year depending on traffic and redundancy. Content.One includes hosting, and its engineers handle performance tuning before traffic spikes."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Does Optimizely charge overages?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. Going past your contracted traffic or tracked-user thresholds can trigger overage charges, and Vendr advises settling those rates up front."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How much does Optimizely training cost?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Vendr puts training packages for marketing, development and admin teams at roughly $5,000 to $20,000, depending on team size and depth."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Can you negotiate an Optimizely contract?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. Buyers in Vendr's data saved 13% on average across 126 purchases, and bundling products or committing to multiple years are the usual levers."
+        }
+      }
+    ]
+  }
+  </script>
+
+  <!-- How much does Optimizely CMS cost per year? -->
   <section class="py-14 lg:py-20 bg-paper border-t border-gray-100">
     <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
-      <h2 class="font-display text-2xl md:text-3xl font-bold text-ink mb-4">How Optimizely CMS prices</h2>
-      <p class="text-sm text-gray-500 italic">Model explainer coming soon.</p>
+      <h2 class="font-display text-2xl md:text-3xl font-bold text-ink mb-4"><strong>How much does Optimizely CMS cost</strong> per year?</h2>
+      <div class="prose max-w-none text-gray-800 leading-relaxed space-y-5 mb-6">
+        <p class="m-0">There's no public rate card for <strong>Optimizely pricing</strong>, so every deal is quoted. The CMS sits in Content Cloud, which <a href="https://www.vendr.com/marketplace/optimizely" class="text-royal hover:text-royalDark underline">Vendr's Optimizely guide</a> says is sold in editions priced by monthly page views and the number of production sites.</p>
+        <p class="m-0">As of December 2026, Vendr estimates Content Cloud at $40,000 to $60,000 a year for a smaller deployment, meaning one site with under a million monthly page views. Enterprise setups with multiple sites, more traffic and features like multi-language support run $150,000 to $300,000 or more. Those are Vendr's estimates of list pricing, not published prices, and none of them covers the partner who builds the site, a seat <a href="https://www.content.one/on-demand-developers.html" class="text-royal hover:text-royalDark underline">Content.One's engineers</a> fill for Content.One customers.</p>
+        <p class="m-0">Vendr's buyer data across every Optimizely product shows a median of $81,447 a year over 126 purchases, ranging from $26,460 to $261,075. That median includes buyers of the experimentation and commerce products, so treat it as an Optimizely number rather than a CMS number.</p>
+      </div>
+
+      <div class="overflow-x-auto rounded-2xl border border-gray-200 mb-3">
+        <table class="w-full text-left text-sm md:text-base">
+          <thead class="bg-white">
+            <tr>
+              <th class="px-4 py-3 font-display font-semibold text-ink border-b border-gray-200">Optimizely product</th>
+              <th class="px-4 py-3 font-display font-semibold text-ink border-b border-gray-200">What it covers</th>
+              <th class="px-4 py-3 font-display font-semibold text-ink border-b border-gray-200">Vendr's estimated annual list price</th>
+            </tr>
+          </thead>
+          <tbody class="text-gray-700 bg-white">
+            <tr class="border-b border-gray-100">
+              <td class="px-4 py-3 align-top font-semibold text-ink">Content Cloud</td>
+              <td class="px-4 py-3 align-top">The CMS</td>
+              <td class="px-4 py-3 align-top">$40,000 to $60,000 small, $150,000 to $300,000+ enterprise</td>
+            </tr>
+            <tr class="border-b border-gray-100">
+              <td class="px-4 py-3 align-top font-semibold text-ink">Intelligence Cloud</td>
+              <td class="px-4 py-3 align-top">Experimentation and personalization</td>
+              <td class="px-4 py-3 align-top">$50,000 to $80,000 mid-market, $200,000+ enterprise</td>
+            </tr>
+            <tr>
+              <td class="px-4 py-3 align-top font-semibold text-ink">Commerce Cloud</td>
+              <td class="px-4 py-3 align-top">Ecommerce</td>
+              <td class="px-4 py-3 align-top">From $100,000 to $150,000 mid-market, $500,000+ enterprise</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="text-xs text-gray-500 italic mb-6">Vendr's estimates, not published prices. Accurate as of December 2026.</p>
+
+      <p class="text-gray-800 leading-relaxed m-0">If your shortlist assumes A/B testing comes with the CMS, add a second line to the budget.</p>
     </div>
   </section>
 
-  <!-- H2 slot: cost breakdown table (Wordify) -->
+  <!-- What drives an Optimizely quote -->
   <section class="py-14 lg:py-20 bg-white border-t border-gray-100">
     <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
-      <h2 class="font-display text-2xl md:text-3xl font-bold text-ink mb-4">Cost breakdown</h2>
-      <p class="text-sm text-gray-500 italic">Detailed cost breakdown with sources coming soon.</p>
-      <p class="text-xs text-gray-500 mt-3 italic">Accurate as of September 2026.</p>
+      <h2 class="font-display text-2xl md:text-3xl font-bold text-ink mb-4">What drives an Optimizely quote</h2>
+      <p class="text-gray-800 leading-relaxed mb-4">Vendr names these as the inputs that move an Optimizely CMS price.</p>
+      <ul class="list-disc pl-5 space-y-2 text-gray-800 leading-relaxed mb-5">
+        <li>Monthly page views or sessions, which set the edition tier.</li>
+        <li>The number of production sites and brands.</li>
+        <li>Features such as multi-language support, advanced workflows and API access, which carry extra fees.</li>
+        <li>SaaS or PaaS deployment, since PaaS needs more infrastructure and customization.</li>
+        <li>Contract term, with multi-year deals commonly earning 10% to 25% off.</li>
+      </ul>
+      <p class="text-gray-800 leading-relaxed m-0">Partner hours sit outside every one of those inputs. On Content.One they go to the vendor's own <a href="https://www.content.one/on-demand-developers.html" class="text-royal hover:text-royalDark underline">engineer on demand</a> service instead.</p>
     </div>
   </section>
 
-  <!-- H2 slot: worked example (Wordify) -->
+  <!-- Implementation and hidden costs -->
   <section class="py-14 lg:py-20 bg-paper border-t border-gray-100">
     <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
-      <h2 class="font-display text-2xl md:text-3xl font-bold text-ink mb-4">A worked example</h2>
-      <p class="text-sm text-gray-500 italic">Specific scenario with three-year numbers coming soon.</p>
+      <h2 class="font-display text-2xl md:text-3xl font-bold text-ink mb-4">Optimizely implementation and hidden costs</h2>
+      <div class="prose max-w-none text-gray-800 leading-relaxed space-y-5">
+        <p class="m-0">Optimizely builds are usually quoted separately from the license, by Optimizely's services team or a partner. As of December 2026, Vendr's transaction data puts them at $50,000 to $100,000 for a smaller CMS deployment with little customization, and $250,000 to $500,000 or more for a complex multi-site CMS project. Vendr also reports that professional services can make up 20% to 50% of total first-year cost.</p>
+        <p class="m-0">Put a $50,000 to $100,000 build next to Vendr's $40,000 to $60,000 license estimate and the build alone can match or pass the first year's license, even for a single site.</p>
+        <p class="m-0">The platform runs on .NET. After launch, you either keep .NET developers who know Optimizely or a partner on retainer for changes your editors can't make, and <a href="https://www.content.one/on-demand-developers.html" class="text-royal hover:text-royalDark underline">Content.One's developer service</a> puts vendor engineers in that seat instead.</p>
+        <p class="m-0">If you're deep in .NET with an in-house team and you use Optimizely's experimentation every day, staying keeps both products on one contract and one stack, and that's often the right call. The question to price is whether your next major upgrade costs more than a move.</p>
+      </div>
     </div>
   </section>
 
-  <!-- H2 slot: what pushes the price up (Wordify) -->
+  <!-- How Content.One pricing compares -->
   <section class="py-14 lg:py-20 bg-white border-t border-gray-100">
-    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
-      <h2 class="font-display text-2xl md:text-3xl font-bold text-ink mb-4">What pushes Optimizely CMS's price up</h2>
-      <p class="text-sm text-gray-500 italic">The multipliers that turn the quote into the real invoice - coming soon.</p>
-    </div>
-  </section>
-
-  <!-- H2 slot: Content.One for the same setup + proof block -->
-  <section class="py-14 lg:py-20 bg-paper border-t border-gray-100">
     <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
-      <h2 class="font-display text-2xl md:text-3xl font-bold text-ink mb-4">Content.One for the same setup</h2>
-      <p class="text-gray-600 leading-relaxed mb-6">Content.One replaces per-property licensing, agency-mediated migrations, and credit-based AI billing with one instance-based subscription. Positioning copy for a Optimizely CMS-shaped buyer coming soon.</p>
+      <h2 class="font-display text-2xl md:text-3xl font-bold text-ink mb-4">How Content.One pricing compares</h2>
+      <div class="prose max-w-none text-gray-800 leading-relaxed space-y-5 mb-8">
+        <p class="m-0">A typical buyer's enterprise CMS or DXP license lands between $50,000 and $100,000 a year ahead of any build, going by Vendr's 2026 medians, which run from <a href="https://www.vendr.com/marketplace/contentful" class="text-royal hover:text-royalDark underline">Contentful</a> at $54,173 to Optimizely's own $81,447 across all products. Content.One's license starts at $45,000 a year, inside Vendr's $40,000 to $60,000 estimate for a small Optimizely CMS deployment, so on license the two can look alike.</p>
+        <p class="m-0">The build is where they split. If you're moving off Optimizely, Content.One's <a href="https://www.content.one/on-demand-developers.html" class="text-royal hover:text-royalDark underline">developers on demand</a> handle the migration and the build themselves, so you don't bring in an implementation partner or keep one on retainer for .NET work. Vendr's $50,000 to $500,000+ implementation range is the line that drops out, replaced by our engineers on a six- to twelve-month engagement you can scope in the same quote as the license.</p>
+        <p class="m-0">That's how The Salvation Army folded five CMS platforms into one, making content updates 4x faster without adding headcount, as the <a href="https://www.content.one/customers/salvation-army-ondemand-developers/" class="text-royal hover:text-royalDark underline">Salvation Army case study</a> lays out.</p>
+      </div>
+
+      <div class="overflow-x-auto rounded-2xl border border-gray-200 mb-4">
+        <table class="w-full text-left text-sm md:text-base">
+          <thead class="bg-paper">
+            <tr>
+              <th class="px-4 py-3 font-display font-semibold text-ink border-b border-gray-200"></th>
+              <th class="px-4 py-3 font-display font-semibold text-ink border-b border-gray-200">Optimizely CMS</th>
+              <th class="px-4 py-3 font-display font-semibold text-ink border-b border-gray-200">Content.One</th>
+            </tr>
+          </thead>
+          <tbody class="text-gray-700">
+            <tr class="border-b border-gray-100">
+              <th scope="row" class="px-4 py-4 font-semibold text-ink align-top">License</th>
+              <td class="px-4 py-4 align-top">Quote only. Vendr estimates $40,000 to $60,000 a year small, $150,000 to $300,000+ enterprise</td>
+              <td class="px-4 py-4 align-top">From $45,000 a year</td>
+            </tr>
+            <tr class="border-b border-gray-100">
+              <th scope="row" class="px-4 py-4 font-semibold text-ink align-top">Implementation</th>
+              <td class="px-4 py-4 align-top">$50,000 to $100,000 for a smaller CMS build and $250,000 to $500,000+ for complex multi-site</td>
+              <td class="px-4 py-4 align-top">Content.One's engineers handle migration and build, priced in your quote. No partner fees</td>
+            </tr>
+            <tr>
+              <th scope="row" class="px-4 py-4 font-semibold text-ink align-top">Developer help</th>
+              <td class="px-4 py-4 align-top">.NET developers on staff or a certified partner</td>
+              <td class="px-4 py-4 align-top">On-demand engineers straight from Content.One</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="text-xs text-gray-500 italic mb-6">Accurate as of December 2026. Optimizely figures are <a href="https://www.vendr.com/marketplace/optimizely" class="text-royal hover:text-royalDark underline">Vendr's</a> estimates.</p>
+
+      <div class="prose max-w-none text-gray-800 leading-relaxed space-y-5 mb-8">
+        <p class="m-0">Compare the CMS license and build against Content.One first, and price experimentation as its own decision.</p>
+        <p class="m-0">Optimizely's CMS license and Content.One's can land close, so the decision comes down to who builds the site and who keeps it running. Score your migration for free at <a href="https://migration.content.one" class="text-royal hover:text-royalDark underline">migration.content.one</a>, see the full <a href="https://www.content.one/optimizely-vs-content-one.html" class="text-royal hover:text-royalDark underline">Optimizely vs Content.One</a> comparison, read about <a href="https://www.content.one/blog/optimizely-cms-alternatives-5-enterprise-options-compared/" class="text-royal hover:text-royalDark underline">Optimizely CMS alternatives</a>, or browse <a href="https://www.content.one/cms-pricing/" class="text-royal hover:text-royalDark underline">the CMS pricing hub</a>.</p>
+      </div>
+
       <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
-        <a href="/customers/salvation-army-federated-websites/" class="rounded-2xl border border-gray-200 bg-white p-6 flex items-center justify-center min-h-[120px] hover:border-royal hover:shadow-sm transition">
+        <a href="/customers/salvation-army-federated-websites/" class="rounded-2xl border border-gray-200 bg-paper p-6 flex items-center justify-center min-h-[120px] hover:border-royal hover:shadow-sm transition">
           <img src="https://hj5v68xn.media.zestyio.com/the_salvation_army_reversed.svg" alt="The Salvation Army" class="h-10 w-auto object-contain" style="filter:brightness(0);opacity:.6" loading="lazy" />
         </a>
-        <a href="/customers/sony/" class="rounded-2xl border border-gray-200 bg-white p-6 flex items-center justify-center min-h-[120px] hover:border-royal hover:shadow-sm transition">
+        <a href="/customers/sony/" class="rounded-2xl border border-gray-200 bg-paper p-6 flex items-center justify-center min-h-[120px] hover:border-royal hover:shadow-sm transition">
           <img src="https://hj5v68xn.media.zestyio.com/sony_reversed.svg" alt="Sony" class="h-6 w-auto object-contain" style="filter:brightness(0);opacity:.6" loading="lazy" />
         </a>
-        <a href="/customers/singlife/" class="rounded-2xl border border-gray-200 bg-white p-6 flex items-center justify-center min-h-[120px] hover:border-royal hover:shadow-sm transition">
+        <a href="/customers/singlife/" class="rounded-2xl border border-gray-200 bg-paper p-6 flex items-center justify-center min-h-[120px] hover:border-royal hover:shadow-sm transition">
           <img src="https://hj5v68xn.media.zestyio.com/singlife_reversed.svg" alt="Singlife" class="h-6 w-auto object-contain" style="filter:brightness(0);opacity:.6" loading="lazy" />
         </a>
       </div>
     </div>
   </section>
 
-  <!-- FAQ slot -->
-  <section class="py-14 lg:py-20 bg-white border-t border-gray-100">
-    <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
-      <h2 class="font-display text-2xl md:text-3xl font-bold text-ink mb-4">Frequently asked questions</h2>
-      <p class="text-sm text-gray-500 italic">Coming soon.</p>
-    </div>
-  </section>
-
-  <!-- Methodology + Sources slots -->
+  <!-- FAQ -->
   <section class="py-14 lg:py-20 bg-paper border-t border-gray-100">
-    <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 md:grid-cols-2 gap-8">
-      <div>
-        <h3 class="font-display text-lg font-semibold text-ink mb-2">How we estimated this</h3>
-        <p class="text-sm text-gray-600 mb-2">Ranges are built from public pricing, buyer guides, analyst reports, and deployment interviews. Methodology write-up coming soon.</p>
-      </div>
-      <div>
-        <h3 class="font-display text-lg font-semibold text-ink mb-2">Sources</h3>
-        <p class="text-sm text-gray-500 italic">Numbered source list coming soon.</p>
+    <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+      <h2 class="font-display text-2xl md:text-3xl font-bold text-ink mb-6"><strong>Optimizely CMS pricing</strong> FAQs</h2>
+      <div class="grid gap-0 divide-y divide-gray-200 border-y border-gray-200">
+        <details open class="versus-faq group">
+          <summary class="flex items-start justify-between gap-6 cursor-pointer py-5 list-none">
+            <span class="font-semibold text-lg text-ink">How much does Optimizely cost at renewal?</span>
+            <span class="w-8 h-8 rounded-full border border-gray-300 flex items-center justify-center shrink-0 transition group-open:rotate-45 text-gray-500"><svg viewBox="0 0 24 24" class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></span>
+          </summary>
+          <p class="text-gray-700 pb-5 m-0">Vendr reports renewal contracts often include 3% to 7% annual price escalators. They're negotiable, so ask for a cap before you sign the first contract.</p>
+        </details>
+        <details class="versus-faq group">
+          <summary class="flex items-start justify-between gap-6 cursor-pointer py-5 list-none">
+            <span class="font-semibold text-lg text-ink">What does Optimizely PaaS hosting add?</span>
+            <span class="w-8 h-8 rounded-full border border-gray-300 flex items-center justify-center shrink-0 transition group-open:rotate-45 text-gray-500"><svg viewBox="0 0 24 24" class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></span>
+          </summary>
+          <p class="text-gray-700 pb-5 m-0">On a PaaS deployment you pay for the cloud hosting yourself, on AWS or Azure, which Vendr puts at $10,000 to $50,000+ a year depending on traffic and redundancy. Content.One includes hosting, and <a href="https://www.content.one/on-demand-developers.html" class="text-royal hover:text-royalDark underline">its engineers</a> handle performance tuning before traffic spikes.</p>
+        </details>
+        <details class="versus-faq group">
+          <summary class="flex items-start justify-between gap-6 cursor-pointer py-5 list-none">
+            <span class="font-semibold text-lg text-ink">Does Optimizely charge overages?</span>
+            <span class="w-8 h-8 rounded-full border border-gray-300 flex items-center justify-center shrink-0 transition group-open:rotate-45 text-gray-500"><svg viewBox="0 0 24 24" class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></span>
+          </summary>
+          <p class="text-gray-700 pb-5 m-0">Yes. Going past your contracted traffic or tracked-user thresholds can trigger overage charges, and Vendr advises settling those rates up front.</p>
+        </details>
+        <details class="versus-faq group">
+          <summary class="flex items-start justify-between gap-6 cursor-pointer py-5 list-none">
+            <span class="font-semibold text-lg text-ink">How much does Optimizely training cost?</span>
+            <span class="w-8 h-8 rounded-full border border-gray-300 flex items-center justify-center shrink-0 transition group-open:rotate-45 text-gray-500"><svg viewBox="0 0 24 24" class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></span>
+          </summary>
+          <p class="text-gray-700 pb-5 m-0">Vendr puts training packages for marketing, development and admin teams at roughly $5,000 to $20,000, depending on team size and depth.</p>
+        </details>
+        <details class="versus-faq group">
+          <summary class="flex items-start justify-between gap-6 cursor-pointer py-5 list-none">
+            <span class="font-semibold text-lg text-ink">Can you negotiate an Optimizely contract?</span>
+            <span class="w-8 h-8 rounded-full border border-gray-300 flex items-center justify-center shrink-0 transition group-open:rotate-45 text-gray-500"><svg viewBox="0 0 24 24" class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></span>
+          </summary>
+          <p class="text-gray-700 pb-5 m-0">Yes. Buyers in Vendr's data saved 13% on average across 126 purchases, and bundling products or committing to multiple years are the usual levers.</p>
+        </details>
       </div>
     </div>
   </section>
 
-  <!-- Related links (brief 3k) -->
+  <!-- Related links -->
   <section class="py-14 lg:py-20 bg-white border-t border-gray-100">
     <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
       <h2 class="font-display text-2xl md:text-3xl font-bold text-ink mb-8">Related</h2>
@@ -118,19 +284,23 @@
         <div>
           <p class="text-xs font-semibold uppercase tracking-[0.14em] text-royal mb-3">Compare</p>
           <ul class="list-none m-0 p-0 space-y-2">
-            <li><a href="/optimizely-vs-content-one.html" class="text-sm text-ink hover:text-royal">Optimizely CMS vs Content.One</a></li>
+            <li><a href="/optimizely-vs-content-one.html" class="text-sm text-ink hover:text-royal">Optimizely vs Content.One</a></li>
+            <li><a href="/blog/optimizely-cms-alternatives-5-enterprise-options-compared/" class="text-sm text-ink hover:text-royal">Optimizely CMS alternatives</a></li>
           </ul>
         </div>
         <div>
           <p class="text-xs font-semibold uppercase tracking-[0.14em] text-royal mb-3">Other pricing guides</p>
           <ul class="list-none m-0 p-0 space-y-2">
-            <li class="text-sm text-gray-500 italic">Populated as sibling pages ship.</li>
+            <li><a href="/cms-pricing/sitecore-pricing/" class="text-sm text-ink hover:text-royal">Sitecore pricing</a></li>
+            <li><a href="/cms-pricing/adobe-experience-manager-pricing/" class="text-sm text-ink hover:text-royal">Adobe Experience Manager pricing</a></li>
+            <li><a href="/cms-pricing/contentful-pricing/" class="text-sm text-ink hover:text-royal">Contentful pricing</a></li>
           </ul>
         </div>
         <div>
           <p class="text-xs font-semibold uppercase tracking-[0.14em] text-royal mb-3">Start here</p>
           <ul class="list-none m-0 p-0 space-y-2">
             <li><a href="/cms-pricing/" class="text-sm text-ink hover:text-royal">Enterprise CMS pricing comparison</a></li>
+            <li><a href="https://migration.content.one" class="text-sm text-ink hover:text-royal">Free migration report</a></li>
           </ul>
         </div>
       </div>
