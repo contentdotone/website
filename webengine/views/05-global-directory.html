@@ -1,0 +1,284 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Global Directory | Content.One</title>
+<meta name="description" content="Build a searchable global directory of locations, chapters, teams and programs on Content.One, with claiming workflows and approvals.">
+<meta name="robots" content="noindex,nofollow"><!-- staging -->
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700;9..40,800&display=swap" rel="stylesheet">
+<!--
+  Content.One staging build, Wordify, 10 Dec 2026.
+  Shared parts (kit banner, kit cards, kit modal, exit-intent trigger, image cards) are marked "Component N"
+  and match 00-README-shared-components.md. Swap the nav and footer for the live site's own.
+-->
+<style>
+/* ===== shared (same on every page) ===== */
+:root{--c1-blue:#4255BD;--c1-blue-dark:#31429b;--c1-lav:#8C9BE6;--c1-yellow:#FFAB00;--c1-green:#36B37E;--c1-charcoal:#1A1F3C;--c1-navy:#0B0F1C;--c1-ink:#171717;--c1-muted:#525252;--c1-line:#e5e7eb;--c1-violet:#6b5cf0;--c1-bg-soft:#f5f6fc}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:"DM Sans",system-ui,-apple-system,Segoe UI,Roboto,sans-serif;color:var(--c1-ink);background:#fff;line-height:1.55;-webkit-font-smoothing:antialiased}
+img{max-width:100%}
+a{color:var(--c1-blue)}
+h1,h2,h3{line-height:1.15;letter-spacing:-.02em;margin:0 0 .5em}
+.c1-wrap{max-width:1200px;margin:0 auto;padding:0 24px}
+.c1-section{padding:88px 0}
+.c1-section--soft{background:var(--c1-bg-soft)}
+.c1-eyebrow{display:inline-block;font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--c1-blue);margin-bottom:12px}
+.c1-h2{font-size:clamp(28px,3.4vw,42px);font-weight:700}
+.c1-lead{font-size:18px;color:var(--c1-muted);max-width:720px}
+.c1-center{text-align:center}.c1-center .c1-lead{margin-left:auto;margin-right:auto}
+/* buttons */
+.c1-btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:13px 22px;border-radius:10px;font-weight:700;font-size:15px;text-decoration:none;border:2px solid transparent;cursor:pointer;transition:transform .15s,background .15s,box-shadow .15s;font-family:inherit}
+.c1-btn:hover{transform:translateY(-1px)}
+.c1-btn--blue,.c1-btn--primary{background:var(--c1-blue);color:#fff}.c1-btn--blue:hover,.c1-btn--primary:hover{background:var(--c1-blue-dark)}
+.c1-btn--white{background:#fff;color:var(--c1-navy)}
+.c1-btn--outline{background:transparent;color:var(--c1-blue);border-color:var(--c1-blue)}
+.c1-btn--outline-white{background:transparent;color:#fff;border-color:rgba(255,255,255,.7)}
+.c1-btn--outline-yellow{background:#fff;color:var(--c1-navy);border-color:var(--c1-yellow)}
+.c1-btn--yellow{background:var(--c1-yellow);color:var(--c1-navy)}.c1-btn--yellow:hover{background:#ffbd33}
+.c1-btn--block{width:100%}
+/* Component 1: kit banner */
+.c1-kit-banner{display:flex;align-items:center;justify-content:center;gap:14px;min-height:38px;padding:4px 16px;background:var(--c1-yellow);color:var(--c1-navy);font-size:13px;font-weight:600;cursor:pointer;text-align:center}
+.c1-kit-banner__btn{background:var(--c1-navy);color:#fff;border:0;border-radius:999px;padding:5px 13px;font-size:12px;font-weight:700;cursor:pointer;font-family:inherit;white-space:nowrap}
+.c1-kit-banner__short{display:none}
+@media(max-width:640px){.c1-kit-banner__long{display:none}.c1-kit-banner__short{display:inline}}
+/* nav */
+.c1-nav{position:sticky;top:0;z-index:50;background:#fff;border-bottom:1px solid var(--c1-line)}
+.c1-nav__in{display:flex;align-items:center;gap:28px;height:68px}
+.c1-logo{display:flex;align-items:center;gap:8px;font-weight:800;font-size:20px;color:var(--c1-navy);text-decoration:none;letter-spacing:-.02em}
+.c1-logo__mark{width:26px;height:26px;border-radius:7px;background:conic-gradient(from 210deg,var(--c1-blue),var(--c1-lav),var(--c1-blue))}
+.c1-nav__links{display:flex;gap:24px;flex:1}
+.c1-nav__links a{color:#404040;font-weight:600;font-size:15px;text-decoration:none}.c1-nav__links a:hover{color:var(--c1-blue)}
+.c1-nav__links a[aria-current]{color:var(--c1-blue)}
+.c1-nav .c1-btn{padding:10px 18px}
+.c1-burger{display:none;margin-left:auto;background:none;border:0;font-size:26px;cursor:pointer}
+@media(max-width:900px){.c1-nav__links{display:none;position:absolute;top:68px;left:0;right:0;background:#fff;flex-direction:column;padding:16px 24px;border-bottom:1px solid var(--c1-line)}.c1-nav__links.is-open{display:flex}.c1-burger{display:block}.c1-nav .c1-btn{display:none}}
+/* footer */
+.c1-footer{background:var(--c1-navy);color:#aab0c6;padding:56px 0 32px;font-size:14px}
+.c1-footer__grid{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:32px}
+.c1-footer h4{color:#fff;font-size:14px;margin:0 0 12px}
+.c1-footer a{color:#aab0c6;text-decoration:none;display:block;margin-bottom:8px}.c1-footer a:hover{color:#fff}
+.c1-footer .c1-logo{color:#fff;margin-bottom:12px}
+.c1-footer__bottom{border-top:1px solid #232a44;margin-top:36px;padding-top:20px;font-size:13px}
+@media(max-width:760px){.c1-footer__grid{grid-template-columns:1fr 1fr}}
+/* Component 2: kit card */
+.c1-kitcard{display:flex;align-items:center;gap:18px;border-radius:12px;padding:18px 22px;background:#fff8e6;border:1px solid #ffd780;margin:28px 0}
+.c1-kitcard--dark{background:var(--c1-navy);border-color:var(--c1-navy);color:#fff}
+.c1-kitcard__body{flex:1}
+.c1-kitcard__title{font-size:18px;font-weight:700;margin:0 0 4px;line-height:1.3}
+.c1-kitcard__text{margin:0;font-size:15px;color:var(--c1-muted)}
+.c1-kitcard--dark .c1-kitcard__text{color:#c9cee0}
+.c1-kitcard__link{display:inline-block;margin-top:8px;font-size:14px;font-weight:600;color:#fff}
+@media(max-width:640px){.c1-kitcard{flex-direction:column;align-items:flex-start}}
+/* Component 5: image cards + kit cover */
+.c1-icard{border-radius:14px;padding:20px;color:#fff;background-size:cover;background-position:center;display:flex;flex-direction:column;justify-content:space-between;min-height:250px;text-decoration:none;transition:transform .2s,box-shadow .2s}
+a.c1-icard:hover{transform:translateY(-3px);box-shadow:0 16px 36px rgba(11,15,28,.22)}
+.c1-icard--np{background-image:linear-gradient(160deg,rgba(66,85,189,.9),rgba(25,33,78,.8)),url(https://images.unsplash.com/photo-1559027615-cd4628902d4a?w=900)}
+.c1-icard--fr{color:#0B0F1C;background-image:linear-gradient(160deg,rgba(255,171,0,.92),rgba(197,122,0,.82)),url(https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=900)}
+.c1-icard--hs{background-image:linear-gradient(160deg,rgba(54,179,126,.9),rgba(29,110,76,.82)),url(https://images.unsplash.com/photo-1586773860418-d37222d8fce3?w=900)}
+.c1-icard--gv{background-image:linear-gradient(160deg,rgba(26,31,60,.9),rgba(11,15,28,.8)),url(https://images.unsplash.com/photo-1555848962-6e79363ec58f?w=900)}
+.c1-icard__label{font-size:11px;font-weight:700;letter-spacing:.12em;opacity:.85}
+.c1-icard__title{font-size:21px;font-weight:700;margin:8px 0 6px}
+.c1-icard__line{font-size:14.5px;opacity:.92;margin:0}
+.c1-icard__foot{display:flex;justify-content:space-between;align-items:center;gap:10px;font-size:14px;font-weight:700;margin-top:18px}
+.c1-icard__kit{background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.45);color:inherit;border-radius:999px;padding:4px 10px;font:inherit;font-size:12px;cursor:pointer}
+.c1-icard--fr .c1-icard__kit{background:rgba(11,15,28,.08);border-color:rgba(11,15,28,.35)}
+.c1-kit-cover{border-radius:6px;background-size:cover;background-position:center;flex:none;box-shadow:0 4px 10px rgba(0,0,0,.18)}
+.c1-kit-cover--mini{width:54px;height:68px}
+.c1-kit-cover[data-ed=nonprofit]{background-image:linear-gradient(160deg,rgba(66,85,189,.9),rgba(25,33,78,.8)),url(https://images.unsplash.com/photo-1559027615-cd4628902d4a?w=200)}
+.c1-kit-cover[data-ed=franchise]{background-image:linear-gradient(160deg,rgba(255,171,0,.92),rgba(197,122,0,.82)),url(https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=200)}
+.c1-kit-cover[data-ed=health]{background-image:linear-gradient(160deg,rgba(54,179,126,.9),rgba(29,110,76,.82)),url(https://images.unsplash.com/photo-1586773860418-d37222d8fce3?w=200)}
+.c1-kit-cover[data-ed=government]{background-image:linear-gradient(160deg,rgba(26,31,60,.9),rgba(11,15,28,.8)),url(https://images.unsplash.com/photo-1555848962-6e79363ec58f?w=200)}
+.c1-kit-cover[data-ed=all]{background-image:linear-gradient(160deg,var(--c1-yellow),#c57a00)}
+/* Component 3: modal */
+.c1-hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
+.c1-kit-modal{width:min(480px,92vw);border:0;border-radius:16px;padding:24px 26px;box-shadow:0 30px 60px rgba(0,0,0,.35);color:var(--c1-ink)}
+.c1-kit-modal::backdrop{background:rgba(11,15,28,.55)}
+.c1-kit-modal form{position:relative;margin:0}
+.c1-kit-close{position:absolute;top:-10px;right:-12px;background:none;border:0;font-size:26px;line-height:1;cursor:pointer;color:#6b7280;padding:6px}
+.c1-kit-head{display:flex;gap:14px;align-items:flex-start;padding-right:18px}
+.c1-kit-head h2{font-size:21px;margin:0 0 6px}
+.c1-kit-head p{margin:0;font-size:14.5px;color:var(--c1-muted)}
+.c1-kit-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:16px 0 14px}
+.c1-kit-grid input,.c1-kit-grid select{width:100%;padding:11px 12px;border:1px solid #d1d5db;border-radius:8px;font:inherit;font-size:14px;background:#fff}
+.c1-kit-grid input:focus,.c1-kit-grid select:focus{outline:2px solid var(--c1-blue);outline-offset:0;border-color:var(--c1-blue)}
+.c1-span-2{grid-column:1/3}
+.c1-kit-modal .c1-btn--primary{background:var(--c1-yellow);color:var(--c1-navy)}
+.c1-kit-small{font-size:12.5px;color:#6b7280;text-align:center;margin:8px 0 0}
+.c1-kit-success{background:#e8f7f0;color:#1d6e4c;border-radius:8px;padding:12px;font-weight:600;font-size:14px;margin:10px 0 0;text-align:center}
+@media(max-width:480px){.c1-kit-grid{grid-template-columns:1fr}.c1-span-2{grid-column:auto}}
+/* staging ribbon */
+.c1-staging{position:fixed;bottom:14px;left:14px;z-index:60;background:#111;color:#fff;font-size:12px;font-weight:600;padding:7px 12px;border-radius:8px;opacity:.85}
+.c1-staging a{color:#ffd780}
+
+/* ===== this page ===== */
+
+.c1-gdhero{background:radial-gradient(ellipse at 70% 30%,#1b2350 0%,var(--c1-navy) 60%);color:#fff;padding:96px 0}
+.c1-gdhero h1{font-size:clamp(34px,5vw,58px);font-weight:800;max-width:900px}
+.c1-gdhero p{color:#c9cee0;font-size:19px;max-width:720px}
+.c1-gdhero__ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.c1-proofrow{display:flex;align-items:center;gap:10px;margin-top:18px;font-size:14px;color:#aab0c6;text-decoration:none}
+.c1-proofrow img{height:22px;width:auto;background:#fff;border-radius:4px;padding:2px 4px}
+.c1-proofrow b{color:#fff;font-weight:600}
+.c1-feat{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:36px}
+.c1-feat div{border:1px solid var(--c1-line);border-radius:14px;padding:24px;background:#fff}
+.c1-feat h3{font-size:18px}.c1-feat p{margin:0;color:var(--c1-muted);font-size:15px}
+.c1-gdcta{text-align:center;max-width:760px;margin:0 auto}
+.c1-gdcta .c1-quote{text-align:left;margin:26px 0;background:#fff;border-radius:14px;padding:26px;border-left:4px solid var(--c1-blue);box-shadow:0 10px 30px rgba(11,15,28,.06)}
+.c1-gdcta blockquote{margin:0 0 12px;font-size:18px;font-weight:600;line-height:1.45}
+.c1-gdcta cite{font-style:normal;color:var(--c1-muted);font-size:14px}
+.c1-gdcta__btns{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+@media(max-width:900px){.c1-feat{grid-template-columns:1fr 1fr}}@media(max-width:560px){.c1-feat{grid-template-columns:1fr}}
+
+</style>
+</head>
+<body>
+<header class="c1-nav"><div class="c1-wrap c1-nav__in">
+  <a class="c1-logo" href="01-homepage.html"><span class="c1-logo__mark"></span>Content.One</a>
+  <nav class="c1-nav__links" aria-label="Main">
+    <a href="https://www.content.one/solutions/federated-multisite/">Solutions</a>
+    <a href="https://www.content.one/franchise-cms/">Industries</a>
+    <a href="https://www.content.one/features/visual-drag-n-drop-pages/">Features</a>
+    <a href="02-pricing.html">Pricing</a>
+    <a href="https://www.content.one/blog/">Resources</a>
+    <a href="https://www.content.one/customers/">Customers</a>
+    <a href="https://launch.content.one" class="c1-nav__sub">Launch your site in minutes</a>
+  </nav>
+  <a class="c1-btn c1-btn--blue" href="https://www.content.one/contact-us/">Book a demo</a>
+  <button class="c1-burger" aria-label="Menu" aria-expanded="false">☰</button>
+</div></header>
+<main>
+  <!-- Live hero, with two changes: the H1 em dash is gone, and a proof row sits under the CTA. -->
+  <section class="c1-gdhero"><div class="c1-wrap">
+    <span class="c1-eyebrow" style="color:#aab5ff">Global Directory</span>
+    <h1>Make your organization discoverable, credible, and connected, worldwide.</h1>
+    <p>Content.One's Global Directory gives enterprises, nonprofits and partner ecosystems a unified way to showcase locations, teams, programs and impact. Keep every profile accurate, searchable and consistent across the globe.</p>
+    <div class="c1-gdhero__ctas">
+      <a class="c1-btn c1-btn--white" href="https://launch.content.one">Start Demo</a>
+      <a class="c1-btn c1-btn--outline-white" href="https://www.content.one/book-a-demo/">Request a directory consult</a>
+    </div>
+    <!-- NEW: proof row. Mark: link it to the Salvation Army case study if one is live. -->
+    <a class="c1-proofrow" href="https://www.content.one/customers/"><img src="https://hj5v68xn.media.zestyio.com/the_salvation_army_reversed.svg" alt="The Salvation Army"><span>The Salvation Army saw <b>a 50% increase in traffic</b> and <b>doubled location search activity</b>.</span></a>
+  </div></section>
+
+  <section class="c1-section"><div class="c1-wrap">
+    <h2 class="c1-h2">Keep every team, location, and program discoverable.</h2>
+    <p class="c1-lead">Content.One's directory framework centralizes profiles, enables structured search and gives stakeholders an easy way to manage their presence without compromising governance.</p>
+    <div class="c1-feat"><div><h3>Centralized profiles</h3><p>Aggregate chapters, branches, programs or partner entities into a single, structured directory, governed by centralized schemas.</p></div><div><h3>Searchable &amp; filterable</h3><p>Deliver faceted search, keyword discovery and location-based filters so audiences can find the right office, service or contact fast.</p></div><div><h3>Secure claiming &amp; workflows</h3><p>Let teams claim profiles, update details and submit for approval with built-in workflows and version history.</p></div><div><h3>Ecosystem ready</h3><p>Connect your directory to websites, apps, intranets and partner portals using WebEngine or headless APIs.</p></div><div><h3>Scale across industries</h3><p>Support multilocation retail, nonprofit affiliate networks, healthcare providers, education campuses or franchise directories.</p></div><div><h3>Insights &amp; analytics</h3><p>Integrate analytics tools to understand profile views, search behavior and engagement, and plan where to expand.</p></div></div>
+  </div></section>
+
+  <section class="c1-section c1-section--soft"><div class="c1-wrap">
+    <span class="c1-eyebrow">Directory workflows</span>
+    <h2 class="c1-h2">Flexible workflows that keep information current.</h2>
+    <p class="c1-lead">Content.One unifies directory governance with marketing-friendly tooling. Design schemas once, create guided workflows, and let subject matter experts keep profiles updated with no bottlenecks.</p>
+    <div class="c1-feat" style="grid-template-columns:repeat(2,1fr)"><div><h3>Profile templates</h3><p>Create repeatable layouts with fields for bios, locations, certifications, contact options or program highlights.</p></div><div><h3>Approval flows</h3><p>Assign reviewers, lock critical fields and maintain audit trails so governance teams control every update.</p></div><div><h3>Localization-ready</h3><p>Manage multilingual content and localized regulatory details within the same directory instance.</p></div><div><h3>Instant publishing</h3><p>Publish to the web, syndicate via APIs or embed in partner portals with a single deployment.</p></div></div>
+  </div></section>
+
+  <section class="c1-section"><div class="c1-wrap c1-gdcta">
+    <h2 class="c1-h2">Ready to launch your global directory?</h2>
+    <p class="c1-lead">Partner with Content.One to design a scalable, searchable directory that keeps your organization connected and discoverable.</p>
+    <!-- NEW: quote card above the buttons -->
+    <figure class="c1-quote"><blockquote>"From April to July, we saw a 50% increase in traffic and doubled location search activity."</blockquote><cite>Andrew Dobney, The Salvation Army</cite></figure>
+    <div class="c1-gdcta__btns">
+      <a class="c1-btn c1-btn--blue" href="https://launch.content.one">Start Demo</a>
+      <a class="c1-btn c1-btn--outline" href="https://www.content.one/book-a-demo/">Talk to our team</a>
+    </div>
+  </div></section>
+</main>
+<footer class="c1-footer"><div class="c1-wrap">
+  <div class="c1-footer__grid">
+    <div><a class="c1-logo" href="01-homepage.html"><span class="c1-logo__mark"></span>Content.One</a><p>The multi-site CMS for federated nonprofits, franchise networks and health systems.</p></div>
+    <div><h4>Solutions</h4><a href="https://www.content.one/solutions/federated-multisite/">Federated Website</a><a href="05-global-directory.html">Global Directory</a><a href="https://www.content.one/solutions/marketing-website/">Marketing Website</a><a href="https://www.content.one/solutions/story-hub/">Story Hub</a></div>
+    <div><h4>Industries</h4><a href="https://www.content.one/for-nonprofits/">Nonprofits</a><a href="https://www.content.one/franchise-cms/">Franchise &amp; Chains</a><a href="https://www.content.one/for-critical-access-hospitals/">Hospitals &amp; Health</a><a href="https://www.content.one/for-government/">Government</a></div>
+    <div><h4>Company</h4><a href="02-pricing.html">Pricing</a><a href="https://www.content.one/customers/">Customers</a><a href="https://www.content.one/blog/">Blog</a><a href="https://www.content.one/contact-us/">Contact</a></div>
+  </div>
+  <div class="c1-footer__bottom">© 2026 Content.One. All rights reserved.</div>
+</div></footer>
+
+<div class="c1-staging">Staging preview · not live</div>
+<script>
+/* ===== shared (same on every page) ===== */
+// Mobile nav
+document.addEventListener('click',function(e){var b=e.target.closest('.c1-burger');if(!b)return;var l=document.querySelector('.c1-nav__links');l.classList.toggle('is-open');b.setAttribute('aria-expanded',l.classList.contains('is-open'));});
+
+// Component 3: kit modal. Any element with data-kit-open opens it.
+(function(){
+  var modal=document.getElementById('c1-kit-modal'); if(!modal) return;
+  var form=document.getElementById('c1-kit-form');
+  var cover=modal.querySelector('[data-edition-cover]');
+  var sectorFor={nonprofit:'nonprofit',franchise:'franchise',health:'health',government:'government'};
+  window.c1OpenKit=function(edition,source){
+    edition=edition||'all'; source=source||'unknown';
+    if(modal.open) return;
+    form.reset();
+    form.querySelector('[type=submit]').disabled=false;
+    modal.querySelector('.c1-kit-success').hidden=true;
+    form.edition.value=edition; form.source.value=source; form.page_url.value=location.href;
+    if(sectorFor[edition]) form.sector.value=sectorFor[edition];
+    if(cover) cover.setAttribute('data-ed',edition);
+    var names={nonprofit:'Nonprofit',franchise:'Franchise',health:'Health Systems',government:'Government'};
+    var body=modal.querySelector('#c1-kit-body');
+    if(body) body.textContent=names[edition]
+      ? 'Get the '+names[edition]+' Starter Kit, with a stack inventory, a readiness scorecard and a 90-day roadmap your team can start on Monday.'
+      : 'Get the 2027 Digital Transformation Starter Kit, with a stack inventory, a readiness scorecard and a 90-day roadmap.';
+    modal.showModal(); form.elements['name'].focus();
+  };
+  document.addEventListener('click',function(e){
+    var t=e.target.closest('[data-kit-open]'); if(!t) return;
+    e.preventDefault(); e.stopPropagation();
+    c1OpenKit(t.dataset.edition||'all', t.dataset.source||'unknown');
+  });
+  modal.querySelector('.c1-kit-close').addEventListener('click',function(){modal.close();});
+  modal.addEventListener('click',function(e){if(e.target===modal) modal.close();}); // backdrop click
+  form.addEventListener('submit',function(e){
+    e.preventDefault();
+    if(!form.reportValidity()) return;
+    var data=Object.fromEntries(new FormData(form));
+    var ok=modal.querySelector('.c1-kit-success');
+    function done(){ok.textContent="Check your inbox. We've sent the kit to "+data.email+".";ok.hidden=false;form.querySelector('[type=submit]').disabled=true;}
+    if(data.company_website){done();return;}               // honeypot: pretend success, send nothing
+    data.tag=(['51 to 250','250+'].indexOf(data.locations)>-1)?'kit-priority':'kit-nurture';
+    data.env='staging';
+    delete data.company_website;
+    // TODO Mark: post `data` to the existing Zoho form handler, with an MX / throwaway-domain check on the email.
+    console.log('[kit form]',data);
+    try{localStorage.setItem('c1_kit_submitted','1')}catch(_){}
+    done();
+  });
+})();
+
+// Component 4: exit-intent trigger. Runs only where <body data-exit-intent="on"> (blog posts only).
+(function(){
+  if(document.body.dataset.exitIntent!=='on') return;
+  var qs=new URLSearchParams(location.search), test=qs.get('exit')==='1';
+  function get(k){try{return localStorage.getItem(k)}catch(_){return null}}
+  function set(k,v){try{localStorage.setItem(k,v)}catch(_){}}
+  function seenRecently(){var t=+get('c1_kit_popup_seen');return t && Date.now()-t<30*864e5;}
+  var armed=test, fired=false;
+  if(!armed) setTimeout(function(){armed=true},5000);
+  var edition=document.body.dataset.kitEdition||'all';
+  function fire(){
+    if(fired||!armed) return;
+    if(!test && (seenRecently()||get('c1_kit_submitted'))) return;
+    if(document.querySelector('dialog[open]')) return;
+    fired=true; set('c1_kit_popup_seen',String(Date.now()));
+    if(window.c1OpenKit) c1OpenKit(edition,'exit-intent');
+  }
+  // desktop: cursor leaves through the top edge (tab bar, address bar, back button)
+  document.addEventListener('mouseout',function(e){ if(!e.relatedTarget && e.clientY<=0) fire(); });
+  // mobile: fast scroll back up after reading at least 400px
+  var lastY=scrollY,lastT=performance.now();
+  addEventListener('scroll',function(){
+    var y=scrollY,t=performance.now();
+    if(lastY>400 && lastY-y>=120 && t-lastT<=300) fire();
+    if(t-lastT>300 || y>lastY){lastY=y;lastT=t;}
+  },{passive:true});
+})();
+
+/* ===== this page ===== */
+
+</script>
+</body>
+</html>

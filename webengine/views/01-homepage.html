@@ -1,0 +1,608 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Enterprise CMS for Multi-Site Organizations: Content.One</title>
+<meta name="description" content="Content.One is an enterprise CMS for organizations running many sites. HQ sets the brand rules, local teams publish, and AI works inside your permissions.">
+<meta name="robots" content="noindex,nofollow"><!-- staging -->
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700;9..40,800&display=swap" rel="stylesheet">
+<!--
+  Content.One staging build, Wordify, 10 Dec 2026.
+  Shared parts (kit banner, kit cards, kit modal, exit-intent trigger, image cards) are marked "Component N"
+  and match 00-README-shared-components.md. Swap the nav and footer for the live site's own.
+-->
+<style>
+/* ===== shared (same on every page) ===== */
+:root{--c1-blue:#4255BD;--c1-blue-dark:#31429b;--c1-lav:#8C9BE6;--c1-yellow:#FFAB00;--c1-green:#36B37E;--c1-charcoal:#1A1F3C;--c1-navy:#0B0F1C;--c1-ink:#171717;--c1-muted:#525252;--c1-line:#e5e7eb;--c1-violet:#6b5cf0;--c1-bg-soft:#f5f6fc}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:"DM Sans",system-ui,-apple-system,Segoe UI,Roboto,sans-serif;color:var(--c1-ink);background:#fff;line-height:1.55;-webkit-font-smoothing:antialiased}
+img{max-width:100%}
+a{color:var(--c1-blue)}
+h1,h2,h3{line-height:1.15;letter-spacing:-.02em;margin:0 0 .5em}
+.c1-wrap{max-width:1200px;margin:0 auto;padding:0 24px}
+.c1-section{padding:88px 0}
+.c1-section--soft{background:var(--c1-bg-soft)}
+.c1-eyebrow{display:inline-block;font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--c1-blue);margin-bottom:12px}
+.c1-h2{font-size:clamp(28px,3.4vw,42px);font-weight:700}
+.c1-lead{font-size:18px;color:var(--c1-muted);max-width:720px}
+.c1-center{text-align:center}.c1-center .c1-lead{margin-left:auto;margin-right:auto}
+/* buttons */
+.c1-btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:13px 22px;border-radius:10px;font-weight:700;font-size:15px;text-decoration:none;border:2px solid transparent;cursor:pointer;transition:transform .15s,background .15s,box-shadow .15s;font-family:inherit}
+.c1-btn:hover{transform:translateY(-1px)}
+.c1-btn--blue,.c1-btn--primary{background:var(--c1-blue);color:#fff}.c1-btn--blue:hover,.c1-btn--primary:hover{background:var(--c1-blue-dark)}
+.c1-btn--white{background:#fff;color:var(--c1-navy)}
+.c1-btn--outline{background:transparent;color:var(--c1-blue);border-color:var(--c1-blue)}
+.c1-btn--outline-white{background:transparent;color:#fff;border-color:rgba(255,255,255,.7)}
+.c1-btn--outline-yellow{background:#fff;color:var(--c1-navy);border-color:var(--c1-yellow)}
+.c1-btn--yellow{background:var(--c1-yellow);color:var(--c1-navy)}.c1-btn--yellow:hover{background:#ffbd33}
+.c1-btn--block{width:100%}
+/* Component 1: kit banner */
+.c1-kit-banner{display:flex;align-items:center;justify-content:center;gap:14px;min-height:38px;padding:4px 16px;background:var(--c1-yellow);color:var(--c1-navy);font-size:13px;font-weight:600;cursor:pointer;text-align:center}
+.c1-kit-banner__btn{background:var(--c1-navy);color:#fff;border:0;border-radius:999px;padding:5px 13px;font-size:12px;font-weight:700;cursor:pointer;font-family:inherit;white-space:nowrap}
+.c1-kit-banner__short{display:none}
+@media(max-width:640px){.c1-kit-banner__long{display:none}.c1-kit-banner__short{display:inline}}
+/* nav */
+.c1-nav{position:sticky;top:0;z-index:50;background:#fff;border-bottom:1px solid var(--c1-line)}
+.c1-nav__in{display:flex;align-items:center;gap:28px;height:68px}
+.c1-logo{display:flex;align-items:center;gap:8px;font-weight:800;font-size:20px;color:var(--c1-navy);text-decoration:none;letter-spacing:-.02em}
+.c1-logo__mark{width:26px;height:26px;border-radius:7px;background:conic-gradient(from 210deg,var(--c1-blue),var(--c1-lav),var(--c1-blue))}
+.c1-nav__links{display:flex;gap:24px;flex:1}
+.c1-nav__links a{color:#404040;font-weight:600;font-size:15px;text-decoration:none}.c1-nav__links a:hover{color:var(--c1-blue)}
+.c1-nav__links a[aria-current]{color:var(--c1-blue)}
+.c1-nav .c1-btn{padding:10px 18px}
+.c1-burger{display:none;margin-left:auto;background:none;border:0;font-size:26px;cursor:pointer}
+@media(max-width:900px){.c1-nav__links{display:none;position:absolute;top:68px;left:0;right:0;background:#fff;flex-direction:column;padding:16px 24px;border-bottom:1px solid var(--c1-line)}.c1-nav__links.is-open{display:flex}.c1-burger{display:block}.c1-nav .c1-btn{display:none}}
+/* footer */
+.c1-footer{background:var(--c1-navy);color:#aab0c6;padding:56px 0 32px;font-size:14px}
+.c1-footer__grid{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:32px}
+.c1-footer h4{color:#fff;font-size:14px;margin:0 0 12px}
+.c1-footer a{color:#aab0c6;text-decoration:none;display:block;margin-bottom:8px}.c1-footer a:hover{color:#fff}
+.c1-footer .c1-logo{color:#fff;margin-bottom:12px}
+.c1-footer__bottom{border-top:1px solid #232a44;margin-top:36px;padding-top:20px;font-size:13px}
+@media(max-width:760px){.c1-footer__grid{grid-template-columns:1fr 1fr}}
+/* Component 2: kit card */
+.c1-kitcard{display:flex;align-items:center;gap:18px;border-radius:12px;padding:18px 22px;background:#fff8e6;border:1px solid #ffd780;margin:28px 0}
+.c1-kitcard--dark{background:var(--c1-navy);border-color:var(--c1-navy);color:#fff}
+.c1-kitcard__body{flex:1}
+.c1-kitcard__title{font-size:18px;font-weight:700;margin:0 0 4px;line-height:1.3}
+.c1-kitcard__text{margin:0;font-size:15px;color:var(--c1-muted)}
+.c1-kitcard--dark .c1-kitcard__text{color:#c9cee0}
+.c1-kitcard__link{display:inline-block;margin-top:8px;font-size:14px;font-weight:600;color:#fff}
+@media(max-width:640px){.c1-kitcard{flex-direction:column;align-items:flex-start}}
+/* Component 5: image cards + kit cover */
+.c1-icard{border-radius:14px;padding:20px;color:#fff;background-size:cover;background-position:center;display:flex;flex-direction:column;justify-content:space-between;min-height:250px;text-decoration:none;transition:transform .2s,box-shadow .2s}
+a.c1-icard:hover{transform:translateY(-3px);box-shadow:0 16px 36px rgba(11,15,28,.22)}
+.c1-icard--np{background-image:linear-gradient(160deg,rgba(66,85,189,.9),rgba(25,33,78,.8)),url(https://images.unsplash.com/photo-1559027615-cd4628902d4a?w=900)}
+.c1-icard--fr{color:#0B0F1C;background-image:linear-gradient(160deg,rgba(255,171,0,.92),rgba(197,122,0,.82)),url(https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=900)}
+.c1-icard--hs{background-image:linear-gradient(160deg,rgba(54,179,126,.9),rgba(29,110,76,.82)),url(https://images.unsplash.com/photo-1586773860418-d37222d8fce3?w=900)}
+.c1-icard--gv{background-image:linear-gradient(160deg,rgba(26,31,60,.9),rgba(11,15,28,.8)),url(https://images.unsplash.com/photo-1555848962-6e79363ec58f?w=900)}
+.c1-icard__label{font-size:11px;font-weight:700;letter-spacing:.12em;opacity:.85}
+.c1-icard__title{font-size:21px;font-weight:700;margin:8px 0 6px}
+.c1-icard__line{font-size:14.5px;opacity:.92;margin:0}
+.c1-icard__foot{display:flex;justify-content:space-between;align-items:center;gap:10px;font-size:14px;font-weight:700;margin-top:18px}
+.c1-icard__kit{background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.45);color:inherit;border-radius:999px;padding:4px 10px;font:inherit;font-size:12px;cursor:pointer}
+.c1-icard--fr .c1-icard__kit{background:rgba(11,15,28,.08);border-color:rgba(11,15,28,.35)}
+.c1-kit-cover{border-radius:6px;background-size:cover;background-position:center;flex:none;box-shadow:0 4px 10px rgba(0,0,0,.18)}
+.c1-kit-cover--mini{width:54px;height:68px}
+.c1-kit-cover[data-ed=nonprofit]{background-image:linear-gradient(160deg,rgba(66,85,189,.9),rgba(25,33,78,.8)),url(https://images.unsplash.com/photo-1559027615-cd4628902d4a?w=200)}
+.c1-kit-cover[data-ed=franchise]{background-image:linear-gradient(160deg,rgba(255,171,0,.92),rgba(197,122,0,.82)),url(https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=200)}
+.c1-kit-cover[data-ed=health]{background-image:linear-gradient(160deg,rgba(54,179,126,.9),rgba(29,110,76,.82)),url(https://images.unsplash.com/photo-1586773860418-d37222d8fce3?w=200)}
+.c1-kit-cover[data-ed=government]{background-image:linear-gradient(160deg,rgba(26,31,60,.9),rgba(11,15,28,.8)),url(https://images.unsplash.com/photo-1555848962-6e79363ec58f?w=200)}
+.c1-kit-cover[data-ed=all]{background-image:linear-gradient(160deg,var(--c1-yellow),#c57a00)}
+/* Component 3: modal */
+.c1-hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
+.c1-kit-modal{width:min(480px,92vw);border:0;border-radius:16px;padding:24px 26px;box-shadow:0 30px 60px rgba(0,0,0,.35);color:var(--c1-ink)}
+.c1-kit-modal::backdrop{background:rgba(11,15,28,.55)}
+.c1-kit-modal form{position:relative;margin:0}
+.c1-kit-close{position:absolute;top:-10px;right:-12px;background:none;border:0;font-size:26px;line-height:1;cursor:pointer;color:#6b7280;padding:6px}
+.c1-kit-head{display:flex;gap:14px;align-items:flex-start;padding-right:18px}
+.c1-kit-head h2{font-size:21px;margin:0 0 6px}
+.c1-kit-head p{margin:0;font-size:14.5px;color:var(--c1-muted)}
+.c1-kit-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:16px 0 14px}
+.c1-kit-grid input,.c1-kit-grid select{width:100%;padding:11px 12px;border:1px solid #d1d5db;border-radius:8px;font:inherit;font-size:14px;background:#fff}
+.c1-kit-grid input:focus,.c1-kit-grid select:focus{outline:2px solid var(--c1-blue);outline-offset:0;border-color:var(--c1-blue)}
+.c1-span-2{grid-column:1/3}
+.c1-kit-modal .c1-btn--primary{background:var(--c1-yellow);color:var(--c1-navy)}
+.c1-kit-small{font-size:12.5px;color:#6b7280;text-align:center;margin:8px 0 0}
+.c1-kit-success{background:#e8f7f0;color:#1d6e4c;border-radius:8px;padding:12px;font-weight:600;font-size:14px;margin:10px 0 0;text-align:center}
+@media(max-width:480px){.c1-kit-grid{grid-template-columns:1fr}.c1-span-2{grid-column:auto}}
+/* staging ribbon */
+.c1-staging{position:fixed;bottom:14px;left:14px;z-index:60;background:#111;color:#fff;font-size:12px;font-weight:600;padding:7px 12px;border-radius:8px;opacity:.85}
+.c1-staging a{color:#ffd780}
+
+/* ===== this page ===== */
+
+.c1-hero{position:relative;overflow:hidden;background:radial-gradient(ellipse at 70% 30%,#1b2350 0%,var(--c1-navy) 60%);color:#fff;padding:80px 0 88px}
+.c1-hero__hex{position:absolute;inset:0;opacity:.35;pointer-events:none}
+.c1-hero__grid{position:relative;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.08fr);gap:56px;align-items:center}
+.c1-hero__in{position:relative}
+/* Stacked location sites (Kaya's sketch): two sites peek out top-left behind the full front site,
+   dashed outlines top-right stand for the next sites, joined by connector lines. */
+.c1-stack{position:relative;aspect-ratio:1/.8;width:100%;perspective:1800px}
+.c1-stack__tilt{position:absolute;inset:0;transform:rotateY(-9deg) rotateX(5deg);transform-style:preserve-3d;transform-origin:60% 50%}
+.c1-site{position:absolute;width:70%;border-radius:12px;overflow:hidden;background:#fff;box-shadow:0 26px 56px rgba(0,0,0,.5);border:1px solid rgba(255,255,255,.14)}
+.c1-site img{display:block;width:100%;height:auto}
+.c1-site__bar{display:flex;align-items:center;gap:6px;height:28px;padding:0 10px;background:#eef0f4;border-bottom:1px solid #dde0e7}
+.c1-site__bar i{width:8px;height:8px;border-radius:50%;background:#cfd3dc;flex:none}
+.c1-site__url{flex:1;margin-left:8px;background:#fff;border-radius:6px;height:17px;line-height:17px;padding:0 8px;font-size:10px;color:#6b7280;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.c1-site__url b{color:#171717;font-weight:600}
+.c1-site--3{top:10%;left:0;z-index:1}
+.c1-site--3 img{filter:brightness(.62) saturate(.8)}
+.c1-site--2{top:19%;left:8%;z-index:2}
+.c1-site--2 img{filter:brightness(.8) saturate(.9)}
+.c1-site--1{top:28%;left:16%;z-index:3}
+.c1-links{position:absolute;inset:0;width:100%;height:100%;overflow:visible;z-index:4;pointer-events:none}
+.c1-links path{fill:none;stroke:#8C9BE6;stroke-width:1.5;vector-effect:non-scaling-stroke}
+.c1-node{position:absolute;width:9px;height:9px;margin:-4.5px 0 0 -4.5px;border-radius:50%;background:#8C9BE6;box-shadow:0 0 0 4px rgba(140,155,230,.25);z-index:5}
+.c1-loc{position:absolute;transform:translateY(-50%);z-index:5;display:flex;align-items:center;gap:7px;white-space:nowrap;background:rgba(11,15,28,.9);border:1px solid rgba(140,155,230,.55);color:#fff;font-size:12.5px;font-weight:700;padding:6px 12px;border-radius:999px;box-shadow:0 8px 20px rgba(0,0,0,.35)}
+.c1-loc::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--c1-green);box-shadow:0 0 0 3px rgba(54,179,126,.25)}
+.c1-loc--end{transform:translate(-100%,-50%)}
+.c1-stack__caption{position:absolute;left:0;bottom:0;font-size:12.5px;color:#9aa3c4;line-height:1.4;margin:0}
+@media(max-width:560px){.c1-site__bar{height:20px}.c1-site__url{font-size:8px;height:13px;line-height:13px}.c1-loc{font-size:10px;padding:4px 8px}.c1-stack__caption{display:none}}
+@media(max-width:980px){.c1-hero__grid{grid-template-columns:1fr;gap:40px}.c1-stack{max-width:620px}}
+.c1-pill{display:inline-flex;align-items:center;gap:8px;border:1px solid rgba(140,155,230,.5);background:rgba(66,85,189,.18);color:#d6dcff;border-radius:999px;padding:6px 14px;font-size:13px;font-weight:600;margin-bottom:22px}
+.c1-pill::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--c1-green)}
+.c1-hero h1{font-size:clamp(36px,4.4vw,58px);font-weight:800;margin-bottom:22px}
+.c1-hero__sub{font-size:19px;color:#c9cee0;max-width:720px;margin:0 0 32px}
+.c1-hero__ctas{display:flex;flex-wrap:wrap;gap:12px}
+.c1-hero__proof{margin-top:26px;font-size:14px;color:#9aa3c4}
+/* logo slider */
+.c1-logos-wrap{background:#fff;padding:44px 0 36px;border-bottom:1px solid var(--c1-line)}
+.c1-logos-label{display:flex;align-items:center;gap:16px;justify-content:center;color:#6b7280;font-size:14px;font-weight:600;margin-bottom:22px}
+.c1-logos-label::before,.c1-logos-label::after{content:"";height:1px;width:80px;background:#d1d5db}
+.c1-logos{position:relative;overflow:hidden;background:#fff;padding:10px 0}
+.c1-logos__track{display:flex;align-items:center;gap:64px;width:max-content;animation:c1-marquee 40s linear infinite}
+.c1-logos:hover .c1-logos__track{animation-play-state:paused}
+.c1-logos__track img{height:34px;width:auto;max-width:150px;object-fit:contain;filter:grayscale(.15)}
+.c1-logos__track .c1-logo-pd{display:flex;align-items:center;gap:8px;font-weight:700;font-size:20px;color:#6b7280}
+.c1-logos__track .c1-logo-pd img{height:30px}
+.c1-logos::before,.c1-logos::after{content:"";position:absolute;top:0;bottom:0;width:110px;z-index:1}
+.c1-logos::before{left:0;background:linear-gradient(90deg,#fff,transparent)}
+.c1-logos::after{right:0;background:linear-gradient(270deg,#fff,transparent)}
+@keyframes c1-marquee{to{transform:translateX(-50%)}}
+@media (prefers-reduced-motion:reduce){.c1-logos__track{animation:none;flex-wrap:wrap;justify-content:center;width:auto}.c1-logos__track [data-dup]{display:none}}
+/* industry cards */
+.c1-cards4{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:40px}
+@media(max-width:1000px){.c1-cards4{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.c1-cards4{grid-template-columns:1fr}}
+/* seven ways */
+.c1-seven{display:grid;grid-template-columns:300px 1fr;gap:32px;margin-top:40px;align-items:start}
+.c1-seven__list{display:flex;flex-direction:column;gap:6px}
+.c1-seven__list button{all:unset;cursor:pointer;padding:13px 16px;border-radius:10px;font-weight:600;color:#404040}
+.c1-seven__list button[aria-selected=true]{background:#fff;color:var(--c1-blue);box-shadow:0 4px 14px rgba(66,85,189,.12)}
+.c1-seven__list button:focus-visible{outline:2px solid var(--c1-blue)}
+.c1-seven__panel{background:#fff;border-radius:16px;padding:36px;min-height:220px;box-shadow:0 10px 30px rgba(11,15,28,.06)}
+.c1-seven__panel h3{font-size:26px}
+.c1-seven__panel p{color:var(--c1-muted);font-size:17px;margin:0 0 18px}
+@media(max-width:800px){.c1-seven{grid-template-columns:1fr}.c1-seven__list{flex-direction:row;overflow-x:auto}.c1-seven__list button{white-space:nowrap}}
+/* industry tabs */
+.c1-tabs{background:linear-gradient(180deg,#eef0fb,#e3e7fa);border-radius:24px;padding:40px;margin-top:40px}
+.c1-tabs__bar{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-bottom:34px}
+.c1-tabs__bar button{border:1px solid #c7cdf0;background:#fff;color:#404040;border-radius:999px;padding:9px 18px;font:inherit;font-weight:600;cursor:pointer}
+.c1-tabs__bar button[aria-selected=true]{background:var(--c1-blue);color:#fff;border-color:var(--c1-blue)}
+.c1-tabs__panel{text-align:center;max-width:780px;margin:0 auto}
+.c1-tabs__panel h3{font-size:clamp(24px,3vw,34px)}
+.c1-tabs__panel p{font-size:17px;color:var(--c1-muted)}
+.c1-tabs__btns{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin-top:24px}
+@media(max-width:560px){.c1-tabs{padding:24px 16px}}
+/* how it works */
+.c1-steps{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:40px}
+.c1-step{border:1px solid var(--c1-line);border-radius:14px;padding:24px;background:#fff}
+.c1-step__n{font-size:40px;font-weight:800;color:var(--c1-blue);line-height:1;margin-bottom:12px}
+.c1-step h3{font-size:18px;margin-bottom:8px}
+.c1-step p{margin:0;color:var(--c1-muted);font-size:15px}
+@media(max-width:1000px){.c1-steps{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.c1-steps{grid-template-columns:1fr}}
+/* AI */
+.c1-split{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.c1-split p{color:var(--c1-muted);font-size:17px}
+.c1-mock{border-radius:16px;background:var(--c1-navy);padding:22px;box-shadow:0 30px 60px rgba(11,15,28,.25);color:#c9cee0;font-size:14px}
+.c1-mock__bar{display:flex;gap:6px;margin-bottom:16px}.c1-mock__bar i{width:10px;height:10px;border-radius:50%;background:#2c3458}
+.c1-mock__msg{background:#161c33;border-radius:10px;padding:12px 14px;margin-bottom:10px}
+.c1-mock__msg--you{background:var(--c1-blue);color:#fff;margin-left:40px}
+.c1-mock__log{font-family:ui-monospace,Menlo,monospace;font-size:12px;color:var(--c1-green);margin-top:12px}
+@media(max-width:860px){.c1-split{grid-template-columns:1fr}}
+/* devs */
+.c1-dev{background:var(--c1-navy);color:#fff;border-radius:20px;padding:44px;display:flex;gap:32px;align-items:center;justify-content:space-between}
+.c1-dev h2{font-size:clamp(26px,3vw,36px)}
+.c1-dev p{color:#c9cee0;margin:0;max-width:720px;font-size:17px}
+@media(max-width:800px){.c1-dev{flex-direction:column;align-items:flex-start;padding:28px}}
+/* results */
+.c1-stats{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:40px}
+.c1-stat{background:#fff;border-radius:14px;padding:26px;border:1px solid var(--c1-line)}
+.c1-stat b{display:block;font-size:42px;font-weight:800;color:var(--c1-blue);letter-spacing:-.03em}
+.c1-stat span{color:var(--c1-muted);font-size:15px}
+.c1-proof2{display:grid;grid-template-columns:1.4fr 1fr;gap:18px;margin-top:18px}
+.c1-quote{background:#fff;border-radius:14px;padding:28px;border-left:4px solid var(--c1-blue)}
+.c1-quote blockquote{margin:0 0 14px;font-size:20px;font-weight:600;line-height:1.4}
+.c1-quote cite{font-style:normal;color:var(--c1-muted);font-size:14px}
+.c1-proofcard{background:#fff;border-radius:14px;padding:28px;border:1px solid var(--c1-line);display:flex;gap:16px;align-items:center}
+.c1-proofcard p{margin:0;font-size:16px}
+@media(max-width:900px){.c1-stats{grid-template-columns:1fr 1fr}.c1-proof2{grid-template-columns:1fr}}
+@media(max-width:560px){.c1-stat{padding:18px;min-width:0}.c1-stat b{font-size:30px}}
+.c1-seven>*{min-width:0}
+/* kit block */
+.c1-kitblock{display:flex;align-items:center;gap:28px;border-radius:20px;padding:36px 40px;background:#fff8e6;border:1px solid #ffd780}
+.c1-kitblock__covers{display:flex;gap:8px;flex:none}
+.c1-kitblock__covers .c1-kit-cover{width:62px;height:80px}
+.c1-kitblock h2{font-size:clamp(24px,2.6vw,32px);margin-bottom:8px}
+.c1-kitblock p{color:var(--c1-muted);margin:0 0 18px;font-size:16.5px}
+@media(max-width:800px){.c1-kitblock{flex-direction:column;align-items:flex-start;padding:26px}}
+/* final cta */
+.c1-final{background:var(--c1-blue);color:#fff;text-align:center;padding:84px 0}
+.c1-final h2{font-size:clamp(28px,3.6vw,44px)}
+.c1-final p{color:#dfe3ff;font-size:18px;max-width:640px;margin:0 auto 28px}
+
+</style>
+</head>
+<body>
+<div class="c1-kit-banner" data-kit-open data-edition="all" data-source="nav-banner" role="button" tabindex="0">
+  <span>📘 <span class="c1-kit-banner__long">New: the 2027 Digital Transformation Starter Kit for multi-location teams</span><span class="c1-kit-banner__short">New: the 2027 Starter Kit</span></span>
+  <button type="button" class="c1-kit-banner__btn">Get the kit →</button>
+</div>
+<header class="c1-nav"><div class="c1-wrap c1-nav__in">
+  <a class="c1-logo" href="01-homepage.html"><span class="c1-logo__mark"></span>Content.One</a>
+  <nav class="c1-nav__links" aria-label="Main">
+    <a href="https://www.content.one/solutions/federated-multisite/">Solutions</a>
+    <a href="https://www.content.one/franchise-cms/">Industries</a>
+    <a href="https://www.content.one/features/visual-drag-n-drop-pages/">Features</a>
+    <a href="02-pricing.html">Pricing</a>
+    <a href="https://www.content.one/blog/">Resources</a>
+    <a href="https://www.content.one/customers/">Customers</a>
+    <a href="https://launch.content.one" class="c1-nav__sub">Launch your site in minutes</a>
+  </nav>
+  <a class="c1-btn c1-btn--blue" href="https://www.content.one/contact-us/">Book a demo</a>
+  <button class="c1-burger" aria-label="Menu" aria-expanded="false">☰</button>
+</div></header>
+<main>
+  <!-- 2. Hero -->
+  <section class="c1-hero"><svg class="c1-hero__hex" viewBox="0 0 1200 600" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+<g fill="none" stroke="#8C9BE6" stroke-width="1"><polygon points="960,300 930.0,351.96 870.0,351.96 840,300 870.0,248.04 930.0,248.04" opacity="0.91"/><polygon points="1030,300 965.0,412.58 835.0,412.58 770,300 835.0,187.42000000000002 965.0,187.42000000000002" opacity="0.81"/><polygon points="1100,300 1000.0,473.2 800.0,473.2 700,300 800.0,126.80000000000001 1000.0,126.80000000000001" opacity="0.71"/><polygon points="1170,300 1035.0,533.8199999999999 765.0,533.8199999999999 630,300 765.0,66.18 1035.0,66.18" opacity="0.61"/><polygon points="1240,300 1070.0,594.44 730.0,594.44 560,300 730.0,5.560000000000002 1070.0,5.560000000000002" opacity="0.51"/><polygon points="1310,300 1105.0,655.06 695.0,655.06 490,300 695.0,-55.06 1105.0,-55.06" opacity="0.41"/><polygon points="1380,300 1140.0,715.6800000000001 660.0,715.6800000000001 420,300 660.0,-115.68 1140.0,-115.68" opacity="0.31"/><polygon points="1450,300 1175.0,776.3 625.0,776.3 350,300 625.0,-176.3 1175.0,-176.3" opacity="0.21"/><polygon points="1520,300 1210.0,836.92 590.0,836.92 280,300 590.0,-236.91999999999996 1210.0,-236.91999999999996" opacity="0.15"/><polygon points="1590,300 1245.0,897.54 555.0,897.54 210,300 555.0,-297.53999999999996 1245.0,-297.53999999999996" opacity="0.15"/></g></svg>
+    <div class="c1-wrap c1-hero__grid"><div class="c1-hero__in">
+      <span class="c1-pill">The multi-site CMS for enterprise teams</span>
+      <h1>One CMS for every location, chapter and brand you run</h1>
+      <p class="c1-hero__sub">Content.One is the multi-site CMS for federated nonprofits, franchise networks and health systems. HQ sets the brand rules once. Local teams publish their own pages without waiting on headquarters or a developer.</p>
+      <div class="c1-hero__ctas">
+        <a class="c1-btn c1-btn--white" href="https://www.content.one/contact-us/">⚡ Book a demo</a>
+        <button type="button" class="c1-btn c1-btn--outline-white" data-kit-open data-edition="all" data-source="homepage-hero">Get the 2027 starter kit →</button>
+      </div>
+      <p class="c1-hero__proof">The Salvation Army runs 3,000+ locations on Content.One.</p>
+    </div>
+    <!-- Three different Salvation Army sites on Content.One, each labeled with its location (Kaya, 10 Dec).
+         Mark: upload the three images to the media library and update the src paths. -->
+    <div class="c1-stack" role="img" aria-label="Three Salvation Army websites on Content.One: the Texas branch, the Colorado chapter and the Illinois division">
+      <div class="c1-stack__tilt">
+      <figure class="c1-site c1-site--3" style="margin:0">
+        <div class="c1-site__bar"><i></i><i></i><i></i><span class="c1-site__url">salvationarmyusa.org/…/<b>north-and-central-illinois</b>/</span></div>
+        <img src="https://raw.githubusercontent.com/contentdotone/website/kaya-staging-dec10-mark-pages/webengine/img/sa-illinois.jpg" alt="" width="1200" height="750">
+      </figure>
+      <figure class="c1-site c1-site--2" style="margin:0">
+        <div class="c1-site__bar"><i></i><i></i><i></i><span class="c1-site__url"><b>denver</b>.salvationarmy.org</span></div>
+        <img src="https://raw.githubusercontent.com/contentdotone/website/kaya-staging-dec10-mark-pages/webengine/img/sa-colorado.jpg" alt="" width="1200" height="750">
+      </figure>
+      <figure class="c1-site c1-site--1" style="margin:0">
+        <div class="c1-site__bar"><i></i><i></i><i></i><span class="c1-site__url">salvationarmy<b>ntx</b>.org/north-texas/volunteer</span></div>
+        <img src="https://raw.githubusercontent.com/contentdotone/website/kaya-staging-dec10-mark-pages/webengine/img/sa-texas.jpg" alt="" width="1200" height="750">
+      </figure>
+      <svg class="c1-links" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">
+        <path d="M30 10 V3 H40"/>
+        <path d="M74 19 V11"/>
+        <path d="M86 70 H93 V60"/>
+      </svg>
+      <span class="c1-node" style="left:30%;top:10%"></span><span class="c1-loc" style="left:40%;top:3%">Illinois division</span>
+      <span class="c1-node" style="left:74%;top:19%"></span><span class="c1-loc c1-loc--end" style="left:100%;top:11%">Colorado chapter</span>
+      <span class="c1-node" style="left:86%;top:70%"></span><span class="c1-loc c1-loc--end" style="left:100%;top:56%">Texas branch</span>
+      </div>
+      <p class="c1-stack__caption">Three locations, three sites,<br>one platform behind them.</p>
+    </div>
+    </div>
+  </section>
+
+  <!-- 3. Logo slider (list rendered twice for a seamless loop) -->
+  <section class="c1-logos-wrap" aria-label="Customers">
+    <div class="c1-logos-label">Trusted by teams shipping enterprise content</div>
+    <div class="c1-logos"><div class="c1-logos__track">
+      <img src="https://hj5v68xn.media.zestyio.com/the_salvation_army_reversed.svg" alt="The Salvation Army" loading="lazy">
+      <img src="https://storage.googleapis.com/assets.zesty.io/website/images/assets/greyLogos/Sony%20Logo.svg" alt="Sony" loading="lazy">
+      <img src="https://hj5v68xn.media.zestyio.com/phoenix_suns.svg" alt="Phoenix Suns" loading="lazy">
+      <img src="https://storage.googleapis.com/assets.zesty.io/website/images/assets/greyLogos/Wattpad-logo-vector%201.svg" alt="Wattpad" loading="lazy">
+      <img src="https://storage.googleapis.com/assets.zesty.io/website/images/assets/greyLogos/Rocket%20League%20Logo.svg" alt="Rocket League" loading="lazy">
+      <img src="https://storage.googleapis.com/assets.zesty.io/website/images/assets/greyLogos/Logo_de_Cornershop%201.svg" alt="Cornershop by Uber" loading="lazy">
+      <img src="https://storage.googleapis.com/assets.zesty.io/website/images/assets/greyLogos/Petdesk.png" alt="PetDesk" loading="lazy">
+      <img src="https://hj5v68xn.media.zestyio.com/the_salvation_army_reversed.svg" alt="" loading="lazy" data-dup aria-hidden="true">
+      <img src="https://storage.googleapis.com/assets.zesty.io/website/images/assets/greyLogos/Sony%20Logo.svg" alt="" loading="lazy" data-dup aria-hidden="true">
+      <img src="https://hj5v68xn.media.zestyio.com/phoenix_suns.svg" alt="" loading="lazy" data-dup aria-hidden="true">
+      <img src="https://storage.googleapis.com/assets.zesty.io/website/images/assets/greyLogos/Wattpad-logo-vector%201.svg" alt="" loading="lazy" data-dup aria-hidden="true">
+      <img src="https://storage.googleapis.com/assets.zesty.io/website/images/assets/greyLogos/Rocket%20League%20Logo.svg" alt="" loading="lazy" data-dup aria-hidden="true">
+      <img src="https://storage.googleapis.com/assets.zesty.io/website/images/assets/greyLogos/Logo_de_Cornershop%201.svg" alt="" loading="lazy" data-dup aria-hidden="true">
+      <img src="https://storage.googleapis.com/assets.zesty.io/website/images/assets/greyLogos/Petdesk.png" alt="" loading="lazy" data-dup aria-hidden="true">
+    </div></div>
+  </section>
+
+  <!-- 4. Who it's for -->
+  <section class="c1-section">
+    <div class="c1-wrap c1-center">
+      <span class="c1-eyebrow">Who it's for</span>
+      <h2 class="c1-h2">Built for organizations with a lot of sites and a small central team</h2>
+      <div class="c1-cards4" style="text-align:left">
+      <a class="c1-icard c1-icard--np" href="https://www.content.one/for-nonprofits/">
+        <div><div class="c1-icard__label">INDUSTRY</div><div class="c1-icard__title">Nonprofits &amp; Federations</div><p class="c1-icard__line">National, regional and chapter sites under one set of brand rules.</p></div>
+        <div class="c1-icard__foot"><span>See how it works →</span><button type="button" class="c1-icard__kit" data-kit-open data-edition="nonprofit" data-source="homepage-card">Get the 2027 kit</button></div>
+      </a>
+      <a class="c1-icard c1-icard--fr" href="https://www.content.one/franchise-cms/">
+        <div><div class="c1-icard__label">INDUSTRY</div><div class="c1-icard__title">Franchise &amp; Multi-Location</div><p class="c1-icard__line">Franchisee and location pages from one admin. Restaurants, gyms, dental groups.</p></div>
+        <div class="c1-icard__foot"><span>See how it works →</span><button type="button" class="c1-icard__kit" data-kit-open data-edition="franchise" data-source="homepage-card">Get the 2027 kit</button></div>
+      </a>
+      <a class="c1-icard c1-icard--hs" href="https://www.content.one/for-critical-access-hospitals/">
+        <div><div class="c1-icard__label">INDUSTRY</div><div class="c1-icard__title">Hospitals &amp; Health Systems</div><p class="c1-icard__line">HIPAA-aware hosting with ADA compliance built in.</p></div>
+        <div class="c1-icard__foot"><span>See how it works →</span><button type="button" class="c1-icard__kit" data-kit-open data-edition="health" data-source="homepage-card">Get the 2027 kit</button></div>
+      </a>
+      <a class="c1-icard c1-icard--gv" href="https://www.content.one/for-government/">
+        <div><div class="c1-icard__label">INDUSTRY</div><div class="c1-icard__title">Government</div><p class="c1-icard__line">Agency sites and permit portals with approvals and audit trails.</p></div>
+        <div class="c1-icard__foot"><span>See how it works →</span><button type="button" class="c1-icard__kit" data-kit-open data-edition="government" data-source="homepage-card">Get the 2027 kit</button></div>
+      </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. One platform. Seven ways to ship. -->
+  <section class="c1-section c1-section--soft">
+    <div class="c1-wrap">
+      <span class="c1-eyebrow">Solutions</span>
+      <h2 class="c1-h2">One platform. Seven ways to ship.</h2>
+      <p class="c1-lead">Every solution runs on the same governed content, the same approval flows, the same source of truth. Start with one. Add the rest when you're ready, with nothing to re-platform.</p>
+      <div class="c1-seven" data-tabs>
+        <div class="c1-seven__list" role="tablist" aria-label="Solutions"><button role="tab" id="s7-t0" aria-controls="s7-p0" aria-selected="true" tabindex="0">Marketing Website</button><button role="tab" id="s7-t1" aria-controls="s7-p1" aria-selected="false" tabindex="-1">Federated Multisites</button><button role="tab" id="s7-t2" aria-controls="s7-p2" aria-selected="false" tabindex="-1">Org AI Chatbot</button><button role="tab" id="s7-t3" aria-controls="s7-p3" aria-selected="false" tabindex="-1">Global Directory</button><button role="tab" id="s7-t4" aria-controls="s7-p4" aria-selected="false" tabindex="-1">AI Document Management</button><button role="tab" id="s7-t5" aria-controls="s7-p5" aria-selected="false" tabindex="-1">Mobile Apps</button><button role="tab" id="s7-t6" aria-controls="s7-p6" aria-selected="false" tabindex="-1">Story Hub</button></div>
+        <div class="c1-seven__panel"><div role="tabpanel" id="s7-p0" aria-labelledby="s7-t0" ><h3>Launch pages in minutes, not sprints.</h3><p>Drag-and-drop building for marketers, real extensibility for developers, with SEO, previews and approvals built into every save.</p><a class="c1-btn c1-btn--outline" href="https://www.content.one/solutions/marketing-website/">Explore Marketing Website →</a></div><div role="tabpanel" id="s7-p1" aria-labelledby="s7-t1" hidden><h3>Hundreds of sites. One set of standards.</h3><p>HQ sets the guardrails and local teams publish fast. The Salvation Army runs 3,000+ locations this way.</p><a class="c1-btn c1-btn--outline" href="https://www.content.one/solutions/federated-multisite/">Explore Federated Multisites →</a></div><div role="tabpanel" id="s7-p2" aria-labelledby="s7-t2" hidden><h3>An AI chatbot grounded in truth.</h3><p>Answer questions across web, apps and portals using only your governed content, with moderation and audit logs included.</p><a class="c1-btn c1-btn--outline" href="https://www.content.one/solutions/org-ai-chatbot/">Explore Org AI Chatbot →</a></div><div role="tabpanel" id="s7-p3" aria-labelledby="s7-t3" hidden><h3>Every location, findable. Every profile, current.</h3><p>Centralize chapters, branches and teams in one searchable directory, with claiming workflows that keep listings accurate.</p><a class="c1-btn c1-btn--outline" href="05-global-directory.html">Explore Global Directory →</a></div><div role="tabpanel" id="s7-p4" aria-labelledby="s7-t4" hidden><h3>Stop hunting for the right file.</h3><p>AI tags and catalogs every asset and document, so marketing, sales and ops pull approved content, not last year's version.</p><a class="c1-btn c1-btn--outline" href="https://www.content.one/solutions/ai-document-management/">Explore AI Document Management →</a></div><div role="tabpanel" id="s7-p5" aria-labelledby="s7-t5" hidden><h3>Update your app without an app store release.</h3><p>Publish once and it's live everywhere, on iOS, Android and kiosks. Field teams contribute from their phones, and managers approve in minutes.</p><a class="c1-btn c1-btn--outline" href="https://www.content.one/solutions/mobile-app/">Explore Mobile Apps →</a></div><div role="tabpanel" id="s7-p6" aria-labelledby="s7-t6" hidden><h3>Tell a story once. Use it everywhere.</h3><p>Turn blogs and supporter stories into a structured library that feeds your site, emails, campaigns and AI, with no copy-pasting between tools.</p><a class="c1-btn c1-btn--outline" href="https://www.content.one/solutions/story-hub/">Explore Story Hub →</a></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. Industry tabs -->
+  <section class="c1-section">
+    <div class="c1-wrap c1-center">
+      <span class="c1-eyebrow">Industries</span>
+      <h2 class="c1-h2">One platform, set up for how your sector works</h2>
+      <div class="c1-tabs" data-tabs>
+        <div class="c1-tabs__bar" role="tablist" aria-label="Industries"><button role="tab" id="ind-t0" aria-controls="ind-p0" aria-selected="true" tabindex="0">Nonprofits</button><button role="tab" id="ind-t1" aria-controls="ind-p1" aria-selected="false" tabindex="-1">Franchise &amp; Multi-Location</button><button role="tab" id="ind-t2" aria-controls="ind-p2" aria-selected="false" tabindex="-1">Hospitals</button><button role="tab" id="ind-t3" aria-controls="ind-p3" aria-selected="false" tabindex="-1">Government</button></div>
+        <div class="c1-tabs__panel" role="tabpanel" id="ind-p0" aria-labelledby="ind-t0" >
+          <h3>You don't need a dev army to run a national nonprofit</h3><p>One platform for national, regional and chapter sites, with the brand guardrails and approvals your board expects. A nonprofit CMS local volunteers can actually use.</p>
+          <div class="c1-tabs__btns"><a class="c1-btn c1-btn--outline" href="https://www.content.one/for-nonprofits/">Learn about the Nonprofit CMS →</a><button type="button" class="c1-btn c1-btn--outline-yellow" data-kit-open data-edition="nonprofit" data-source="homepage-tabs">Get the nonprofit starter kit</button></div>
+        </div><div class="c1-tabs__panel" role="tabpanel" id="ind-p1" aria-labelledby="ind-t1" hidden>
+          <h3>Corporate sets the brand. Every location fills in the rest.</h3><p>Corporate campaigns, local landing pages and franchisee sites from one admin. Brand elements stay locked, local teams fill in hours, offers and photos, and a rollout reaches every location in hours.</p>
+          <div class="c1-tabs__btns"><a class="c1-btn c1-btn--outline" href="https://www.content.one/franchise-cms/">Learn about the Franchise CMS →</a><button type="button" class="c1-btn c1-btn--outline-yellow" data-kit-open data-edition="franchise" data-source="homepage-tabs">Get the franchise starter kit</button></div>
+        </div><div class="c1-tabs__panel" role="tabpanel" id="ind-p2" aria-labelledby="ind-t2" hidden>
+          <h3>The website layer behind a health system, run lean</h3><p>The CMS, hosting and compliance layer behind a health system's sites, from a regional network to a critical access hospital. HIPAA-aware, with ADA compliance built in.</p>
+          <div class="c1-tabs__btns"><a class="c1-btn c1-btn--outline" href="https://www.content.one/for-critical-access-hospitals/">Learn about the Healthcare CMS →</a><button type="button" class="c1-btn c1-btn--outline-yellow" data-kit-open data-edition="health" data-source="homepage-tabs">Get the health systems starter kit</button></div>
+        </div><div class="c1-tabs__panel" role="tabpanel" id="ind-p3" aria-labelledby="ind-t3" hidden>
+          <h3>Public sites that pass every accessibility check</h3><p>Benefit pages, permit portals and agency sites with accessibility, policy approvals and audit trails built in.</p>
+          <div class="c1-tabs__btns"><a class="c1-btn c1-btn--outline" href="https://www.content.one/for-government/">Learn about the Government CMS →</a><button type="button" class="c1-btn c1-btn--outline-yellow" data-kit-open data-edition="government" data-source="homepage-tabs">Get the government starter kit</button></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7. How it works -->
+  <section class="c1-section c1-section--soft">
+    <div class="c1-wrap">
+      <span class="c1-eyebrow">How it works</span>
+      <h2 class="c1-h2">HQ sets the rules. Local teams publish. Nothing goes off-brand.</h2>
+      <div class="c1-steps">
+        <div class="c1-step"><div class="c1-step__n">1</div><h3>Build the guardrails once.</h3><p>Templates, components and brand rules are set centrally and locked where they need to be.</p></div>
+        <div class="c1-step"><div class="c1-step__n">2</div><h3>Hand local teams the keys.</h3><p>Roles apply to a site, a section, an entry or a single field, so a chapter lead edits their page and nothing else.</p></div>
+        <div class="c1-step"><div class="c1-step__n">3</div><h3>Publish once, reach every site.</h3><p>Corporate content goes out to every regional site, and local teams localize it where they're allowed.</p></div>
+        <div class="c1-step"><div class="c1-step__n">4</div><h3>Let AI do the busywork.</h3><p>Your marketers build and edit pages by prompting Claude, Gemini or another MCP-compatible assistant, and every AI action runs through the same roles and approvals as a human editor.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 8. AI -->
+  <section class="c1-section">
+    <div class="c1-wrap c1-split">
+      <div>
+        <span class="c1-eyebrow">AI inside your permissions</span>
+        <h2 class="c1-h2">AI that follows the same rules your editors do</h2>
+        <p>Content.One's MCP server has been generally available since June 2026. A marketer can hand over a brief and get a drafted page with brand guidelines applied in about one to two minutes, paste a design screenshot and get a matching component, or install a tracking pixel without a developer. Every action is logged and permissioned. Randy Apuzzo puts the result simply, an enterprise page workflow that took 32 hours now takes one.</p>
+        <a class="c1-btn c1-btn--outline" href="https://www.content.one/features/generative-ai-content-acceleration/">See how AI works in Content.One →</a>
+      </div>
+      <!-- Placeholder visual. Mark: swap for an existing product screenshot. -->
+      <div class="c1-mock" aria-hidden="true">
+        <div class="c1-mock__bar"><i></i><i></i><i></i></div>
+        <div class="c1-mock__msg c1-mock__msg--you">Draft a location page for our Phoenix clinic from this brief.</div>
+        <div class="c1-mock__msg">Done. Page drafted with the clinic template and brand rules applied. It's waiting for approval from the Southwest region editor.</div>
+        <div class="c1-mock__log">✓ action logged · role: regional-editor · status: pending approval</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 9. Developers on demand -->
+  <section class="c1-section" style="padding-top:0">
+    <div class="c1-wrap"><div class="c1-dev">
+      <div><h2>Need engineers too? Ours join your team.</h2>
+      <p>Most vendors sell the software and leave you to hire an agency. Content.One engineers join your team on six- to twelve-month contracts, with a direct Slack or Teams channel. They handle migrations off your old CMS end to end, build real integrations with your CRM and marketing tools, and fix bugs right away.</p></div>
+      <a class="c1-btn c1-btn--white" href="https://www.content.one/contact-us/" style="flex:none">Talk to an engineer →</a>
+    </div></div>
+  </section>
+
+  <!-- 10. Results -->
+  <section class="c1-section c1-section--soft">
+    <div class="c1-wrap">
+      <span class="c1-eyebrow">Results</span>
+      <h2 class="c1-h2">Real results from customers running on Content.One</h2>
+      <div class="c1-stats">
+        <div class="c1-stat"><b>3,000+</b><span>Salvation Army locations on one platform</span></div>
+        <div class="c1-stat"><b>5 → 1</b><span>CMSs consolidated by The Salvation Army</span></div>
+        <div class="c1-stat"><b>6 wks</b><span>Kickoff to soft launch, Sony Electronics</span></div>
+        <div class="c1-stat"><b>99.99%</b><span>Uptime across enterprise customers</span></div>
+      </div>
+      <div class="c1-proof2">
+        <figure class="c1-quote" style="margin:0"><blockquote>"From April to July, we saw a 50% increase in traffic and doubled location search activity."</blockquote><cite>Andrew Dobney, The Salvation Army</cite></figure>
+        <div class="c1-proofcard"><img src="https://storage.googleapis.com/assets.zesty.io/website/images/assets/greyLogos/Petdesk.png" alt="PetDesk" style="height:40px"><p>PetDesk manages 100+ client websites without adding staff and launches sites 4 times faster using templates.</p></div>
+      </div>
+      <p style="margin-top:28px"><a class="c1-btn c1-btn--blue" href="https://www.content.one/customers/">View Case Studies</a></p>
+    </div>
+  </section>
+
+  <!-- 11. Kit block (Component 2, large) -->
+  <section class="c1-section">
+    <div class="c1-wrap"><div class="c1-kitblock">
+      <div class="c1-kitblock__covers"><span class="c1-kit-cover" data-ed="nonprofit"></span><span class="c1-kit-cover" data-ed="franchise"></span><span class="c1-kit-cover" data-ed="health"></span><span class="c1-kit-cover" data-ed="government"></span></div>
+      <div>
+        <h2>Still mapping out 2027? Start here.</h2>
+        <p>Most organizations we talk to are a year away from a decision, and plenty can't say off the top of their head which CRM or analytics tools their locations use. The 2027 Digital Transformation Starter Kit gives your team a stack inventory, a readiness scorecard and a 90-day roadmap, in editions for nonprofits, franchises, health systems and government.</p>
+        <button type="button" class="c1-btn c1-btn--yellow" data-kit-open data-edition="all" data-source="homepage-block">Get the starter kit</button>
+      </div>
+    </div></div>
+  </section>
+
+  <!-- 12. Final CTA -->
+  <section class="c1-final">
+    <div class="c1-wrap">
+      <h2>See how your sites would run on one platform</h2>
+      <p>Bring your list of sites and the tools behind them. In 30 minutes we'll show you what consolidating them looks like, and what it costs.</p>
+      <a class="c1-btn c1-btn--white" href="https://www.content.one/contact-us/">Book a demo →</a>
+    </div>
+  </section>
+</main>
+<footer class="c1-footer"><div class="c1-wrap">
+  <div class="c1-footer__grid">
+    <div><a class="c1-logo" href="01-homepage.html"><span class="c1-logo__mark"></span>Content.One</a><p>The multi-site CMS for federated nonprofits, franchise networks and health systems.</p></div>
+    <div><h4>Solutions</h4><a href="https://www.content.one/solutions/federated-multisite/">Federated Website</a><a href="05-global-directory.html">Global Directory</a><a href="https://www.content.one/solutions/marketing-website/">Marketing Website</a><a href="https://www.content.one/solutions/story-hub/">Story Hub</a></div>
+    <div><h4>Industries</h4><a href="https://www.content.one/for-nonprofits/">Nonprofits</a><a href="https://www.content.one/franchise-cms/">Franchise &amp; Chains</a><a href="https://www.content.one/for-critical-access-hospitals/">Hospitals &amp; Health</a><a href="https://www.content.one/for-government/">Government</a></div>
+    <div><h4>Company</h4><a href="02-pricing.html">Pricing</a><a href="https://www.content.one/customers/">Customers</a><a href="https://www.content.one/blog/">Blog</a><a href="https://www.content.one/contact-us/">Contact</a></div>
+  </div>
+  <div class="c1-footer__bottom">© 2026 Content.One. All rights reserved.</div>
+</div></footer>
+<dialog id="c1-kit-modal" class="c1-kit-modal" aria-labelledby="c1-kit-title">
+  <form id="c1-kit-form" novalidate>
+    <button type="button" class="c1-kit-close" aria-label="Close">×</button>
+    <div class="c1-kit-head">
+      <div class="c1-kit-cover c1-kit-cover--mini" data-edition-cover data-ed="all"></div>
+      <div>
+        <h2 id="c1-kit-title">Planning 2027 for a lot of locations?</h2>
+        <p id="c1-kit-body">Get the 2027 Digital Transformation Starter Kit, with a stack inventory, a readiness scorecard and a 90-day roadmap.</p>
+      </div>
+    </div>
+    <div class="c1-kit-grid">
+      <input name="name" placeholder="Name" aria-label="Name" required autocomplete="name">
+      <input name="email" type="email" placeholder="Work email" aria-label="Work email" required autocomplete="email">
+      <input name="organization" placeholder="Organization" aria-label="Organization" required autocomplete="organization">
+      <select name="sector" required aria-label="Sector">
+        <option value="">Sector</option>
+        <option value="nonprofit">Nonprofit or federation</option>
+        <option value="franchise">Franchise or multi-location</option>
+        <option value="health">Hospital or health system</option>
+        <option value="government">Government</option>
+        <option value="other">Other</option>
+      </select>
+      <select name="locations" required class="c1-span-2" aria-label="Number of sites or locations">
+        <option value="">Number of sites or locations</option>
+        <option>1 to 10</option><option>11 to 50</option><option>51 to 250</option><option>250+</option>
+      </select>
+      <input name="company_website" tabindex="-1" autocomplete="off" class="c1-hp" aria-hidden="true">
+      <input type="hidden" name="edition"><input type="hidden" name="source"><input type="hidden" name="page_url">
+    </div>
+    <button type="submit" class="c1-btn c1-btn--primary c1-btn--block">Send me the kit</button>
+    <p class="c1-kit-small">We'll email you the download link.</p>
+    <p class="c1-kit-success" role="status" hidden></p>
+  </form>
+</dialog>
+<div class="c1-staging">Staging preview · not live</div>
+<script>
+/* ===== shared (same on every page) ===== */
+// Mobile nav
+document.addEventListener('click',function(e){var b=e.target.closest('.c1-burger');if(!b)return;var l=document.querySelector('.c1-nav__links');l.classList.toggle('is-open');b.setAttribute('aria-expanded',l.classList.contains('is-open'));});
+
+// Component 3: kit modal. Any element with data-kit-open opens it.
+(function(){
+  var modal=document.getElementById('c1-kit-modal'); if(!modal) return;
+  var form=document.getElementById('c1-kit-form');
+  var cover=modal.querySelector('[data-edition-cover]');
+  var sectorFor={nonprofit:'nonprofit',franchise:'franchise',health:'health',government:'government'};
+  window.c1OpenKit=function(edition,source){
+    edition=edition||'all'; source=source||'unknown';
+    if(modal.open) return;
+    form.reset();
+    form.querySelector('[type=submit]').disabled=false;
+    modal.querySelector('.c1-kit-success').hidden=true;
+    form.edition.value=edition; form.source.value=source; form.page_url.value=location.href;
+    if(sectorFor[edition]) form.sector.value=sectorFor[edition];
+    if(cover) cover.setAttribute('data-ed',edition);
+    var names={nonprofit:'Nonprofit',franchise:'Franchise',health:'Health Systems',government:'Government'};
+    var body=modal.querySelector('#c1-kit-body');
+    if(body) body.textContent=names[edition]
+      ? 'Get the '+names[edition]+' Starter Kit, with a stack inventory, a readiness scorecard and a 90-day roadmap your team can start on Monday.'
+      : 'Get the 2027 Digital Transformation Starter Kit, with a stack inventory, a readiness scorecard and a 90-day roadmap.';
+    modal.showModal(); form.elements['name'].focus();
+  };
+  document.addEventListener('click',function(e){
+    var t=e.target.closest('[data-kit-open]'); if(!t) return;
+    e.preventDefault(); e.stopPropagation();
+    c1OpenKit(t.dataset.edition||'all', t.dataset.source||'unknown');
+  });
+  modal.querySelector('.c1-kit-close').addEventListener('click',function(){modal.close();});
+  modal.addEventListener('click',function(e){if(e.target===modal) modal.close();}); // backdrop click
+  form.addEventListener('submit',function(e){
+    e.preventDefault();
+    if(!form.reportValidity()) return;
+    var data=Object.fromEntries(new FormData(form));
+    var ok=modal.querySelector('.c1-kit-success');
+    function done(){ok.textContent="Check your inbox. We've sent the kit to "+data.email+".";ok.hidden=false;form.querySelector('[type=submit]').disabled=true;}
+    if(data.company_website){done();return;}               // honeypot: pretend success, send nothing
+    data.tag=(['51 to 250','250+'].indexOf(data.locations)>-1)?'kit-priority':'kit-nurture';
+    data.env='staging';
+    delete data.company_website;
+    // TODO Mark: post `data` to the existing Zoho form handler, with an MX / throwaway-domain check on the email.
+    console.log('[kit form]',data);
+    try{localStorage.setItem('c1_kit_submitted','1')}catch(_){}
+    done();
+  });
+})();
+
+// Component 4: exit-intent trigger. Runs only where <body data-exit-intent="on"> (blog posts only).
+(function(){
+  if(document.body.dataset.exitIntent!=='on') return;
+  var qs=new URLSearchParams(location.search), test=qs.get('exit')==='1';
+  function get(k){try{return localStorage.getItem(k)}catch(_){return null}}
+  function set(k,v){try{localStorage.setItem(k,v)}catch(_){}}
+  function seenRecently(){var t=+get('c1_kit_popup_seen');return t && Date.now()-t<30*864e5;}
+  var armed=test, fired=false;
+  if(!armed) setTimeout(function(){armed=true},5000);
+  var edition=document.body.dataset.kitEdition||'all';
+  function fire(){
+    if(fired||!armed) return;
+    if(!test && (seenRecently()||get('c1_kit_submitted'))) return;
+    if(document.querySelector('dialog[open]')) return;
+    fired=true; set('c1_kit_popup_seen',String(Date.now()));
+    if(window.c1OpenKit) c1OpenKit(edition,'exit-intent');
+  }
+  // desktop: cursor leaves through the top edge (tab bar, address bar, back button)
+  document.addEventListener('mouseout',function(e){ if(!e.relatedTarget && e.clientY<=0) fire(); });
+  // mobile: fast scroll back up after reading at least 400px
+  var lastY=scrollY,lastT=performance.now();
+  addEventListener('scroll',function(){
+    var y=scrollY,t=performance.now();
+    if(lastY>400 && lastY-y>=120 && t-lastT<=300) fire();
+    if(t-lastT>300 || y>lastY){lastY=y;lastT=t;}
+  },{passive:true});
+})();
+
+/* ===== this page ===== */
+
+// "Seven ways to ship" list and industry tabs: accessible tabs (click + arrow keys)
+function c1Tabs(root){
+  var tabs=[].slice.call(root.querySelectorAll('[role=tab]'));
+  function show(t){tabs.forEach(function(x){var on=x===t;x.setAttribute('aria-selected',on);x.tabIndex=on?0:-1;document.getElementById(x.getAttribute('aria-controls')).hidden=!on;});}
+  tabs.forEach(function(t,i){
+    t.addEventListener('click',function(){show(t)});
+    t.addEventListener('keydown',function(e){var d=e.key==='ArrowRight'||e.key==='ArrowDown'?1:e.key==='ArrowLeft'||e.key==='ArrowUp'?-1:0;if(!d)return;e.preventDefault();var n=tabs[(i+d+tabs.length)%tabs.length];n.focus();show(n);});
+  });
+}
+document.querySelectorAll('[data-tabs]').forEach(c1Tabs);
+
+</script>
+</body>
+</html>
